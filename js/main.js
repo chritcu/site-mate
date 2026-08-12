@@ -25,7 +25,15 @@
 
   if (hamburger && navLinks) {
     hamburger.addEventListener('click', function () {
+      var willOpen = !navLinks.classList.contains('open');
       navLinks.classList.toggle('open');
+
+      if (willOpen && window.innerWidth <= 768) {
+        navLinks.scrollTop = 0;
+        document.querySelectorAll('.nav-links li.dropdown.open').forEach(function (li) {
+          li.classList.remove('open');
+        });
+      }
     });
 
     document.addEventListener('click', function (e) {
@@ -42,7 +50,23 @@
         e.preventDefault();
         var li = this.closest('li.dropdown');
         if (li) {
+          var wasOpen = li.classList.contains('open');
+
+          document.querySelectorAll('.nav-links li.dropdown.open').forEach(function (openLi) {
+            if (openLi !== li) {
+              openLi.classList.remove('open');
+            }
+          });
+
           li.classList.toggle('open');
+
+          if (!wasOpen && li.classList.contains('open')) {
+            navLinks.scrollTop = li.offsetTop;
+            var content = li.querySelector('.dropdown-content');
+            if (content) {
+              content.scrollTop = 0;
+            }
+          }
         }
       }
     });
