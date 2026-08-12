@@ -74,6 +74,7 @@
     row(p + 'clasa-10/probabilitati/prob-clasice.html', 'Prob. clasice'),
     row(p + 'clasa-10/probabilitati/combinatorica.html', 'Combinatorică'),
     row(p + 'clasa-10/probabilitati/statistica.html', 'Statistică'),
+    row(p + 'clasa-10/algebra/fisa10.pdf', 'Fișa 10'),
     '</div>',
     '<div class="drop-col">',
     '<span class="class-label">Geometrie</span>',
