@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Monotonia și convexitatea primitivelor – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../analiza/index.html">Analiză</a> / <span>Test Monotonia și convexitatea primitivelor</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Monotonia și convexitatea primitivelor</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>1. Fie \(F\) o primitivă a lui \(f\) pe \(I\). Dacă \(f(x) \geq 0\) pe \(I\), atunci \(F\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmcp1" value="A" /> A) crescătoare pe \(I\)</label>
+        <label><input type="radio" name="qmcp1" value="B" /> B) descrescătoare pe \(I\)</label>
+        <label><input type="radio" name="qmcp1" value="C" /> C) constantă pe \(I\)</label>
+        <label><input type="radio" name="qmcp1" value="D" /> D) concavă pe \(I\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>2. Dacă \(f(x) \leq 0\) pe \(I\), atunci primitiva \(F\) a lui \(f\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmcp2" value="A" /> A) crescătoare</label>
+        <label><input type="radio" name="qmcp2" value="B" /> B) descrescătoare</label>
+        <label><input type="radio" name="qmcp2" value="C" /> C) constantă</label>
+        <label><input type="radio" name="qmcp2" value="D" /> D) convexă</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>3. Pentru o primitivă \(F\) a lui \(f\), \(F''\) este egală cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmcp3" value="A" /> A) \(f''\)</label>
+        <label><input type="radio" name="qmcp3" value="B" /> B) \(F'\)</label>
+        <label><input type="radio" name="qmcp3" value="C" /> C) \(f'\)</label>
+        <label><input type="radio" name="qmcp3" value="D" /> D) \(F\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>4. Primitiva \(F\) a lui \(f\) este convexă pe \(I\) dacă și numai dacă:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmcp4" value="A" /> A) \(f\) este crescătoare pe \(I\)</label>
+        <label><input type="radio" name="qmcp4" value="B" /> B) \(f\) este descrescătoare pe \(I\)</label>
+        <label><input type="radio" name="qmcp4" value="C" /> C) \(f(x) \leq 0\) pe \(I\)</label>
+        <label><input type="radio" name="qmcp4" value="D" /> D) \(F(x) \geq 0\) pe \(I\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>5. \(F(x) = e^x\) este primitivă a lui \(e^x\). Fiind \(f\) crescătoare pe \(\mathbb{R}\), \(F\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmcp5" value="A" /> A) concavă pe \(\mathbb{R}\)</label>
+        <label><input type="radio" name="qmcp5" value="B" /> B) convexă pe \(\mathbb{R}\)</label>
+        <label><input type="radio" name="qmcp5" value="C" /> C) constantă pe \(\mathbb{R}\)</label>
+        <label><input type="radio" name="qmcp5" value="D" /> D) nici convexă, nici concavă</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>6. \(F(x) = e^x\) este o primitivă a lui \(e^x\). Fiind \(f(x) = e^x > 0\) pe \(\mathbb{R}\), \(F\) este pe \(\mathbb{R}\):</h4>
+      <div class="options">
+        <label><input type="radio" name="qmcp6" value="A" /> A) descrescătoare</label>
+        <label><input type="radio" name="qmcp6" value="B" /> B) crescătoare</label>
+        <label><input type="radio" name="qmcp6" value="C" /> C) concavă</label>
+        <label><input type="radio" name="qmcp6" value="D" /> D) cu punct de inflexiune</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>7. Punctele de inflexiune ale primitivei \(F\) corespund punctelor în care funcția \(f\) are:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmcp7" value="A" /> A) valoare maximă</label>
+        <label><input type="radio" name="qmcp7" value="B" /> B) valoare minimă</label>
+        <label><input type="radio" name="qmcp7" value="C" /> C) extrem local</label>
+        <label><input type="radio" name="qmcp7" value="D" /> D) zerou</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>8. \(F(x) = \dfrac{x^3}{3}\) este primitivă a lui \(x^2\). La ce valoare are \(F\) punct de inflexiune?</h4>
+      <div class="options">
+        <label><input type="radio" name="qmcp8" value="A" /> A) \(x = 0\)</label>
+        <label><input type="radio" name="qmcp8" value="B" /> B) \(x = 1\)</label>
+        <label><input type="radio" name="qmcp8" value="C" /> C) \(x = -1\)</label>
+        <label><input type="radio" name="qmcp8" value="D" /> D) nu are punct de inflexiune</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>9. \(F(x) = x^3\) este primitivă a lui \(3x^2 \geq 0\) pe \(\mathbb{R}\). \(F\) este pe \(\mathbb{R}\):</h4>
+      <div class="options">
+        <label><input type="radio" name="qmcp9" value="A" /> A) descrescătoare</label>
+        <label><input type="radio" name="qmcp9" value="B" /> B) crescătoare</label>
+        <label><input type="radio" name="qmcp9" value="C" /> C) concavă</label>
+        <label><input type="radio" name="qmcp9" value="D" /> D) constantă</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>10. Dacă \(f\) este descrescătoare pe \(I\), atunci primitiva sa \(F\) este pe \(I\):</h4>
+      <div class="options">
+        <label><input type="radio" name="qmcp10" value="A" /> A) convexă</label>
+        <label><input type="radio" name="qmcp10" value="B" /> B) crescătoare</label>
+        <label><input type="radio" name="qmcp10" value="C" /> C) concavă</label>
+        <label><input type="radio" name="qmcp10" value="D" /> D) liniară</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

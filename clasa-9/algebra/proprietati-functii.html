@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proprietăți generale ale funcțiilor – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <style>
+    .figuri-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .figura-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .figura-card img {
+      max-width: 260px;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+      border-radius: 6px;
+    }
+    .figura-card p {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      margin: 0.5rem 0 0;
+    }
+    @media (max-width: 700px) {
+      .figuri-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Proprietăți generale ale funcțiilor</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-proprietati-functii"></div>
+
+    <article class="lesson">
+      <h1>Proprietăți generale ale funcțiilor</h1>
+
+      <h2>1. Noțiunea de funcție</h2>
+      <p>O funcție \(f : A \to B\) este o regulă care asociază fiecărui element \(x \in A\) un unic element \(f(x) \in B\).</p>
+      <p>Mulțimea \(A\) se numește <strong>domeniul de definiție</strong>, iar \(B\) este <strong>codomeniul</strong>. Imaginea funcției este \(f(A) = \{f(x) \mid x \in A\}\).</p>
+
+      <h2>2. Paritate</h2>
+      <ul>
+        <li>Funcția este <strong>pară</strong> dacă pentru orice \(x \in A\) avem \(f(-x) = f(x)\); graficul este simetric față de axa \(Oy\).</li>
+        <li>Funcția este <strong>impară</strong> dacă pentru orice \(x \in A\) avem \(f(-x) = -f(x)\); graficul este simetric față de origine.</li>
+      </ul>
+      <p><strong>Exemplu:</strong> \(f(x) = x^2\) este pară, \(f(x) = x^3\) este impară.</p>
+
+      <div class="figuri-grid">
+        <div class="figura-card">
+          <img src="../../resurse/figuri/functie-paara.svg" alt="Funcție pară" />
+          <p>Funcția pară: graficul este simetric față de axa \(Oy\).</p>
+        </div>
+        <div class="figura-card">
+          <img src="../../resurse/figuri/functie-impaira.svg" alt="Funcție impară" />
+          <p>Funcția impară: graficul este simetric față de origine.</p>
+        </div>
+      </div>
+
+      <h2>3. Monotonie</h2>
+      <ul>
+        <li>Funcția este <strong>strict crescătoare</strong> dacă pentru \(x_1 < x_2\) avem \(f(x_1) < f(x_2)\).</li>
+        <li>Funcția este <strong>strict descrescătoare</strong> dacă pentru \(x_1 < x_2\) avem \(f(x_1) > f(x_2)\).</li>
+      </ul>
+
+      <div class="figuri-grid">
+        <div class="figura-card">
+          <img src="../../resurse/figuri/functie-crescatoare.svg" alt="Funcție crescătoare" />
+          <p>Funcție strict crescătoare: \(x_1 < x_2 \Rightarrow f(x_1) < f(x_2)\).</p>
+        </div>
+      </div>
+
+      <h2>4. Mărginime și extrem</h2>
+      <ul>
+        <li>Funcția este <strong>mărginită</strong> dacă imaginea ei este mărginită; valoarea minimă și valoarea maximă (dacă există) se numesc extreme.</li>
+      </ul>
+
+      <div class="figuri-grid">
+        <div class="figura-card">
+          <img src="../../resurse/figuri/functie-minim.svg" alt="Punct de minim" />
+          <p>Punct de minim: \(f(x) \geq f(0) = 0\) pentru orice \(x\).</p>
+        </div>
+      </div>
+
+      <h2>5. Injective și bijectivă</h2>
+      <ul>
+        <li>Funcția este <strong>injectivă</strong> dacă din \(x_1 \neq x_2\) rezultă \(f(x_1) \neq f(x_2)\).</li>
+        <li>Funcția este <strong>surjectivă</strong> dacă oricare \(y \in B\) are o preimagine.</li>
+        <li>Funcția este <strong>bijectivă</strong> dacă este injectivă și surjectivă; atunci are funcție inversă.</li>
+      </ul>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">1. Pentru \(f(x) = x^2\), calculează \(f(-2) =\) ?</p>
+        <input type="number" placeholder="f(-2) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="-8">
+        <p class="problem">2. Pentru \(f(x) = x^3\), calculează \(f(-2) =\) ?</p>
+        <input type="number" placeholder="f(-2) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">3. Zeroul funcției \(f(x) = 2x - 8\) este \(x =\) ?</p>
+        <input type="number" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">4. Valoarea minimă a funcției \(f(x) = x^2\) este \(y =\) ?</p>
+        <input type="number" placeholder="y = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="5">
+        <p class="problem">5. Pentru \(f(x) = x^2 + 1\), calculează \(f(-2) =\) ?</p>
+        <input type="number" placeholder="f(-2) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

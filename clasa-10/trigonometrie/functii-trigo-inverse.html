@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funcții trigonometrice inverse – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a X-a</a> / <a href="index.html">Trigonometrie</a> / <span>Funcții trigonometrice inverse</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="trigonometrie-functii-inverse"></div>
+
+    <article class="lesson">
+      <h1>Funcții trigonometrice inverse</h1>
+
+      <h2>1. De ce avem nevoie de funcții inverse?</h2>
+      <p>Funcțiile trigonometrice \(\sin\), \(\cos\), \(\operatorname{tg}\) și \(\operatorname{ctg}\) sunt periodice, deci nu sunt injective pe \(\mathbb{R}\). De aceea ele nu au funcții inverse pe întreg domeniul de definiție.</p>
+      <p>Soluția: restricționăm fiecare funcție la un interval pe care este strict monotonă (deci bijectivă) și pe acel interval definim inversa.</p>
+
+      <h2>2. Funcția arcsin</h2>
+      <p>Restricționăm funcția \(\sin\) la intervalul \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), pe care este bijectivă. Inversa ei se numește <strong>arcsinus</strong> și se notează \(\arcsin\).</p>
+      <div class="formula">\[
+\arcsin : [-1, 1] \to \left[-\tfrac{\pi}{2}, \tfrac{\pi}{2}\right], \quad \arcsin x = y \Leftrightarrow \sin y = x
+\]</div>
+      <ul>
+        <li>Domeniul: \([-1, 1]\)</li>
+        <li>Imaginea: \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\)</li>
+        <li>Funcție crescătoare și impară: \(\arcsin(-x) = -\arcsin x\)</li>
+      </ul>
+      <div class="table-wrap">
+        <table>
+          <tr><th>\(x\)</th><th>\(-1\)</th><th>\(-\frac{\sqrt{2}}{2}\)</th><th>\(0\)</th><th>\(\frac{1}{2}\)</th><th>\(\frac{\sqrt{2}}{2}\)</th><th>\(1\)</th></tr>
+          <tr><td>\(\arcsin x\)</td><td>\(-\frac{\pi}{2}\)</td><td>\(-\frac{\pi}{4}\)</td><td>\(0\)</td><td>\(\frac{\pi}{6}\)</td><td>\(\frac{\pi}{4}\)</td><td>\(\frac{\pi}{2}\)</td></tr>
+        </table>
+      </div>
+
+      <h2>3. Funcția arccos</h2>
+      <p>Restricționăm funcția \(\cos\) la intervalul \([0, \pi]\), pe care este bijectivă. Inversa ei se numește <strong>arccosinus</strong> și se notează \(\arccos\).</p>
+      <div class="formula">\[
+\arccos : [-1, 1] \to [0, \pi], \quad \arccos x = y \Leftrightarrow \cos y = x
+\]</div>
+      <ul>
+        <li>Domeniul: \([-1, 1]\)</li>
+        <li>Imaginea: \([0, \pi]\)</li>
+        <li>Funcție descrescătoare</li>
+      </ul>
+      <div class="table-wrap">
+        <table>
+          <tr><th>\(x\)</th><th>\(-1\)</th><th>\(-\frac{1}{2}\)</th><th>\(0\)</th><th>\(\frac{\sqrt{2}}{2}\)</th><th>\(1\)</th></tr>
+          <tr><td>\(\arccos x\)</td><td>\(\pi\)</td><td>\(\frac{2\pi}{3}\)</td><td>\(\frac{\pi}{2}\)</td><td>\(\frac{\pi}{4}\)</td><td>\(0\)</td></tr>
+        </table>
+      </div>
+
+      <h2>4. Funcția arctan</h2>
+      <p>Restricționăm funcția \(\operatorname{tg}\) la intervalul \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), pe care este bijectivă. Inversa ei se numește <strong>arctangentă</strong> și se notează \(\operatorname{arctg}\).</p>
+      <div class="formula">\[
+\operatorname{arctg} : \mathbb{R} \to \left(-\tfrac{\pi}{2}, \tfrac{\pi}{2}\right), \quad \operatorname{arctg} x = y \Leftrightarrow \operatorname{tg} y = x
+\]</div>
+      <ul>
+        <li>Domeniul: \(\mathbb{R}\)</li>
+        <li>Imaginea: \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\)</li>
+        <li>Funcție crescătoare și impară: \(\operatorname{arctg}(-x) = -\operatorname{arctg} x\)</li>
+        <li>Asimptote orizontale: \(y = \frac{\pi}{2}\) la \(+\infty\) și \(y = -\frac{\pi}{2}\) la \(-\infty\)</li>
+      </ul>
+      <div class="table-wrap">
+        <table>
+          <tr><th>\(x\)</th><th>\(-\sqrt{3}\)</th><th>\(-1\)</th><th>\(0\)</th><th>\(\frac{\sqrt{3}}{3}\)</th><th>\(\sqrt{3}\)</th></tr>
+          <tr><td>\(\operatorname{arctg} x\)</td><td>\(-\frac{\pi}{3}\)</td><td>\(-\frac{\pi}{4}\)</td><td>\(0\)</td><td>\(\frac{\pi}{6}\)</td><td>\(\frac{\pi}{3}\)</td></tr>
+        </table>
+      </div>
+
+      <h2>5. Funcția arccot</h2>
+      <p>Restricționăm funcția \(\operatorname{ctg}\) la intervalul \((0, \pi)\). Inversa ei se numește <strong>arccotangentă</strong> și se notează \(\operatorname{arcctg}\).</p>
+      <div class="formula">\[
+\operatorname{arcctg} : \mathbb{R} \to (0, \pi), \quad \operatorname{arcctg} x = y \Leftrightarrow \operatorname{ctg} y = x
+\]</div>
+      <ul>
+        <li>Domeniul: \(\mathbb{R}\)</li>
+        <li>Imaginea: \((0, \pi)\)</li>
+        <li>Funcție descrescătoare</li>
+      </ul>
+
+      <h2>6. Proprietăți și identități utile</h2>
+      <div class="formula">\[
+\arcsin x + \arccos x = \frac{\pi}{2}, \quad x \in [-1, 1]
+\]</div>
+      <div class="formula">\[
+\operatorname{arctg} x + \operatorname{arcctg} x = \frac{\pi}{2}, \quad x \in \mathbb{R}
+\]</div>
+      <div class="formula">\[
+\sin(\arcsin x) = x, \quad \cos(\arccos x) = x, \quad \operatorname{tg}(\operatorname{arctg} x) = x
+\]</div>
+      <p><strong>Important:</strong> \(\arcsin(\sin x) = x\) numai pentru \(x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), iar \(\arccos(\cos x) = x\) numai pentru \(x \in [0, \pi]\).</p>
+      <p><strong>Exemplu:</strong> \(\arcsin\left(\frac{1}{2}\right) = \frac{\pi}{6}\), deoarece \(\sin\frac{\pi}{6} = \frac{1}{2}\) și \(\frac{\pi}{6} \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).</p>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">1. \(\arcsin 0 = ?\)</p>
+        <input type="number" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">2. \(\arcsin 1 = \frac{\pi}{n}\). Care este \(n\)?</p>
+        <input type="number" placeholder="n = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="3">
+        <p class="problem">3. \(\arccos\frac{1}{2} = \frac{\pi}{n}\). Care este \(n\)?</p>
+        <input type="number" placeholder="n = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="3">
+        <p class="problem">4. \(\operatorname{arctg}\sqrt{3} = \frac{\pi}{n}\). Care este \(n\)?</p>
+        <input type="number" placeholder="n = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">5. \(\arcsin\frac{\sqrt{2}}{2} = \frac{\pi}{n}\). Care este \(n\)?</p>
+        <input type="number" placeholder="n = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

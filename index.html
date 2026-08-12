@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MathEdu – Matematică pentru liceu</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix=""></div>
+  <script src="js/navbar.js"></script>
+
+  <main class="container">
+    <section class="hero">
+      <h1>&#x1F4DA; Mate pe &#x2764;&#xFE0F;</h1>
+      <p>Învață matematică pentru liceu cu lecții interactive, exerciții și teste.</p>
+      <a href="clasa-9/index.html" class="btn btn-primary">&#x27A4; Începe acum</a>
+    </section>
+
+    <section>
+      <h2 class="section-title">Clase</h2>
+      <div class="grid">
+        <a href="clasa-9/index.html" class="card">
+          <div class="icon">9</div>
+          <h3>Clasa a IX-a</h3>
+          <p>Algebră: ecuații, sisteme, funcții, progresii. Geometrie: triunghiul, cercul.</p>
+          <span class="tag">10 lecții</span>
+        </a>
+        <a href="clasa-10/index.html" class="card">
+          <div class="icon">10</div>
+          <h3>Clasa a X-a</h3>
+          <p>Trigonometrie, numere complexe, geometrie în spațiu, ecuații trigonometrice, probabilități și statistică.</p>
+          <span class="tag">8 lecții</span>
+        </a>
+        <a href="clasa-11/index.html" class="card">
+          <div class="icon">11</div>
+          <h3>Clasa a XI-a</h3>
+          <p>Analiză: limite, derivate. Matrice.</p>
+          <span class="tag">3 lecții</span>
+        </a>
+        <a href="clasa-12/index.html" class="card">
+          <div class="icon">12</div>
+          <h3>Clasa a XII-a</h3>
+          <p>Legi de compoziție, integrale.</p>
+          <span class="tag">3 lecții</span>
+        </a>
+        <a href="resurse/index.html" class="card">
+          <div class="icon">&#x1F4D6;</div>
+          <h3>Resurse &amp; Formule</h3>
+          <p>Formule esențiale, teoreme și fișe de lucru.</p>
+          <span class="tag">Toate clasele</span>
+        </a>
+        <a href="progres/index.html" class="card">
+          <div class="icon">&#x1F4CA;</div>
+          <h3>Progres personal</h3>
+          <p>Urmărește lecțiile parcurse și scorurile tale.</p>
+          <span class="tag">Salvat local</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026 &mdash; Resurse educaționale gratuite pentru liceu</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+  <script>
+    (function () {
+      var CLASA_LESSONS = {
+        'clasa-9': ['algebra-ecuatii', 'algebra-sisteme', 'algebra-functii', 'algebra-functia-gradul-1', 'algebra-functia-gradul-2', 'algebra-proprietati-functii', 'algebra-modul', 'algebra-inductie', 'algebra-progresii-aritmetice', 'algebra-progresii-geometrice', 'algebra-inegalitati', 'algebra-parte-intreaga', 'geometrie-triunghi', 'geometrie-cerc', 'geometrie-vectori', 'geometrie-cercul-trigonometric', 'geometrie-functii-trigonometrice', 'geometrie-reducerea-primul-cadran', 'geometrie-formule-sume-diferente-unghiuri', 'geometrie-aplicatii-trigonometrie'],
+        'clasa-10': ['algebra-radicali', 'algebra-puteri', 'algebra-logaritmi', 'algebra-functia-exponentiala', 'algebra-functia-logaritmica', 'algebra-functia-radical', 'algebra-functia-putere', 'algebra-ecuatii-exponentiale', 'algebra-ecuatii-logaritmice', 'algebra-ecuatii-irationale', 'algebra-matematici-financiare', 'numere-complexe', 'numere-complexe-trigonometrica', 'aplicatii-nr-complexe-geometrie', 'geometrie-analitica', 'geometrie-spatiu', 'trigonometrie-functii', 'trigonometrie-formule', 'trigonometrie-ecuatii', 'trigonometrie-functii-inverse', 'probabilitati-clasice', 'probabilitati-combinatorica', 'probabilitati-statistica'],
+        'clasa-11': ['algebra-matrice', 'analiza-limite', 'analiza-derivate'],
+        'clasa-12': ['algebra-legi-de-compozitie', 'algebra-parte-stabila', 'algebra-grupuri', 'algebra-morfisme-de-grupuri', 'algebra-inele', 'algebra-morfisme-de-inele', 'algebra-operatii-cu-polinoame', 'algebra-divizibilitatea-polinoamelor', 'algebra-cmmdc-cmmmc-polinoame', 'algebra-radacinile-polinoamelor', 'algebra-descompunerea-polinoamelor', 'algebra-relatiile-lui-viete', 'algebra-polinoame-coeficienti-nr', 'analiza-integrale', 'analiza-primitive', 'analiza-monotonia-convexitatea-primitive', 'analiza-integrala-nedefinita', 'analiza-integrarea-functiilor-rationale', 'analiza-integrala-definita-leibniz-newton', 'analiza-proprietati-integrala-definita', 'analiza-integrare-prin-parti', 'analiza-schimbarea-de-variabila', 'analiza-aria-subgraficului', 'analiza-volumul-corpului-de-rotatie', 'analiza-alte-aplicatii-integrala-definita', 'analiza-aplicatii-practice-integrala-definita']
+      };
+
+      document.querySelectorAll('.card[href*="clasa-"]').forEach(function (c) {
+        var m = c.getAttribute('href').match(/clasa-(\d+)/);
+        if (!m) return;
+        var ids = CLASA_LESSONS['clasa-' + m[1]];
+        if (!ids) return;
+        var tag = c.querySelector('.tag');
+        if (!tag) return;
+        var total = ids.length;
+        var inProgress = 0;
+        var completed = 0;
+        ids.forEach(function (id) {
+          var s = window.mathEdu.getLessonStatus(id);
+          if (s === 'completat') completed++;
+          else if (s === 'in_progres') inProgress++;
+        });
+        var s = __stats['clasa-' + m[1]];
+        var parts = [];
+        if (inProgress > 0) parts.push(inProgress + ' în progres');
+        if (completed > 0) parts.push(completed + ' completate');
+        parts.push(total + ' lecții');
+        if (s && s.tests) parts.push(s.tests + ' teste');
+        tag.textContent = parts.join(', ');
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geometrie în spațiu – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Geometrie</a> / <span>Geometrie în spațiu</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="geometrie-spatiu"></div>
+
+    <article class="lesson">
+      <h1>Geometrie în spațiu</h1>
+
+      <h2>1. Poliedre</h2>
+      <p>Un poliedru este un corp mărginit de fețe plane poligonale.</p>
+      <p><strong>Relația lui Euler:</strong> \(V - M + F = 2\), unde \(V\) = vârfuri, \(M\) = muchii, \(F\) = fețe.</p>
+
+      <h2>2. Prisma</h2>
+      <p>Prisma are două baze paralele congruente și fețe laterale paralelograme.</p>
+      <p><strong>Aria laterală:</strong> \(A_l = P_b \cdot h\) (perimetrul bazei înmulțit cu înălțimea).</p>
+      <p><strong>Aria totală:</strong> \(A_t = A_l + 2A_b\).</p>
+      <p><strong>Volumul:</strong> \(V = A_b \cdot h\).</p>
+
+      <h2>3. Piramida</h2>
+      <p>Piramida are o bază poligonală și fețe laterale triunghiulare care se întâlnesc într-un vârf comun.</p>
+      <p><strong>Aria laterală:</strong> \(A_l = \frac{P_b \cdot a}{2}\) (unde \(a\) este apotema piramidei).</p>
+      <p><strong>Volumul:</strong> \(V = \frac{A_b \cdot h}{3}\).</p>
+
+      <h2>4. Corpuri de rotație</h2>
+
+      <h3>Cilindrul</h3>
+      <div class="formula">\[A_l = 2\pi R h,\quad A_t = 2\pi R(R+h),\quad V = \pi R^2 h\]</div>
+
+      <h3>Conul</h3>
+      <div class="formula">\[A_l = \pi R G,\quad A_t = \pi R(R+G),\quad V = \frac{\pi R^2 h}{3}\]</div>
+      <p>unde \(G\) este generatoarea, \(R\) raza bazei, \(h\) înălțimea.</p>
+
+      <h3>Sfera</h3>
+      <div class="formula">\[A = 4\pi R^2,\quad V = \frac{4\pi R^3}{3}\]</div>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="24">
+        <p class="problem">1. Un cub are latura de 2. Aria totală este:</p>
+        <input type="number" placeholder="A_t = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

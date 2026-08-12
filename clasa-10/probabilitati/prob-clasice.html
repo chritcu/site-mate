@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Probabilități clasice – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Probabilități</a> / <span>Probabilități clasice</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="probabilitati-clasice"></div>
+
+    <article class="lesson">
+      <h1>Probabilități clasice</h1>
+
+      <h2>1. Definiția clasică a probabilității</h2>
+      <p>Pentru o experiență aleatoare cu un număr finit de cazuri posibile, egal posibile, probabilitatea unui eveniment \(A\) este:</p>
+      <div class="formula">\[
+P(A) = \frac{\text{numărul cazurilor favorabile lui } A}{\text{numărul total de cazuri posibile}} = \frac{n_A}{n}
+\]</div>
+      <p>Proprietăți:</p>
+      <ul>
+        <li>\(0 \leq P(A) \leq 1\)</li>
+        <li>\(P(\Omega) = 1\) (evenimentul sigur)</li>
+        <li>\(P(\emptyset) = 0\) (evenimentul imposibil)</li>
+      </ul>
+
+      <h2>2. Operații cu evenimente</h2>
+      <ul>
+        <li><strong>Reuniunea:</strong> \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\)</li>
+        <li><strong>Intersecția:</strong> pentru evenimente independente, \(P(A \cap B) = P(A) \cdot P(B)\)</li>
+        <li><strong>Complementara:</strong> \(P(\overline{A}) = 1 - P(A)\)</li>
+      </ul>
+
+      <h2>3. Exemple</h2>
+      <p><strong>Exemplul 1:</strong> La aruncarea unui zar, probabilitatea de a obține un număr par este:</p>
+      <p>Cazuri favorabile: {2, 4, 6} → 3 cazuri. Total cazuri: 6. \(P = \frac{3}{6} = \frac{1}{2}\).</p>
+
+      <p><strong>Exemplul 2:</strong> Dintr-o urnă cu 3 bile albe și 2 bile roșii, se extrage o bilă. Probabilitatea de a extrage o bilă roșie:</p>
+      <p>\(P = \frac{2}{5}\).</p>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="0.5">
+        <p class="problem">1. Probabilitatea ca la aruncarea unui zar să obții un număr mai mare decât 3 este:</p>
+        <input type="text" placeholder="P = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

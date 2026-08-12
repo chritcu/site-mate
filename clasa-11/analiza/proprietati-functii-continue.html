@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proprietățile funcțiilor continue – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Analiză</a> / <span>Proprietățile funcțiilor continue</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-proprietati-functii-continue"></div>
+
+    <article class="lesson">
+      <h1>Proprietățile funcțiilor continue</h1>
+
+      <h2>1. Operații cu funcții continue</h2>
+      <p>Dacă \(f\) și \(g\) sunt continue în \(x_0\), atunci \(f+g\), \(f-g\), \(f\cdot g\) sunt continue în \(x_0\), iar \(\frac{f}{g}\) este continuă dacă \(g(x_0) \neq 0\).</p>
+
+      <h2>2. Teorema de intermediție (proprietatea lui Darboux)</h2>
+      <p>Dacă \(f\) este continuă pe \([a,b]\) și \(f(a)\cdot f(b) < 0\), atunci există încă o valoare intermediară:</p>
+      <div class="formula">\[
+      \exists c \in (a,b) \quad\text{cu}\quad f(c) = 0
+      \]</div>
+      <p>Adică graficul „taie" axa \(Ox\).</p>
+
+      <h2>3. Exemple rezolvate</h2>
+
+      <div class="exercise" data-answer="-1">
+        <p class="problem">Ex. 1. \(f(x) = x - 3\). \(f(2)\cdot f(4) < 0\)? Calculează \(f(2)\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(2) = 2 - 3 = -1\).</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 2. \(f(4) = 1\). Deoarece \(f(2)\cdot f(4) = -1 < 0\), sistemul \(f(x) = 0\) are o rădăcină în \((2,4)\). Care este rădăcina?</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x - 3 = 0 \Rightarrow x = 3\), care este în \((2,4)\).</p>
+
+      <h2>4. Teorema privind aria și extrem</h2>
+      <p>O funcție continuă pe un interval închis și mărginit \([a,b]\) își atinge marginile (Weierstrass): are un maxim și un minim pe interval.</p>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">Ex. 3. \(g(x) = -x^2 + 4\) pe \([0, 2]\). Valoarea maximă se atinge la \(x = 0\). Calculează \(g(0)\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(g(0) = -0 + 4 = 4\).</p>
+
+      <h2>5. Semnalul unei funcții continue</h2>
+      <p>Dacă \(f\) este continuă și nu se anulează pe un interval, atunci \(f\) păstrează semn constant pe acel interval.</p>
+
+      <div class="exercise" data-answer="7">
+        <p class="problem">Ex. 4. \(h(x) = x + 6\), continuă și păstrând semn pe \(\mathbb{R}^+\). Calculează \(h(1)\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(h(1) = 1 + 6 = 7\), pozitiv.</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-proprietati-functii-continue.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Partea întreagă și partea fracționară – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Partea întreagă și partea fracționară</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-parte-intreaga"></div>
+
+    <article class="lesson">
+      <h1>Partea întreagă și partea fracționară a unui număr real</h1>
+
+      <h2>1. Partea întreagă</h2>
+
+      <p><strong>Definiție.</strong> Fie \(x \in \mathbb{R}\). Cel mai mare număr întreg mai mic sau egal decât \(x\) se numește <strong>partea întreagă</strong> a lui \(x\). Se notează:</p>
+      <div class="formula">\([x] = \max\{p \in \mathbb{Z} \mid p \le x\}\)</div>
+
+      <p>Numărul real \(\{x\} = x - [x]\) se numește <strong>partea fracționară</strong> a lui \(x\).</p>
+
+      <h2>2. Proprietăți</h2>
+
+      <div style="display:flex;gap:2rem;flex-wrap:wrap">
+        <div style="flex:1;min-width:250px">
+          <h3>Partea întreagă</h3>
+          <ol>
+            <li>\([x] \le x &lt; [x]+1,\ \forall x \in \mathbb{R}\)</li>
+            <li>\(x-1 &lt; [x] \le x,\ \forall x \in \mathbb{R}\)</li>
+            <li>\([x] = x \iff x \in \mathbb{Z}\)</li>
+            <li>\([x+n] = [x]+n,\ \forall n \in \mathbb{Z}\)</li>
+          </ol>
+        </div>
+        <div style="flex:1;min-width:250px">
+          <h3>Partea fracționară</h3>
+          <ol>
+            <li>\(\{x\} \in [0,1),\ \forall x \in \mathbb{R}\)</li>
+            <li>\(\{x\} = 0 \iff x \in \mathbb{Z}\)</li>
+            <li>\(\{x\} = \{y\} \iff x-y \in \mathbb{Z}\)</li>
+            <li>\(\{x+n\} = \{x\},\ \forall n \in \mathbb{Z}\)</li>
+          </ol>
+        </div>
+      </div>
+
+      <h2>3. Identitatea lui Hermite</h2>
+      <div class="formula">
+        \[
+        [x] + \left[x+\frac{1}{n}\right] + \left[x+\frac{2}{n}\right] + \ldots + \left[x+\frac{n-1}{n}\right] = [nx],\quad \forall x \in \mathbb{R},\ \forall n \in \mathbb{N}^* \setminus \{1\}
+        \]
+      </div>
+
+      <h2>4. Exerciții rezolvate</h2>
+
+      <p><strong>Exemplul 1.</strong> Calculați \([3,\!7]\).</p>
+      <p><em>Soluție.</em> Cel mai mare întreg \(\le 3,\!7\) este \(3\), deci \([3,\!7] = 3\).</p>
+
+      <p><strong>Exemplul 2.</strong> Calculați \([-2,\!3]\).</p>
+      <p><em>Soluție.</em> Cel mai mare întreg \(\le -2,\!3\) este \(-3\), deci \([-2,\!3] = -3\).</p>
+
+      <p><strong>Exemplul 3.</strong> Calculați \(\{3,\!7\}\).</p>
+      <p><em>Soluție.</em> \(\{3,\!7\} = 3,\!7 - [3,\!7] = 3,\!7 - 3 = 0,\!7\).</p>
+
+      <p><strong>Exemplul 4.</strong> Calculați \(\{-\sqrt{2}\}\).</p>
+      <p><em>Soluție.</em> \(\sqrt{2} \approx 1,\!41\), deci \(-\sqrt{2} \approx -1,\!41\). Atunci \([-\sqrt{2}] = -2\), iar \(\{-\sqrt{2}\} = -\sqrt{2} - (-2) = 2 - \sqrt{2}\).</p>
+
+      <p><strong>Exemplul 5.</strong> Demonstrați că \([x] + [y] \le [x+y] \le [x] + [y] + 1\).</p>
+      <p><em>Soluție.</em> Scriem \(x = [x] + \{x\}\), \(y = [y] + \{y\}\). Atunci \([x+y] = [[x]+[y] + \{x\}+\{y\}] = [x]+[y] + [\{x\}+\{y\}]\). Deoarece \(0 \le \{x\}+\{y\} &lt; 2\), avem \([\{x\}+\{y\}] \in \{0,1\}\), deci inegalitatea cerută.</p>
+
+      <h2>Probleme propuse</h2>
+
+      <div class="exercise" data-answer="Fals">
+        <p class="problem"><strong>1. a)</strong> Stabiliți valoarea de adevăr: \([x]+[y] = [x+y]\), pentru orice \(x, y \in \mathbb{R}\).</p>
+        <input type="text" placeholder="Adevărat / Fals" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="Fals">
+        <p class="problem"><strong>1. b)</strong> Stabiliți valoarea de adevăr: \(\{3x\} = 3\{x\}\), pentru orice \(x \in \mathbb{R}\).</p>
+        <input type="text" placeholder="Adevărat / Fals" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="Adevărat">
+        <p class="problem"><strong>1. c)</strong> Stabiliți valoarea de adevăr: \(\forall x \in \mathbb{R},\ \exists y \in \mathbb{R}\) astfel încât \(x^2 + y^2 = 2026\).</p>
+        <input type="text" placeholder="Adevărat / Fals" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="Fals">
+        <p class="problem"><strong>2.</strong> Stabiliți valoarea de adevăr: „Suma oricăror două numere iraționale este un număr irațional."</p>
+        <input type="text" placeholder="Adevărat / Fals" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="44">
+        <p class="problem"><strong>3. a)</strong> Calculați \([\sqrt{2026}] + (2+\sqrt{2})\cdot\{-\sqrt{2}\}\).</p>
+        <input type="text" placeholder="Rezultat" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem"><strong>3. b)</strong> Calculați \(\left[\frac{1}{1\cdot2} + \frac{1}{2\cdot3} + \ldots + \frac{1}{2012\cdot2026}\right]\).</p>
+        <input type="text" placeholder="Rezultat" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="44">
+        <p class="problem"><strong>3. c)</strong> Calculați \([\sqrt{2026}] + 3\cdot\left\{-\frac{1}{3}\right\}\).</p>
+        <input type="text" placeholder="Rezultat" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="625">
+        <p class="problem"><strong>3. d)</strong> Calculați \([\sqrt{1}] + [\sqrt{2}] + \ldots + [\sqrt{100}]\).</p>
+        <input type="text" placeholder="Rezultat" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="31">
+        <p class="problem"><strong>3. e)</strong> Calculați \(\left[(\sqrt{3}+\sqrt{7})^2\right]\).</p>
+        <input type="text" placeholder="Rezultat" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

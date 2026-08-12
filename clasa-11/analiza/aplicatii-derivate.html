@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aplicații ale derivatelor – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Analiză</a> / <span>Aplicații ale derivatelor</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-aplicatii-derivate"></div>
+
+    <article class="lesson">
+      <h1>Aplicații ale derivatelor</h1>
+
+      <h2>1. Ecuația tangentei</h2>
+      <p>Tangenta la graficul lui \(f\) în \(x_0\):</p>
+      <div class="formula">\[
+      y - f(x_0) = f'(x_0)\,(x - x_0)
+      \]</div>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 1. \(f(x) = x^2\), \(x_0 = 1\). Panta tangentei este \(f'(1)\). Calculează.</p>
+        <input type="number" placeholder="m = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f'(x) = 2x \Rightarrow f'(1) = 2\).</p>
+
+      <h2>2. Monotonia funcțiilor</h2>
+      <p>Dacă \(f'(x) > 0\) pe \((a,b)\), atunci \(f\) e <strong>strict crescătoare</strong> pe \((a,b)\); dacă \(f'(x) < 0\), e strict descrescătoare.</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 2. \(f(x) = x^2\) pe \((0, \infty)\). \(f'(x) = 2x > 0\). Funcția este crescătoare. Dacă \(f(1) = 1\) și \(f(2) = 4\), cum este \(f(1)\) față de \(f(2)\)? Scrie 1 dacă \(f(1) < f(2)\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(1 < 4\), deci \(f\) crește.</p>
+
+      <h2>3. Puncte de extrem (maxim și minim)</h2>
+      <p>Dacă \(f'(x_0) = 0\) și derivata își schimbă semnul în \(x_0\), atunci \(x_0\) este punct de extrem.</p>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">Ex. 3. \(g(x) = -x^2 + 4\). \(g'(x) = -2x = 0 \Rightarrow x = 0\). Valoarea maximă este \(g(0)\). Calculează.</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(g(0) = -0 + 4 = 4\).</p>
+
+      <h2>4. Concavitate și convexitate</h2>
+      <div class="formula">\[
+      f''(x) > 0 \Rightarrow \text{convexă},\qquad f''(x) < 0 \Rightarrow \text{concavă}
+      \]</div>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 4. \(h(x) = x^2\). \(h''(x) = 2 > 0\), deci h este convexă pe \(\mathbb{R}\). Valoarea lui \(h''(1)\)?</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(h''(x) = 2\), constant, deci \(h''(1) = 2\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-aplicatii-derivate.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

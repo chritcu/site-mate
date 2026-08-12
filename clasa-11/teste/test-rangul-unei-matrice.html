@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Rangul unei matrice – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Teste</a> / <span>Test Rangul unei matrice</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Rangul unei matrice</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>1. Rangul unei matrice este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrg1" value="A" /> A) numărul de linii</label>
+        <label><input type="radio" name="qrg1" value="B" /> B) ordinul maxim al unui minor nenul</label>
+        <label><input type="radio" name="qrg1" value="C" /> C) numărul de coloane</label>
+        <label><input type="radio" name="qrg1" value="D" /> D) determinantul matricei</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>2. Care este rangul matricei nule \(O_2\)?</h4>
+      <div class="options">
+        <label><input type="radio" name="qrg2" value="A" /> A) 0</label>
+        <label><input type="radio" name="qrg2" value="B" /> B) 1</label>
+        <label><input type="radio" name="qrg2" value="C" /> C) 2</label>
+        <label><input type="radio" name="qrg2" value="D" /> D) nu există</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>3. \(\begin{vmatrix} 1 & 2 \\ 3 & 6 \end{vmatrix} = 0\), dar există elemente nenule. Rangul este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrg3" value="A" /> A) 0</label>
+        <label><input type="radio" name="qrg3" value="B" /> B) 2</label>
+        <label><input type="radio" name="qrg3" value="C" /> C) 1</label>
+        <label><input type="radio" name="qrg3" value="D" /> D) 3</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>4. \(A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\), \(\det A \neq 0\). Rangul este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrg4" value="A" /> A) 1</label>
+        <label><input type="radio" name="qrg4" value="B" /> B) 2</label>
+        <label><input type="radio" name="qrg4" value="C" /> C) 0</label>
+        <label><input type="radio" name="qrg4" value="D" /> D) 4</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>5. \(C = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{pmatrix}\) cu \(\det C = 0\) și un minor de ordin 2 nenul. Rangul este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrg5" value="A" /> A) 1</label>
+        <label><input type="radio" name="qrg5" value="B" /> B) 3</label>
+        <label><input type="radio" name="qrg5" value="C" /> C) 2</label>
+        <label><input type="radio" name="qrg5" value="D" /> D) 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>6. \(D = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 0 & 0 \end{pmatrix}\). Rangul este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrg6" value="A" /> A) 0</label>
+        <label><input type="radio" name="qrg6" value="B" /> B) 1</label>
+        <label><input type="radio" name="qrg6" value="C" /> C) 3</label>
+        <label><input type="radio" name="qrg6" value="D" /> D) 2</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>7. O matrice cu o linie nulă poate avea rang maxim:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrg7" value="A" /> A) egal cu nr. de linii</label>
+        <label><input type="radio" name="qrg7" value="B" /> B) strict mai mic decât nr. de linii</label>
+        <label><input type="radio" name="qrg7" value="C" /> C) egal cu nr. de coloane</label>
+        <label><input type="radio" name="qrg7" value="D" /> D) 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>8. \(I_3\) (matricea unitate de ordin 3) are rangul:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrg8" value="A" /> A) 0</label>
+        <label><input type="radio" name="qrg8" value="B" /> B) 1</label>
+        <label><input type="radio" name="qrg8" value="C" /> C) 3</label>
+        <label><input type="radio" name="qrg8" value="D" /> D) 2</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>9. Rangul matricei \(\begin{pmatrix} 5 & 0 \\ 0 & 0 \end{pmatrix}\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrg9" value="A" /> A) 1</label>
+        <label><input type="radio" name="qrg9" value="B" /> B) 2</label>
+        <label><input type="radio" name="qrg9" value="C" /> C) 0</label>
+        <label><input type="radio" name="qrg9" value="D" /> D) 5</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>10. Rangul matricei \(\begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix}\) (liniile proporționale) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrg10" value="A" /> A) 2</label>
+        <label><input type="radio" name="qrg10" value="B" /> B) 0</label>
+        <label><input type="radio" name="qrg10" value="C" /> C) 3</label>
+        <label><input type="radio" name="qrg10" value="D" /> D) 1</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funcții trigonometrice – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <style>
+    .figuri-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .figura-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .figura-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+    .figura-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.75rem;
+      color: var(--text);
+    }
+    .figura-card img {
+      max-width: 260px;
+      height: auto;
+      margin: 0 auto 0.75rem;
+      display: block;
+      border-radius: 6px;
+    }
+    .figura-card .formula {
+      font-size: 0.95rem;
+      padding: 0.6rem 0.75rem;
+      margin: 0.5rem 0;
+    }
+    .figura-card p {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      margin-bottom: 0;
+    }
+    @media (max-width: 700px) {
+      .figuri-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Trigonometrie</a> / <span>Funcții trigonometrice</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="trigonometrie-functii"></div>
+
+    <article class="lesson">
+      <h1>Funcții trigonometrice</h1>
+
+      <h2>1. Cercul trigonometric</h2>
+      <p>Cercul cu raza \(1\) și centrul în origine. Unghiul \(t\) se măsoară de la axa \(Ox\) în sens invers acelor de ceas.</p>
+      <p>Coordonatele punctului pe cerc: \((\cos t,\; \sin t)\).</p>
+
+<div style="text-align:center;margin-bottom:1.5rem">
+        <img src="../../resurse/figuri/cercul-trigonometric-complet.svg" alt="Cercul trigonometric" style="max-width:380px;border:1px solid var(--border);border-radius:8px;padding:8px;background:#fff" />
+        <p style="color:var(--text-light);font-size:0.85rem;margin-top:0.5rem">Cercul trigonometric — coordonatele punctului M(cos α, sin α)</p>
+      </div>
+
+      <h2>2. Funcțiile trigonometrice de bază</h2>
+
+      <div class="figuri-grid">
+        <div class="figura-card">
+          <h3>Sinusul</h3>
+          <img src="../../resurse/figuri/cercul-sinus.svg" alt="Sinusul pe cercul trigonometric" />
+          <div class="formula">\(\sin t = y\) (ordonata punctului pe cercul trigonometric)</div>
+          <p>Domeniul: \(\mathbb{R}\), Codomeniul: \([-1, 1]\), Periodică cu perioada \(2\pi\).</p>
+        </div>
+
+        <div class="figura-card">
+          <h3>Cosinusul</h3>
+          <img src="../../resurse/figuri/cercul-cosinus.svg" alt="Cosinusul pe cercul trigonometric" />
+          <div class="formula">\(\cos t = x\) (abscisa punctului pe cercul trigonometric)</div>
+          <p>Domeniul: \(\mathbb{R}\), Codomeniul: \([-1, 1]\), Periodică cu perioada \(2\pi\).</p>
+        </div>
+
+        <div class="figura-card">
+          <h3>Tangenta</h3>
+          <img src="../../resurse/figuri/cercul-tangenta.svg" alt="Tangenta pe cercul trigonometric" />
+          <div class="formula">\(\operatorname{tg} t = \frac{\sin t}{\cos t} = AT\)</div>
+          <p>Domeniul: \(\mathbb{R} \setminus \{\frac{\pi}{2} + k\pi\}\), Periodică cu perioada \(\pi\).</p>
+        </div>
+
+        <div class="figura-card">
+          <h3>Cotangenta</h3>
+          <img src="../../resurse/figuri/cercul-cotangenta.svg" alt="Cotangenta pe cercul trigonometric" />
+          <div class="formula">\(\operatorname{ctg} t = \frac{\cos t}{\sin t} = BL\)</div>
+          <p>Domeniul: \(\mathbb{R} \setminus \{k\pi\}\), Periodică cu perioada \(\pi\).</p>
+        </div>
+      </div>
+
+      <h2>3. Valori importante</h2>
+      <div class="table-wrap">
+        <table>
+          <tr><th>\(t\)</th><th>\(0\)</th><th>\(\frac{\pi}{6}\)</th><th>\(\frac{\pi}{4}\)</th><th>\(\frac{\pi}{3}\)</th><th>\(\frac{\pi}{2}\)</th></tr>
+          <tr><td>\(\sin t\)</td><td>\(0\)</td><td>\(\frac{1}{2}\)</td><td>\(\frac{\sqrt{2}}{2}\)</td><td>\(\frac{\sqrt{3}}{2}\)</td><td>\(1\)</td></tr>
+          <tr><td>\(\cos t\)</td><td>\(1\)</td><td>\(\frac{\sqrt{3}}{2}\)</td><td>\(\frac{\sqrt{2}}{2}\)</td><td>\(\frac{1}{2}\)</td><td>\(0\)</td></tr>
+          <tr><td>\(\operatorname{tg} t\)</td><td>\(0\)</td><td>\(\frac{\sqrt{3}}{3}\)</td><td>\(1\)</td><td>\(\sqrt{3}\)</td><td>\(-\)</td></tr>
+        </table>
+      </div>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">1. \(\sin 0 =\) ?</p>
+        <input type="number" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">2. \(\cos 0 =\) ?</p>
+        <input type="number" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

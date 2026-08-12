@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rolul derivatelor de ordinul întâi și doi în studiul funcțiilor – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Analiză</a> / <span>Rolul derivatelor în studiul funcțiilor</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-rolul-derivatelor"></div>
+
+    <article class="lesson">
+      <h1>Rolul derivatelor de ordinul întâi și doi în studiul funcțiilor</h1>
+
+      <h2>1. Derivata întâi și monotonie</h2>
+      <div class="formula">\[
+      f'(x) > 0 \Rightarrow f \text{ strict crescătoare};\qquad
+      f'(x) < 0 \Rightarrow f \text{ strict descrescătoare}
+      \]</div>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 1. \(f(x) = x^2 - 4x + 3\). \(f'(x) = 2x - 4\). Pe ce interval \(f'(x) < 0\)? Calculează soluția ecuației \(2x - 4 = 0\).</p>
+        <input type="number" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(2x - 4 = 0 \Rightarrow x = 2\). Pe \((-\infty, 2)\) f e descrescătoare, pe \((2, \infty)\) crescătoare.</p>
+
+      <h2>2. Puncte de extrem</h2>
+      <p>\(x_0\) este punct de extrem dacă \(f'(x_0) = 0\) și derivata întâi își schimbă semnul la trecerea prin \(x_0\).</p>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">Ex. 2. Pentru \(f(x) = x^2 - 4x + 3\), extremul se atinge în \(x = 2\). Valoarea extremă este \(f(2)\). Calculează.</p>
+        <input type="number" placeholder="f(2) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(2) = 4 - 8 + 3 = -1\). f are minim în \(x=2\).</p>
+
+      <h2>3. Derivata a doua: convexitate / concavitate</h2>
+      <div class="formula">\[
+      f''(x) > 0 \Rightarrow \text{convexă};\qquad f''(x) < 0 \Rightarrow \text{concavă}
+      \]</div>
+
+      <div class="exercise" data-answer="6">
+        <p class="problem">Ex. 3. \(g(x) = x^3 - 3x\). \(g''(x) = 6x\). Care este semnul lui \(g''(1)\)?</p>
+        <input type="number" placeholder="g''(1) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(g''(1) = 6 > 0\), deci \(g\) e convexă în vecinătatea lui \(x=1\).</p>
+
+      <h2>4. Puncte de inflexiune</h2>
+      <p>\(x_0\) este punct de inflexiune dacă \(f''(x_0) = 0\) și \(f''\) își schimbă semnul în \(x_0\).</p>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 4. \(g(x) = x^3 - 3x\). \(g''(x) = 6x = 0 \Rightarrow x = 0\). Valoarea \(g(0)\) este punctul de inflexiune? Calculează \(g(0)\).</p>
+        <input type="number" placeholder="g(0) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(g(0) = 0 - 0 = 0\), deci punctul de inflexiune este \((0, 0)\).</p>
+
+      <h2>5. Tabelul de variație</h2>
+      <p>Se combină semnul lui \(f'\) (monotonie) și al lui \(f''\) (convexitate) pentru a trasa graficul complet al funcției.</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-rolul-derivatelor.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

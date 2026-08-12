@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reducerea la primul cadran – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <style>
+    .formula-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin: 1rem 0;
+    }
+    .formula-grid .formula {
+      margin: 0;
+    }
+    @media (max-width: 600px) {
+      .formula-grid { grid-template-columns: 1fr; }
+    }
+    .cadran-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin: 1.25rem 0;
+      background: var(--bg-card);
+    }
+    .cadran-box h3 {
+      margin-top: 0;
+      color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Geometrie</a> / <span>Reducerea la primul cadran</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="geometrie-reducerea-primul-cadran"></div>
+
+    <article class="lesson">
+      <h1>Reducerea funcțiilor trigonometrice la primul cadran</h1>
+
+      <p>
+        Prin <strong>reducerea la primul cadran</strong> înțelegem exprimarea funcțiilor trigonometrice ale unui unghi oarecare
+        în funcție de valorile funcțiilor trigonometrice ale unui unghi ascuțit (din intervalul \((0^\circ, 90^\circ)\) sau \((0, \frac{\pi}{2})\)).
+        Această tehnică este utilă deoarece cunoaștem valorile funcțiilor trigonometrice pentru unghiurile uzuale din primul cadran.
+      </p>
+
+      <h2>1. Cadranul II \((90^\circ < \alpha < 180^\circ)\)</h2>
+
+      <p>
+        Fie un unghi \(\alpha\) în cadranul al II-lea. Îl scriem ca \(\alpha = \pi - \theta\), unde \(\theta \in (0, \frac{\pi}{2})\).
+        Pe cercul trigonometric, punctul corespunzător lui \(\pi - \theta\) are:
+      </p>
+      <ul>
+        <li>abscisa (cosinusul) negativă, opusă celei a lui \(\theta\)</li>
+        <li>ordonata (sinusul) pozitivă, egală cu cea a lui \(\theta\)</li>
+      </ul>
+
+      <div class="cadran-box">
+        <h3>Formule pentru cadranul II</h3>
+        <div class="formula-grid">
+          <div class="formula">\[ \sin(\pi - \theta) = \sin \theta \]</div>
+          <div class="formula">\[ \cos(\pi - \theta) = -\cos \theta \]</div>
+          <div class="formula">\[ \operatorname{tg}(\pi - \theta) = -\operatorname{tg} \theta \]</div>
+          <div class="formula">\[ \operatorname{ctg}(\pi - \theta) = -\operatorname{ctg} \theta \]</div>
+        </div>
+      </div>
+
+      <h2>2. Cadranul III \((180^\circ < \alpha < 270^\circ)\)</h2>
+
+      <p>
+        Scriem unghiul \(\alpha\) din cadranul al III-lea ca \(\alpha = \pi + \theta\), cu \(\theta \in (0, \frac{\pi}{2})\).
+        Punctul corespunzător lui \(\pi + \theta\) are atât abscisa, cât și ordonata negative.
+      </p>
+
+      <div class="cadran-box">
+        <h3>Formule pentru cadranul III</h3>
+        <div class="formula-grid">
+          <div class="formula">\[ \sin(\pi + \theta) = -\sin \theta \]</div>
+          <div class="formula">\[ \cos(\pi + \theta) = -\cos \theta \]</div>
+          <div class="formula">\[ \operatorname{tg}(\pi + \theta) = \operatorname{tg} \theta \]</div>
+          <div class="formula">\[ \operatorname{ctg}(\pi + \theta) = \operatorname{ctg} \theta \]</div>
+        </div>
+      </div>
+
+      <h2>3. Cadranul IV \((270^\circ < \alpha < 360^\circ)\)</h2>
+
+      <p>
+        Scriem unghiul \(\alpha\) din cadranul al IV-lea ca \(\alpha = 2\pi - \theta\) sau \(\alpha = -\theta\), cu \(\theta \in (0, \frac{\pi}{2})\).
+        Punctul corespunzător are abscisa pozitivă și ordonata negativă.
+      </p>
+
+      <div class="cadran-box">
+        <h3>Formule pentru cadranul IV</h3>
+        <div class="formula-grid">
+          <div class="formula">\[ \sin(2\pi - \theta) = -\sin \theta \]</div>
+          <div class="formula">\[ \cos(2\pi - \theta) = \cos \theta \]</div>
+          <div class="formula">\[ \operatorname{tg}(2\pi - \theta) = -\operatorname{tg} \theta \]</div>
+          <div class="formula">\[ \operatorname{ctg}(2\pi - \theta) = -\operatorname{ctg} \theta \]</div>
+        </div>
+      </div>
+
+      <h2>4. Reducerea pentru unghiuri negative</h2>
+
+      <p>
+        Pentru un unghi negativ \(-\theta\), folosim formulele:
+      </p>
+
+      <div class="cadran-box">
+        <h3>Formule pentru unghiuri negative</h3>
+        <div class="formula-grid">
+          <div class="formula">\[ \sin(-\theta) = -\sin \theta \]</div>
+          <div class="formula">\[ \cos(-\theta) = \cos \theta \]</div>
+          <div class="formula">\[ \operatorname{tg}(-\theta) = -\operatorname{tg} \theta \]</div>
+          <div class="formula">\[ \operatorname{ctg}(-\theta) = -\operatorname{ctg} \theta \]</div>
+        </div>
+      </div>
+
+      <h2>5. Unghiuri mai mari de \(360^\circ\) (sau \(2\pi\))</h2>
+
+      <p>
+        Dacă unghiul depășește \(360^\circ\), scădem multipli de \(360^\circ\) (sau \(2\pi\) radiani)
+        până când obținem un unghi în intervalul \([0^\circ, 360^\circ)\):
+      </p>
+
+      <div class="formula">
+        \[ \sin(\alpha + 2k\pi) = \sin \alpha, \quad \cos(\alpha + 2k\pi) = \cos \alpha, \quad k \in \mathbb{Z} \]
+      </div>
+
+      <p>Apoi reducem rezultatul la primul cadran folosind regulile de mai sus.</p>
+
+      <h2>6. Tabel sinteză al semnelor</h2>
+
+      <div class="formula">
+        \[
+        \begin{array}{|c|c|c|c|c|}
+        \hline
+        \text{Cadranul} & \sin & \cos & \operatorname{tg} & \operatorname{ctg} \\ \hline
+        \text{I } (0, \frac{\pi}{2}) & + & + & + & + \\ \hline
+        \text{II } (\frac{\pi}{2}, \pi) & + & - & - & - \\ \hline
+        \text{III } (\pi, \frac{3\pi}{2}) & - & - & + & + \\ \hline
+        \text{IV } (\frac{3\pi}{2}, 2\pi) & - & + & - & - \\ \hline
+        \end{array}
+        \]
+      </div>
+
+      <h2>7. Exemple rezolvate</h2>
+
+      <h3>Exemplul 1</h3>
+      <p>Să se calculeze \(\sin 150^\circ\).</p>
+      <p><em>Soluție:</em> \(150^\circ = 180^\circ - 30^\circ = \pi - \frac{\pi}{6}\).</p>
+      <p>\(\sin 150^\circ = \sin(180^\circ - 30^\circ) = \sin 30^\circ = \dfrac{1}{2}\).</p>
+
+      <h3>Exemplul 2</h3>
+      <p>Să se calculeze \(\cos 225^\circ\).</p>
+      <p><em>Soluție:</em> \(225^\circ = 180^\circ + 45^\circ = \pi + \frac{\pi}{4}\).</p>
+      <p>\(\cos 225^\circ = \cos(180^\circ + 45^\circ) = -\cos 45^\circ = -\dfrac{\sqrt{2}}{2}\).</p>
+
+      <h3>Exemplul 3</h3>
+      <p>Să se calculeze \(\operatorname{tg} 300^\circ\).</p>
+      <p><em>Soluție:</em> \(300^\circ = 360^\circ - 60^\circ = 2\pi - \frac{\pi}{3}\).</p>
+      <p>\(\operatorname{tg} 300^\circ = \operatorname{tg}(360^\circ - 60^\circ) = -\operatorname{tg} 60^\circ = -\sqrt{3}\).</p>
+
+      <h3>Exemplul 4</h3>
+      <p>Să se calculeze \(\sin \dfrac{7\pi}{6}\).</p>
+      <p><em>Soluție:</em> \(\dfrac{7\pi}{6} = \pi + \dfrac{\pi}{6}\).</p>
+      <p>\(\sin \dfrac{7\pi}{6} = \sin\left(\pi + \dfrac{\pi}{6}\right) = -\sin \dfrac{\pi}{6} = -\dfrac{1}{2}\).</p>
+
+      <h3>Exemplul 5</h3>
+      <p>Să se calculeze \(\cos \dfrac{11\pi}{6}\).</p>
+      <p><em>Soluție:</em> \(\dfrac{11\pi}{6} = 2\pi - \dfrac{\pi}{6}\).</p>
+      <p>\(\cos \dfrac{11\pi}{6} = \cos\left(2\pi - \dfrac{\pi}{6}\right) = \cos \dfrac{\pi}{6} = \dfrac{\sqrt{3}}{2}\).</p>
+
+      <h3>Exemplul 6</h3>
+      <p>Să se calculeze \(\sin \dfrac{13\pi}{4}\).</p>
+      <p><em>Soluție:</em> \(\dfrac{13\pi}{4} = 2\pi + \dfrac{5\pi}{4} = 2\pi + \pi + \dfrac{\pi}{4}\).</p>
+      <p>\(\sin \dfrac{13\pi}{4} = \sin\left(\pi + \dfrac{\pi}{4}\right) = -\sin \dfrac{\pi}{4} = -\dfrac{\sqrt{2}}{2}\).</p>
+
+      <h2>8. Probleme propuse</h2>
+
+      <p><strong>1.</strong> Reduceți la primul cadran și calculați:</p>
+      <p>
+        a) \(\sin 120^\circ\) &ensp; b) \(\cos 135^\circ\) &ensp; c) \(\operatorname{tg} 210^\circ\) &ensp; d) \(\operatorname{ctg} 315^\circ\)
+      </p>
+
+      <p><strong>2.</strong> Reduceți la primul cadran și calculați:</p>
+      <p>
+        a) \(\sin \dfrac{2\pi}{3}\) &ensp; b) \(\cos \dfrac{3\pi}{4}\) &ensp; c) \(\operatorname{tg} \dfrac{5\pi}{6}\) &ensp; d) \(\operatorname{ctg} \dfrac{4\pi}{3}\)
+      </p>
+
+      <p><strong>3.</strong> Reduceți la primul cadran și calculați:</p>
+      <p>
+        a) \(\sin(-30^\circ)\) &ensp; b) \(\cos(-60^\circ)\) &ensp; c) \(\operatorname{tg}(-45^\circ)\) &ensp; d) \(\operatorname{ctg}(-120^\circ)\)
+      </p>
+
+      <p><strong>4.</strong> Reduceți la primul cadran și calculați:</p>
+      <p>
+        a) \(\sin \dfrac{25\pi}{6}\) &ensp; b) \(\cos \dfrac{19\pi}{4}\) &ensp; c) \(\operatorname{tg} \dfrac{17\pi}{3}\) &ensp; d) \(\operatorname{ctg} \dfrac{31\pi}{6}\)
+      </p>
+
+      <p><strong>5.</strong> Stabiliți semnul următoarelor numere, apoi reduceți la primul cadran:</p>
+      <p>
+        a) \(\sin 160^\circ\) &ensp; b) \(\cos 250^\circ\) &ensp; c) \(\operatorname{tg} 310^\circ\) &ensp; d) \(\operatorname{ctg} 190^\circ\)
+      </p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-reducerea-primul-cadran.html" class="btn btn-primary">Mergi la Test</a>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

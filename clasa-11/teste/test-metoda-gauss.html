@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Metoda lui Gauss – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Teste</a> / <span>Test Metoda lui Gauss</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Metoda lui Gauss</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>1. Matricea extinsă se obține adăugând la matricea sistemului:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmg1" value="A" /> A) o linie de zerouri</label>
+        <label><input type="radio" name="qmg1" value="B" /> B) coloana unității</label>
+        <label><input type="radio" name="qmg1" value="C" /> C) coloana termenilor liberi</label>
+        <label><input type="radio" name="qmg1" value="D" /> D) transpusa</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>2. Care transformare NU este o transformare elementară?</h4>
+      <div class="options">
+        <label><input type="radio" name="qmg2" value="A" /> A) Schimbarea a două linii</label>
+        <label><input type="radio" name="qmg2" value="B" /> B) Adunarea a două coloane</label>
+        <label><input type="radio" name="qmg2" value="C" /> C) Înmulțirea unei linii cu un scalar nenul</label>
+        <label><input type="radio" name="qmg2" value="D" /> D) Adunarea unei linii cu un multiplu al alteia</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>3. Sistemul \(x + y = 3\), \(x - y = 1\) are matricea extinsă:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmg3" value="A" /> A) \(\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}\)</label>
+        <label><input type="radio" name="qmg3" value="B" /> B) \(\begin{pmatrix} 1 & 3 \\ 1 & 1 \end{pmatrix}\)</label>
+        <label><input type="radio" name="qmg3" value="C" /> C) \(\begin{pmatrix} 1 & 1 & 1 \end{pmatrix}\)</label>
+        <label><input type="radio" name="qmg3" value="D" /> D) \(\left[\begin{array}{cc|c} 1 & 1 & 3 \\ 1 & -1 & 1 \end{array}\right]\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>4. După \(L_2 \leftarrow L_2 - L_1\) la sistemul anterior, a doua linie devine:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmg4" value="A" /> A) \(0\;\;-2\;\;|\;\;-2\)</label>
+        <label><input type="radio" name="qmg4" value="B" /> B) \(0\;\;2\;\;|\;\;2\)</label>
+        <label><input type="radio" name="qmg4" value="C" /> C) \(-2\;\;0\;\;|\;\;-2\)</label>
+        <label><input type="radio" name="qmg4" value="D" /> D) \(0\;\;0\;\;|\;\;0\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>5. Din \(-2y = -2\) rezultă:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmg5" value="A" /> A) \(y = -2\)</label>
+        <label><input type="radio" name="qmg5" value="B" /> B) \(y = 0\)</label>
+        <label><input type="radio" name="qmg5" value="C" /> C) \(y = -1\)</label>
+        <label><input type="radio" name="qmg5" value="D" /> D) \(y = 1\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>6. Sistemul \(x + y = 3\), \(2x + 2y = 5\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmg6" value="A" /> A) compatibil determinat</label>
+        <label><input type="radio" name="qmg6" value="B" /> B) incompatibil</label>
+        <label><input type="radio" name="qmg6" value="C" /> C) compatibil nedeterminat</label>
+        <label><input type="radio" name="qmg6" value="D" /> D) singular</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>7. Sistemul \(x + y = 3\), \(2x + 2y = 6\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmg7" value="A" /> A) incompatibil</label>
+        <label><input type="radio" name="qmg7" value="B" /> B) compatibil determinat</label>
+        <label><input type="radio" name="qmg7" value="C" /> C) compatibil nedeterminat</label>
+        <label><input type="radio" name="qmg7" value="D" /> D) cu rang 2</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>8. Scopul metodei lui Gauss este aducerea matricei la formă:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmg8" value="A" /> A) diagonală</label>
+        <label><input type="radio" name="qmg8" value="B" /> B) normală Jordan</label>
+        <label><input type="radio" name="qmg8" value="C" /> C) canonică</label>
+        <label><input type="radio" name="qmg8" value="D" /> D) triunghiulară superior</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>9. În sistemul \(x + y + z = 6\), \(2x - y + z = 3\), \(x + 2y - z = 2\), după eliminare se obține \(z = 3\). Atunci \(y =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qmg9" value="A" /> A) 2</label>
+        <label><input type="radio" name="qmg9" value="B" /> B) 1</label>
+        <label><input type="radio" name="qmg9" value="C" /> C) 3</label>
+        <label><input type="radio" name="qmg9" value="D" /> D) 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>10. Soluția sistemului din întrebarea 9:</h4>
+      <div class="options">
+        <label><input type="radio" name="qmg10" value="A" /> A) \(x = 2, y = 1, z = 3\)</label>
+        <label><input type="radio" name="qmg10" value="B" /> B) \(x = 1, y = 2, z = 3\)</label>
+        <label><input type="radio" name="qmg10" value="C" /> C) \(x = 3, y = 2, z = 1\)</label>
+        <label><input type="radio" name="qmg10" value="D" /> D) \(x = -1, y = 2, z = 5\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

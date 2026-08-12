@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecuații iraționale – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../../clasa-10/index.html">Clasa a X-a</a> / <span>Ecuații iraționale</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-ecuatii-irationale"></div>
+
+    <article class="lesson">
+      <h1>Ecuații iraționale</h1>
+
+      <h2>Ce este o ecuație irațională?</h2>
+      <p>O ecuație în care necunoscuta apare sub semnul unui radical (de ordin par sau impar) se numește <strong>ecuație irațională</strong>.</p>
+      <div class="formula">\[\sqrt{x+2} = x,\qquad \sqrt[3]{x-1} = 2,\qquad \sqrt{x+3} + \sqrt{2x-1} = 4\]</div>
+      <p><strong>Domeniul de existență</strong> (C.E.D.) al unei ecuații iraționale este mulțimea valorilor lui \(x\) pentru care toți radicalii de ordin par sunt definiți (expresia de sub radical trebuie să fie \(\ge 0\)) și pentru care numitorii (dacă există) nu se anulează.</p>
+
+      <h2>Metoda generală de rezolvare</h2>
+      <p>Pentru a rezolva o ecuație irațională se izolează radicalul și se ridică ambii membri la o putere potrivită. Ridicarea la o putere <strong>pară</strong> nu este o transformare echivalentă, deci <strong>soluțiile obținute trebuie verificate</strong>.</p>
+
+      <h3>Ridicarea la putere impară</h3>
+      <p>Ridicarea la o putere impară este o transformare echivalentă:</p>
+      <div class="formula">\[\sqrt[2k+1]{f(x)} = g(x) \;\Leftrightarrow\; f(x) = g(x)^{2k+1}\]</div>
+
+      <h3>Ridicarea la putere pară</h3>
+      <p>Pentru radicalul de ordin par avem echivalența:</p>
+      <div class="formula">\[\sqrt[2k]{f(x)} = g(x) \;\Leftrightarrow\;
+\begin{cases}
+g(x) \ge 0 \\
+f(x) = g(x)^{2k}
+\end{cases}\]</div>
+      <p>În particular, pentru \(k=1\):</p>
+      <div class="formula">\[\sqrt{f(x)} = g(x) \;\Leftrightarrow\;
+\begin{cases}
+g(x) \ge 0 \\
+f(x) = [g(x)]^2
+\end{cases}\]</div>
+
+      <h3>Ecuații de forma \(\sqrt{f(x)} = \sqrt{g(x)}\)</h3>
+      <div class="formula">\[\sqrt{f(x)} = \sqrt{g(x)} \;\Leftrightarrow\;
+\begin{cases}
+f(x) \ge 0 \\
+f(x) = g(x)
+\end{cases}\]</div>
+      <p><strong>Observație:</strong> condiția \(f(x) \ge 0\) poate fi înlocuită cu \(g(x) \ge 0\) (oricare dintre ele, după comoditate).</p>
+
+      <h2>Pași de rezolvare</h2>
+      <ol>
+        <li>se determină domeniul de existență al ecuației;</li>
+        <li>se izolează radicalul într-un membru;</li>
+        <li>se ridică ambii membri la puterea corespunzătoare indicelui radicalului;</li>
+        <li>se rezolvă ecuația obținută;</li>
+        <li>se verifică soluțiile găsite (obligatoriu dacă am ridicat la putere pară) și se rețin numai cele care aparțin domeniului de existență.</li>
+      </ol>
+
+      <h2>Exemple rezolvate</h2>
+
+      <p><strong>Exemplul 1.</strong> Rezolvați în \(\mathbb{R}\): \(\sqrt{x+2} = x\).</p>
+      <p><strong>Soluție:</strong></p>
+      <ul>
+        <li>C.E.D.: \(x+2 \ge 0\), deci \(x \ge -2\).</li>
+        <li>Radicalul (ordin 2, par) este egal cu \(x\), deci trebuie ca \(x \ge 0\).</li>
+        <li>Ridicăm la pătrat: \(x+2 = x^2 \;\Rightarrow\; x^2 - x - 2 = 0\), cu soluțiile \(x_1 = -1,\; x_2 = 2\).</li>
+        <li>Verificăm: \(x = -1 \notin [0,\infty)\), deci nu este soluție; \(x = 2\) este soluție: \(\sqrt{4} = 2\) ✓.</li>
+      </ul>
+      <p>Mulțimea soluțiilor este \(S = \{2\}\).</p>
+
+      <p><strong>Exemplul 2.</strong> Rezolvați în \(\mathbb{R}\): \(\sqrt[3]{x-1} = 2\).</p>
+      <p><strong>Soluție:</strong> radicalul are indice impar, deci ridicăm direct la cub (transformare echivalentă, fără condiții):</p>
+      <div class="formula">\[\sqrt[3]{x-1} = 2 \;\Leftrightarrow\; x-1 = 2^3 \;\Leftrightarrow\; x = 9\]</div>
+      <p>Mulțimea soluțiilor este \(S = \{9\}\).</p>
+
+      <p><strong>Exemplul 3.</strong> Rezolvați în \(\mathbb{R}\): \(\sqrt{2x+3} = \sqrt{x+5}\).</p>
+      <p><strong>Soluție:</strong></p>
+      <ul>
+        <li>C.E.D.: \(2x+3 \ge 0\), adică \(x \ge -\frac{3}{2}\).</li>
+        <li>Ridicăm la pătrat: \(2x+3 = x+5 \;\Rightarrow\; x = 2\).</li>
+        <li>Verificăm: \(x = 2 \ge -\frac{3}{2}\) ✓ și \(\sqrt{7} = \sqrt{7}\) ✓.</li>
+      </ul>
+      <p>Mulțimea soluțiilor este \(S = \{2\}\).</p>
+
+      <p><strong>Exemplul 4.</strong> Rezolvați în \(\mathbb{R}\): \(\sqrt{x+6} = x\).</p>
+      <p><strong>Soluție:</strong></p>
+      <ul>
+        <li>C.E.D.: \(x+6 \ge 0\), deci \(x \ge -6\), și \(x \ge 0\) (radicalul este egal cu \(x\)).</li>
+        <li>Ridicăm la pătrat: \(x+6 = x^2 \;\Rightarrow\; x^2 - x - 6 = 0\), cu soluțiile \(x_1 = -2,\; x_2 = 3\).</li>
+        <li>Verificăm: \(x = -2 \notin [0,\infty)\) – nu este soluție; \(x = 3\): \(\sqrt{9} = 3\) ✓.</li>
+      </ul>
+      <p>Mulțimea soluțiilor este \(S = \{3\}\).</p>
+
+      <h2>Substituții utile</h2>
+      <p>Ecuațiile de forma \(a \cdot f(x) + b \cdot \sqrt{f(x)} + c = 0\) se rezolvă cu substituția \(t = \sqrt{f(x)},\; t \ge 0\).</p>
+
+      <p><strong>Exemplul 5.</strong> Rezolvați în \(\mathbb{R}\): \(x - 6\sqrt{x} + 8 = 0\).</p>
+      <p><strong>Soluție:</strong> C.E.D.: \(x \ge 0\). Notăm \(t = \sqrt{x} \ge 0\). Obținem:</p>
+      <div class="formula">\[t^2 - 6t + 8 = 0 \;\Rightarrow\; t_1 = 2,\; t_2 = 4\]</div>
+      <ul>
+        <li>\(t = 2 \;\Rightarrow\; \sqrt{x} = 2 \;\Rightarrow\; x = 4\);</li>
+        <li>\(t = 4 \;\Rightarrow\; \sqrt{x} = 4 \;\Rightarrow\; x = 16\).</li>
+      </ul>
+      <p>Ambele soluții aparțin lui \([0,\infty)\), deci \(S = \{4, 16\}\).</p>
+
+      <p><strong>Exemplul 6.</strong> Rezolvați în \(\mathbb{R}\): \(\sqrt{2x-1} = x - 2\).</p>
+      <p><strong>Soluție:</strong></p>
+      <ul>
+        <li>C.E.D.: \(2x - 1 \ge 0\), adică \(x \ge \frac{1}{2}\), și \(x - 2 \ge 0\), adică \(x \ge 2\).</li>
+        <li>Ridicăm la pătrat: \(2x - 1 = (x-2)^2 = x^2 - 4x + 4 \;\Rightarrow\; x^2 - 6x + 5 = 0\), cu soluțiile \(x_1 = 1,\; x_2 = 5\).</li>
+        <li>Verificăm: \(x = 1 < 2\) – nu este soluție; \(x = 5\): \(\sqrt{9} = 3\) ✓.</li>
+      </ul>
+      <p>Mulțimea soluțiilor este \(S = \{5\}\).</p>
+
+      <h2>Ecuații cu mai mulți radicali</h2>
+      <p>Pentru ecuațiile de forma \(\sqrt{f(x)} + \sqrt{g(x)} = h(x)\) se izolează un radical, se ridică la pătrat, se repetă procedeul până dispar radicalii, apoi <strong>se verifică toate soluțiile</strong>.</p>
+
+      <p><strong>Exemplul 7.</strong> Rezolvați în \(\mathbb{R}\): \(\sqrt{x+1} + \sqrt{x+6} = 5\).</p>
+      <p><strong>Soluție:</strong></p>
+      <ul>
+        <li>C.E.D.: \(x \ge -1\).</li>
+        <li>Izolăm un radical: \(\sqrt{x+1} = 5 - \sqrt{x+6}\) și ridicăm la pătrat:</li>
+      </ul>
+      <div class="formula">\[x + 1 = 25 - 10\sqrt{x+6} + x + 6 \;\Rightarrow\; 10\sqrt{x+6} = 30\]</div>
+      <ul>
+        <li>Deci \(\sqrt{x+6} = 3 \;\Rightarrow\; x + 6 = 9 \;\Rightarrow\; x = 3\).</li>
+        <li>Verificăm: \(\sqrt{4} + \sqrt{9} = 2 + 3 = 5\) ✓.</li>
+      </ul>
+      <p>Mulțimea soluțiilor este \(S = \{3\}\).</p>
+
+      <hr />
+
+      <h2>Exerciții</h2>
+
+      <p><strong>1.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(\sqrt{x} = 3\) &emsp; ii) \(\sqrt{x} = -2\) &emsp; iii) \(\sqrt{3x} = 6\) &emsp; iv) \(\sqrt{\frac{x}{2}} = 4\)</p>
+      <p><strong>b)</strong> i) \(\sqrt[3]{x} = 4\) &emsp; ii) \(\sqrt[3]{2x} = -2\) &emsp; iii) \(\sqrt[4]{x} = 2\) &emsp; iv) \(\sqrt[5]{x} = -1\)</p>
+
+      <p><strong>2.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(\sqrt{x+2} = x\) &emsp; ii) \(\sqrt{x+6} = x\) &emsp; iii) \(\sqrt{x-1} = x - 3\) &emsp; iv) \(\sqrt{2x-1} = x - 2\)</p>
+      <p><strong>b)</strong> i) \(\sqrt{2x+3} = x\) &emsp; ii) \(\sqrt{x+1} = 2x - 1\) &emsp; iii) \(\sqrt{x+5} = x - 1\) &emsp; iv) \(\sqrt{3x+1} = x + 1\)</p>
+
+      <p><strong>3.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(\sqrt{2x+3} = \sqrt{x+5}\) &emsp; ii) \(\sqrt{3x-2} = \sqrt{x+4}\) &emsp; iii) \(\sqrt{5x+1} = \sqrt{2x+10}\)</p>
+      <p><strong>b)</strong> i) \(\sqrt{x^2-1} = \sqrt{x+1}\) &emsp; ii) \(\sqrt{x^2+1} = \sqrt{2x+1}\) &emsp; iii) \(\sqrt{x^2+3x} = \sqrt{2x+6}\)</p>
+
+      <p><strong>4.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(x - 6\sqrt{x} + 8 = 0\) &emsp; ii) \(x - 3\sqrt{x} + 2 = 0\) &emsp; iii) \(x - 2\sqrt{x} - 3 = 0\)</p>
+      <p><strong>b)</strong> i) \(x - 10\sqrt{x} + 9 = 0\) &emsp; ii) \(x + 4\sqrt{x} - 12 = 0\) &emsp; iii) \(4x - 13\sqrt{x} + 3 = 0\)</p>
+
+      <p><strong>5.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(\sqrt[3]{x-1} = 2\) &emsp; ii) \(\sqrt[3]{2x+1} = -3\) &emsp; iii) \(\sqrt[3]{x^2} = 4\)</p>
+      <p><strong>b)</strong> i) \(\sqrt[3]{x} = x\) &emsp; ii) \(\sqrt[3]{x^2 - 1} = 2\) &emsp; iii) \(\sqrt[3]{2x - 1} = 3\)</p>
+
+      <p><strong>6.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(\sqrt{x+3} + \sqrt{2x-1} = 4\) &emsp; ii) \(\sqrt{x+1} + \sqrt{x+6} = 5\) &emsp; iii) \(\sqrt{x-2} + \sqrt{2x+1} = 3\)</p>
+      <p><strong>b)</strong> i) \(\sqrt{x+5} - \sqrt{x} = 1\) &emsp; ii) \(\sqrt{2x+3} - \sqrt{x-1} = 2\)</p>
+
+      <div class="exercise" data-answer="9">
+        <p class="problem"><strong>Verifică ex.1.a.i:</strong> Soluția ecuației \(\sqrt{x} = 3\) este:</p>
+        <input type="text" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

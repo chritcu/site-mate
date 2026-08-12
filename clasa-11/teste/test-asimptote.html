@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Asimptote – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Teste</a> / <span>Test Asimptote</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Asimptote</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>1. \(f(x) = \frac{1}{x-3}\). Asimptota verticală este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qas1" value="A" /> A) \(x = 3\)</label>
+        <label><input type="radio" name="qas1" value="B" /> B) \(x = 1\)</label>
+        <label><input type="radio" name="qas1" value="C" /> C) \(y = 3\)</label>
+        <label><input type="radio" name="qas1" value="D" /> D) \(x = 0\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>2. Dreapta \(x = a\) este asimptotă verticală la graficul lui \(f\) dacă:</h4>
+      <div class="options">
+        <label><input type="radio" name="qas2" value="A" /> A) \(f(a) = \infty\)</label>
+        <label><input type="radio" name="qas2" value="B" /> B) cel puțin o limită laterală în \(a\) este infinită</label>
+        <label><input type="radio" name="qas2" value="C" /> C) \(\displaystyle\lim_{x\to \infty} f(x) = 0\)</label>
+        <label><input type="radio" name="qas2" value="D" /> D) \(f\) este continuă în \(a\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>3. \(f(x) = \frac{1}{x}\). Asimptota orizontală la \(\infty\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qas3" value="A" /> A) \(y = 1\)</label>
+        <label><input type="radio" name="qas3" value="B" /> B) \(x = 0\)</label>
+        <label><input type="radio" name="qas3" value="C" /> C) \(y = 0\)</label>
+        <label><input type="radio" name="qas3" value="D" /> D) \(y = \infty\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>4. \(f(x) = \frac{3x + 1}{x}\). \(\displaystyle\lim_{x\to \infty} f(x) =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qas4" value="A" /> A) 1</label>
+        <label><input type="radio" name="qas4" value="B" /> B) 0</label>
+        <label><input type="radio" name="qas4" value="C" /> C) \(\frac13\)</label>
+        <label><input type="radio" name="qas4" value="D" /> D) 3</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>5. Pentru asimptota oblică \(y = mx + n\), coeficientul \(m\) se calculează cu formula:</h4>
+      <div class="options">
+        <label><input type="radio" name="qas5" value="A" /> A) \(\displaystyle m = \lim_{x\to\infty} \bigl(f(x) - m x\bigr)\)</label>
+        <label><input type="radio" name="qas5" value="B" /> B) \(\displaystyle m = \lim_{x\to\infty} f(x)\)</label>
+        <label><input type="radio" name="qas5" value="C" /> C) \(\displaystyle m = \lim_{x\to\infty} \frac{f(x)}{x}\)</label>
+        <label><input type="radio" name="qas5" value="D" /> D) \(m = f(x_0)\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>6. După ce s-a determinat \(m\), termenul liber \(n\) se calculează cu formula:</h4>
+      <div class="options">
+        <label><input type="radio" name="qas6" value="A" /> A) \(\displaystyle n = \lim_{x\to\infty} \bigl(f(x) - m x\bigr)\)</label>
+        <label><input type="radio" name="qas6" value="B" /> B) \(\displaystyle n = \lim_{x\to\infty} \frac{f(x)}{x}\)</label>
+        <label><input type="radio" name="qas6" value="C" /> C) \(\displaystyle n = \lim_{x\to\infty} \bigl(f(x) \cdot x\bigr)\)</label>
+        <label><input type="radio" name="qas6" value="D" /> D) \(\displaystyle n = \lim_{x\to\infty} f(x)\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>7. \(f(x) = \frac{x^2 + 1}{x}\). Calculează \(m = \displaystyle\lim_{x\to \infty} \frac{f(x)}{x}\).</h4>
+      <div class="options">
+        <label><input type="radio" name="qas7" value="A" /> A) 2</label>
+        <label><input type="radio" name="qas7" value="B" /> B) 1</label>
+        <label><input type="radio" name="qas7" value="C" /> C) 0</label>
+        <label><input type="radio" name="qas7" value="D" /> D) 3</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>8. Pentru aceeași \(f(x) = \frac{x^2 + 1}{x}\), cu \(m = 1\), calculează \(n = \displaystyle\lim_{x\to \infty}\bigl(f(x) - x\bigr)\).</h4>
+      <div class="options">
+        <label><input type="radio" name="qas8" value="A" /> A) 1</label>
+        <label><input type="radio" name="qas8" value="B" /> B) 2</label>
+        <label><input type="radio" name="qas8" value="C" /> C) 0</label>
+        <label><input type="radio" name="qas8" value="D" /> D) \(-1\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>9. \(f(x) = \frac{x^2 + 3x}{x}\). Asimptota oblică este \(y = mx + n\), cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qas9" value="A" /> A) \(m = 1, n = 3\)</label>
+        <label><input type="radio" name="qas9" value="B" /> B) \(m = 3, n = 1\)</label>
+        <label><input type="radio" name="qas9" value="C" /> C) \(m = 1, n = 0\)</label>
+        <label><input type="radio" name="qas9" value="D" /> D) \(m = 1, n = 2\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>10. Funcția rațională \(\frac{P(x)}{Q(x)}\) poate avea asimptotă oblică la \(\infty\) numai dacă diferența gradelor \(\deg P - \deg Q\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qas10" value="A" /> A) 1</label>
+        <label><input type="radio" name="qas10" value="B" /> B) 0</label>
+        <label><input type="radio" name="qas10" value="C" /> C) 2</label>
+        <label><input type="radio" name="qas10" value="D" /> D) oricare</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

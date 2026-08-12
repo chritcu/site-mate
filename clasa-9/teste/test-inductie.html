@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Inducție matematică – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Teste</a> / <span>Test Inducție matematică</span>
+    </div>
+
+    <div class="page-header">
+      <h1>Test Inducție matematică</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>1. Suma \(1 + 2 + 3 + \cdots + n\) este egală cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="q1" value="A" /> A) \(\frac{n(n-1)}{2}\)</label>
+        <label><input type="radio" name="q1" value="B" /> B) \(n^2\)</label>
+        <label><input type="radio" name="q1" value="C" /> C) \(\frac{n(n+1)}{2}\)</label>
+        <label><input type="radio" name="q1" value="D" /> D) \(\frac{n(n+1)(2n+1)}{6}\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>2. Suma \(1 + 3 + 5 + \cdots + (2n-1)\) este egală cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="q2" value="A" /> A) \(\frac{n(n+1)}{2}\)</label>
+        <label><input type="radio" name="q2" value="B" /> B) \(n^2\)</label>
+        <label><input type="radio" name="q2" value="C" /> C) \(2n-1\)</label>
+        <label><input type="radio" name="q2" value="D" /> D) \(n(n+1)\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>3. Suma \(1^2 + 2^2 + 3^2 + \cdots + n^2\) este egală cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="q3" value="A" /> A) \(\left[\frac{n(n+1)}{2}\right]^2\)</label>
+        <label><input type="radio" name="q3" value="B" /> B) \(\frac{n(n+1)}{2}\)</label>
+        <label><input type="radio" name="q3" value="C" /> C) \(n^2\)</label>
+        <label><input type="radio" name="q3" value="D" /> D) \(\frac{n(n+1)(2n+1)}{6}\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>4. Suma \(1^3 + 2^3 + 3^3 + \cdots + n^3\) este egală cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="q4" value="A" /> A) \(\left[\frac{n(n+1)}{2}\right]^2\)</label>
+        <label><input type="radio" name="q4" value="B" /> B) \(\frac{n(n+1)(2n+1)}{6}\)</label>
+        <label><input type="radio" name="q4" value="C" /> C) \(\frac{n(n+1)}{2}\)</label>
+        <label><input type="radio" name="q4" value="D" /> D) \(n^3\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>5. \(1 + 2 + 3 + 4 + 5\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="q5" value="A" /> A) 14</label>
+        <label><input type="radio" name="q5" value="B" /> B) 15</label>
+        <label><input type="radio" name="q5" value="C" /> C) 12</label>
+        <label><input type="radio" name="q5" value="D" /> D) 10</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>6. \(1 + 3 + 5 + 7\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="q6" value="A" /> A) 16</label>
+        <label><input type="radio" name="q6" value="B" /> B) 15</label>
+        <label><input type="radio" name="q6" value="C" /> C) 14</label>
+        <label><input type="radio" name="q6" value="D" /> D) 12</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>7. În metoda inducției matematice, după pasul I (verificare), pasul II presupune:</h4>
+      <div class="options">
+        <label><input type="radio" name="q7" value="A" /> A) \(P(k)\) falsă \(\Rightarrow P(k+1)\) falsă</label>
+        <label><input type="radio" name="q7" value="B" /> B) \(P(k+1)\) adevărată \(\Rightarrow P(k)\) adevărată</label>
+        <label><input type="radio" name="q7" value="C" /> C) \(P(k)\) adevărată \(\Rightarrow P(k+1)\) adevărată</label>
+        <label><input type="radio" name="q7" value="D" /> D) \(P(k)\) adevărată \(\Rightarrow P(k-1)\) adevărată</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>8. Suma \(1 \cdot 2 + 2 \cdot 3 + 3 \cdot 4 + \cdots + n(n+1)\) este egală cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="q8" value="A" /> A) \(\frac{n(n+1)}{2}\)</label>
+        <label><input type="radio" name="q8" value="B" /> B) \(\frac{n(n+1)(2n+1)}{6}\)</label>
+        <label><input type="radio" name="q8" value="C" /> C) \(n(n+1)^2\)</label>
+        <label><input type="radio" name="q8" value="D" /> D) \(\frac{n(n+1)(n+2)}{3}\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>9. Suma primelor \(n\) numere naturale impare este:</h4>
+      <div class="options">
+        <label><input type="radio" name="q9" value="A" /> A) \(n(n+1)\)</label>
+        <label><input type="radio" name="q9" value="B" /> B) \(n^2\)</label>
+        <label><input type="radio" name="q9" value="C" /> C) \(2n-1\)</label>
+        <label><input type="radio" name="q9" value="D" /> D) \(\frac{n(n+1)}{2}\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>10. \(1 + 2 + 3 + \cdots + 10\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="q10" value="A" /> A) 55</label>
+        <label><input type="radio" name="q10" value="B" /> B) 50</label>
+        <label><input type="radio" name="q10" value="C" /> C) 45</label>
+        <label><input type="radio" name="q10" value="D" /> D) 60</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="margin-top: 2rem; text-align: center;">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="margin-top: 1rem; font-size: 1.2rem; font-weight: 700; display: none;"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

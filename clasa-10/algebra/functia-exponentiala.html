@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funcția exponențială – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a X-a</a> / <span>Funcția exponențială</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-functia-exponentiala"></div>
+
+    <article class="lesson">
+      <h1>Funcția exponențială</h1>
+
+      <h2>1. Definiție</h2>
+      <p>Funcția \(f : \mathbb{R} \to (0, \infty)\) de forma:</p>
+      <div class="formula">\[
+f(x) = a^x,\quad a > 0,\; a \neq 1
+\]</div>
+      <p>se numește <strong>funcție exponențială</strong>. Baza \(a\) trebuie să fie pozitivă și diferită de \(1\).</p>
+
+      <h2>2. Proprietăți</h2>
+      <ul>
+        <li>Domeniul de definiție: \(\mathbb{R}\).</li>
+        <li>Imaginea funcției: \((0, \infty)\).</li>
+        <li>\(a^0 = 1\), deci graficul trece prin punctul \((0, 1)\).</li>
+        <li>\(a^1 = a\), deci graficul trece și prin punctul \((1, a)\).</li>
+        <li>Funcția este injectivă și bijectivă de la \(\mathbb{R}\) la \((0, \infty)\).</li>
+      </ul>
+
+      <h2>3. Graficul funcției</h2>
+      <p>Graficul funcției exponențiale are <strong>asimptotă orizontală</strong> dreapta \(y = 0\) (axa \(Ox\)) și trece prin \((0, 1)\).</p>
+      <ul>
+        <li>Dacă \(a > 1\), graficul este crescător și se apropie de axa \(Ox\) la \(-\infty\).</li>
+        <li>Dacă \(0 < a < 1\), graficul este descrescător și se apropie de axa \(Ox\) la \(+\infty\).</li>
+      </ul>
+
+      <h2>4. Monotonia</h2>
+      <ul>
+        <li>Dacă \(a > 1\), funcția este strict crescătoare: pentru \(x_1 < x_2\) avem \(a^{x_1} < a^{x_2}\).</li>
+        <li>Dacă \(0 < a < 1\), funcția este strict descrescătoare: pentru \(x_1 < x_2\) avem \(a^{x_1} > a^{x_2}\).</li>
+      </ul>
+      <p>Această proprietate stă la baza rezolvării ecuațiilor exponențiale: \(a^{f(x)} = a^{g(x)} \Rightarrow f(x) = g(x)\).</p>
+
+      <p><strong>Exemplu:</strong> \(f(x) = 2^x\). \(a = 2 > 1\), deci funcția este strict crescătoare. \(f(0) = 1\), \(f(3) = 8\).</p>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="8">
+        <p class="problem">1. Pentru \(f(x) = 2^x\), calculează \(f(3) =\) ?</p>
+        <input type="number" placeholder="f(3) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">2. Pentru \(f(x) = 7^x\), calculează \(f(0) =\) ?</p>
+        <input type="number" placeholder="f(0) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="0.5">
+        <p class="problem">3. Pentru \(f(x) = 2^x\), calculează \(f(-1) =\) ?</p>
+        <input type="number" placeholder="f(-1) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="0.25">
+        <p class="problem">4. Pentru \(f(x) = \left(\frac{1}{2}\right)^x\), calculează \(f(2) =\) ?</p>
+        <input type="number" placeholder="f(2) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="16">
+        <p class="problem">5. Pentru \(f(x) = 4^x\), calculează \(f(2) =\) ?</p>
+        <input type="number" placeholder="f(2) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

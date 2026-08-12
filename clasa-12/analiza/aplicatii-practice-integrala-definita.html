@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aplicații practice ale integralei definite – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Analiză</a> / <span>Aplicații practice ale integralei definite</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-aplicatii-practice-integrala-definita"></div>
+
+    <article class="lesson">
+      <h1>Aplicații practice ale integralei definite</h1>
+
+      <h2>1. Distanța parcursă</h2>
+      <p>Dacă \(v(t) \ge 0\) este viteza unui mobil, atunci <strong>distanța parcursă</strong> în intervalul de timp \([t_1, t_2]\) este:</p>
+      <div class="formula">\[
+      d = \int_{t_1}^{t_2} v(t)\,dt
+      \]</div>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">Ex. 1. \(v(t) = 2\) m/s pe \([0, 2]\) s. Calculează distanța parcursă.</p>
+        <input type="number" placeholder="d = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(d = \int_0^2 2\,dt = 2t\big|_0^2 = 4\) m.</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 2. \(v(t) = t\) m/s pe \([0, 2]\) s. Calculează distanța parcursă.</p>
+        <input type="number" placeholder="d = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(d = \int_0^2 t\,dt = \frac{t^2}{2}\big|_0^2 = 2\) m.</p>
+
+      <h2>2. Lucrul mecanic</h2>
+      <p>Dacă \(F(x)\) este forța ce acționează pe direcția mișcării, atunci <strong>lucrul mecanic</strong> între \(x = a\) și \(x = b\) este:</p>
+      <div class="formula">\[
+      W = \int_a^b F(x)\,dx
+      \]</div>
+
+      <div class="exercise" data-answer="4.5">
+        <p class="problem">Ex. 3. \(F(x) = x\) N pe \([0, 3]\) m. Calculează lucrul mecanic.</p>
+        <input type="number" placeholder="W = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(W = \int_0^3 x\,dx = \frac{x^2}{2}\big|_0^3 = \frac{9}{2} = 4{,}5\) J.</p>
+
+      <h2>3. Cantitatea de energie</h2>
+      <p>Dacă \(P(t)\) este puterea, atunci <strong>energia consumată</strong> pe durata \([t_1, t_2]\) este:</p>
+      <div class="formula">\[
+      E = \int_{t_1}^{t_2} P(t)\,dt
+      \]</div>
+
+      <h2>4. Exemple rezolvate</h2>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">Ex. 4. \(v(t) = 2t\) m/s pe \([0, 2]\) s. Calculează distanța parcursă.</p>
+        <input type="number" placeholder="d = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(d = \int_0^2 2t\,dt = t^2\big|_0^2 = 4\) m.</p>
+
+      <div class="exercise" data-answer="9">
+        <p class="problem">Ex. 5. \(F(x) = 3\) N pe \([0, 3]\) m. Calculează lucrul mecanic.</p>
+        <input type="number" placeholder="W = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(W = \int_0^3 3\,dx = 3x\big|_0^3 = 9\) J.</p>
+
+      <div class="exercise" data-answer="3">
+        <p class="problem">Ex. 6. \(v(t) = 1\) m/s pe \([0, 3]\) s. Calculează distanța parcursă.</p>
+        <input type="number" placeholder="d = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(d = \int_0^3 1\,dt = 3\) m.</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-aplicatii-practice-integrala-definita.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

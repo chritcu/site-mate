@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aplicații practice ale derivatelor – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Analiză</a> / <span>Aplicații practice ale derivatelor</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-aplicatii-practice-derivate"></div>
+
+    <article class="lesson">
+      <h1>Aplicații practice ale derivatelor</h1>
+
+      <h2>1. Viteza instantanee</h2>
+      <p>Dacă un mobil are legea de mișcare \(s(t)\), atunci viteza instantanee este derivata:</p>
+      <div class="formula">\[
+      v(t) = s'(t)
+      \]</div>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">Ex. 1. \(s(t) = t^2\). Viteza în \(t = 2\) este \(s'(2) = 2t|_{t=2}\). Calculează.</p>
+        <input type="number" placeholder="v = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(s'(t) = 2t\), deci \(s'(2) = 4\).</p>
+
+      <h2>2. Rata de variație (raportul instantaneu)</h2>
+      <div class="exercise" data-answer="6">
+        <p class="problem">Ex. 2. \(N(t) = t^2 + 2\), o populație. Rata instantanee în \(t = 3\) este \(N'(3)\). Calculează.</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(N'(t) = 2t\), deci \(N'(3) = 6\).</p>
+
+      <h2>3. Probleme de optimizare</h2>
+      <p>Pentru maxime și minime practice, se derivează funcția model și se anulează derivata întâi.</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 3. Costul \(C(x) = x^2 - 4x + 10\). Minimul se atinge unde \(C'(x) = 0\), adică \(2x - 4 = 0\). Calculează \(x\).</p>
+        <input type="number" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(2x - 4 = 0 \Rightarrow x = 2\).</p>
+
+      <h2>4. Fizică: accelerație</h2>
+      <div class="formula">\[
+      a(t) = v'(t) = s''(t)
+      \]</div>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 4. \(s(t) = t^2\). \(a(1) = s''(1)\). Știind că \(s''(t) = 2\), calculează \(a(1)\).</p>
+        <input type="number" placeholder="a = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(a(1) = 2\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-aplicatii-practice-derivate.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

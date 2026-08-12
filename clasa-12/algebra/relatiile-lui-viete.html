@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Relațiile lui Viète – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Relațiile lui Viète</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-relatiile-lui-viete"></div>
+
+    <article class="lesson">
+      <h1>Relațiile lui Viète</h1>
+
+      <h2>1. Relațiile lui Viète pentru ecuația de grad 2</h2>
+      <p>Pentru ecuația \(aX^2 + bX + c = 0\), \(a \neq 0\), cu rădăcinile \(x_1, x_2\), au loc <strong>relațiile lui Viète</strong>:</p>
+      <div class="formula">\[
+      x_1 + x_2 = -\frac{b}{a}, \qquad x_1 \cdot x_2 = \frac{c}{a}
+      \]</div>
+      <p>Acestea permit calcularea unor expresii simetrice în rădăcini fără a rezolva ecuația.</p>
+
+      <div class="exercise" data-answer="7">
+        <p class="problem">Ex. 1. Care este suma rădăcinilor ecuației \(X^2 - 7X + 12 = 0\)?</p>
+        <input type="number" placeholder="x1+x2 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1 + x_2 = -\dfrac{-7}{1} = 7\).</p>
+
+      <div class="exercise" data-answer="12">
+        <p class="problem">Ex. 2. Care este produsul rădăcinilor ecuației \(X^2 - 7X + 12 = 0\)?</p>
+        <input type="number" placeholder="x1·x2 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1 \cdot x_2 = \dfrac{12}{1} = 12\).</p>
+
+      <h2>2. Relații utile pentru expresii simetrice</h2>
+      <p>Folosind relațiile lui Viète se calculează expresii de forma:</p>
+      <div class="formula">\[
+      x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1x_2
+      \]</div>
+      <div class="formula">\[
+      x_1^3 + x_2^3 = (x_1 + x_2)^3 - 3x_1x_2(x_1 + x_2)
+      \]</div>
+
+      <div class="exercise" data-answer="13">
+        <p class="problem">Ex. 3. Calculați \(x_1^2 + x_2^2\) pentru ecuația \(X^2 - 5X + 6 = 0\).</p>
+        <input type="number" placeholder="x1²+x2² = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1 + x_2 = 5\), \(x_1x_2 = 6\), deci \(x_1^2 + x_2^2 = 25 - 12 = 13\).</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 4. Calculați \(x_1^2 + x_2^2\) pentru ecuația \(X^2 + 2X + 1 = 0\).</p>
+        <input type="number" placeholder="x1²+x2² = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1 + x_2 = -2\), \(x_1x_2 = 1\), deci \(x_1^2 + x_2^2 = 4 - 2 = 2\).</p>
+
+      <h2>3. Relațiile lui Viète pentru ecuația de grad 3</h2>
+      <p>Pentru ecuația normalizată \(X^3 - s_1 X^2 + s_2 X - s_3 = 0\), cu rădăcinile \(x_1, x_2, x_3\):</p>
+      <div class="formula">\[
+      x_1 + x_2 + x_3 = s_1, \qquad x_1x_2 + x_1x_3 + x_2x_3 = s_2, \qquad x_1x_2x_3 = s_3
+      \]</div>
+      <p>În general, polinomul \(a_n X^n + a_{n-1}X^{n-1} + \ldots + a_0\) are suma rădăcinilor egală cu \(-\dfrac{a_{n-1}}{a_n}\), iar produsul rădăcinilor egal cu \((-1)^n \dfrac{a_0}{a_n}\).</p>
+
+      <div class="exercise" data-answer="6">
+        <p class="problem">Ex. 5. Care este suma rădăcinilor ecuației \(X^3 - 6X^2 + 11X - 6 = 0\)?</p>
+        <input type="number" placeholder="x1+x2+x3 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1 + x_2 + x_3 = 6\). (Rădăcinile reale sunt 1, 2 și 3.)</p>
+
+      <div class="exercise" data-answer="6">
+        <p class="problem">Ex. 6. Care este produsul rădăcinilor ecuației \(X^3 - 6X^2 + 11X - 6 = 0\)?</p>
+        <input type="number" placeholder="x1·x2·x3 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1x_2x_3 = 6\).</p>
+
+      <div class="exercise" data-answer="-3">
+        <p class="problem">Ex. 7. Care este suma rădăcinilor ecuației \(X^3 + 3X^2 - 4 = 0\)?</p>
+        <input type="number" placeholder="x1+x2+x3 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1 + x_2 + x_3 = -3\).</p>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">Ex. 8. Care este produsul rădăcinilor ecuației \(X^3 + 3X^2 - 4 = 0\)?</p>
+        <input type="number" placeholder="x1·x2·x3 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1x_2x_3 = (-1)^3 \cdot \dfrac{-4}{1} = 4\).</p>
+
+      <h2>4. Construirea ecuației cu rădăcini date</h2>
+      <p>Dacă se cunosc rădăcinile \(x_1, x_2\) cu suma \(S\) și produsul \(P\), atunci ecuația de grad 2 căutată este:</p>
+      <div class="formula">\[
+      X^2 - SX + P = 0
+      \]</div>
+
+      <div class="exercise" data-answer="5">
+        <p class="problem">Ex. 9. Ecuația de grad 2 cu rădăcinile 2 și 3 are suma rădăcinilor egală cu?</p>
+        <input type="number" placeholder="S = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(S = 2 + 3 = 5\), iar ecuația este \(X^2 - 5X + 6 = 0\).</p>
+
+      <h2>5. Determinarea parametrilor</h2>
+      <p>Dacă se cunosc relații de tip Viète, se pot determina parametrii ecuației.</p>
+
+      <div class="exercise" data-answer="-3">
+        <p class="problem">Ex. 10. Pentru ce valoare a lui \(k\) ecuația \(X^2 + kX + 2 = 0\) are rădăcina 1?</p>
+        <input type="number" placeholder="k = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1 = 1\) și \(x_1 \cdot x_2 = 2 \Rightarrow x_2 = 2\). Atunci \(k = -(x_1 + x_2) = -3\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-relatiile-lui-viete.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

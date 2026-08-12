@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parte stabilă – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Parte stabilă</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-parte-stabila"></div>
+
+    <article class="lesson">
+      <h1>Parte stabilă</h1>
+
+      <h2>1. Definiție</h2>
+      <p>Fie \(A\) o mulțime nevidă și \(\ast\) o lege de compoziție pe \(A\). O submulțime nevidă \(H \subseteq A\) se numește <strong>parte stabilă</strong> a lui \(A\) în raport cu legea \(\ast\) dacă:</p>
+      <div class="formula">\[
+      x \ast y \in H, \quad \forall\, x, y \in H
+      \]</div>
+      <p>Cu alte cuvinte, aplicând legea pe oricare două elemente din \(H\), rezultatul rămâne tot în \(H\). Spunem că \(H\) este <strong>închisă</strong> față de operația \(\ast\).</p>
+      <p><strong>Observație:</strong> Dacă \(H\) este parte stabilă, atunci restricția \(\ast : H \times H \to H\) este o lege de compoziție pe \(H\), numită lege <strong>indusă</strong> de \(\ast\) pe \(H\).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 1. Pe \((\mathbb{Z}, +)\), fie \(H = \{3k \mid k \in \mathbb{Z}\}\) (multiplii lui 3). Este \(H\) parte stabilă? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <h2>2. Observații și criterii practice</h2>
+      <p><strong>R1.</strong> Mulțimea \(A\) însăși este întotdeauna parte stabilă în raport cu orice lege de compoziție pe \(A\).</p>
+      <p><strong>R2.</strong> Dacă \(\ast\) este asociativă pe \(A\) și \(H\) este parte stabilă, atunci legea indusă pe \(H\) rămâne asociativă. Proprietățile algebrice "se moștenesc" la părți stabile.</p>
+      <p><strong>R3.</strong> Elementul neutru \(e\) al lui \(A\) nu trebuie neapărat să aparțină lui \(H\). De exemplu, pe \((\mathbb{Z}, \cdot)\), mulțimea \(2\mathbb{Z}\) a numerelor pare este parte stabilă, dar \(1 \notin 2\mathbb{Z}\).</p>
+      <p><strong>R4.</strong> Intersecția a două părți stabile \(H_1\) și \(H_2\) este, la rândul ei, o parte stabilă.</p>
+      <p><strong>Criteriu:</strong> Pentru a verifica practic că \(H\) este parte stabilă, verificăm relația \(x \ast y \in H\) pentru elemente <em>oarecare</em> \(x, y \in H\) (nu doar pentru câteva exemple).</p>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 2. Pe \((\mathbb{Z}, +)\), \(H = \{\)numerele impare\(\}\). Este \(H\) parte stabilă? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(1 + 1 = 2\) este par, deci \(1 \ast 1 \notin H\). H nu este parte stabilă.</p>
+
+      <h2>3. Exemple remarcabile</h2>
+      <p>Următoarele mulțimi sunt părți stabile bine cunoscute:</p>
+      <p>\((2\mathbb{Z}, +)\) este parte stabilă a lui \((\mathbb{Z}, +)\); \((\mathbb{Z}, \cdot)\) este parte stabilă a lui \((\mathbb{R}, \cdot)\); \(\mathbb{R}^*_+\) este parte stabilă a lui \((\mathbb{R}^*, \cdot)\); \(\mathbb{N}\) este parte stabilă a lui \((\mathbb{Z}, +)\).</p>
+      <p>O submulțime cu un singur element \(H = \{a\}\) este parte stabilă față de \(\ast\) dacă și numai dacă:</p>
+      <div class="formula">\[
+      a \ast a = a
+      \]</div>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 3. Pe \((\mathbb{Z}, \cdot)\), este \(H = \{0, 1\}\) parte stabilă? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(0 \cdot 0 = 0\), \(0 \cdot 1 = 0\), \(1 \cdot 1 = 1\), toate în \(H\). Da.</p>
+
+      <h2>4. Exemple rezolvate</h2>
+
+      <div class="exercise" data-answer="-3">
+        <p class="problem">Ex. 4. Fie \(x \ast y = x + y + 3\) pe \(\mathbb{R}\). Determinați \(a\) astfel încât \(H = \{a\}\) să fie parte stabilă.</p>
+        <input type="number" placeholder="a = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(a \ast a = a \Rightarrow 2a + 3 = a \Rightarrow a = -3\).</p>
+
+      <div class="exercise" data-answer="-1">
+        <p class="problem">Ex. 5. Fie \(x \ast y = xy + x + y\) pe \(\mathbb{R}\). Determinați \(a\) astfel încât \(H = \mathbb{R} \setminus \{a\}\) să fie parte stabilă.</p>
+        <input type="number" placeholder="a = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x \ast y = (x+1)(y+1) - 1 = a \Leftrightarrow (x+1)(y+1) = a + 1\). Acest lucru nu trebuie să se întâmple pentru \(x, y \neq a\), deci luăm \(a + 1 = 0\), adică \(a = -1\).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 6. Fie \(x \ast y = x + y - 3\) pe \(\mathbb{R}\). Este \(H = \{3\}\) parte stabilă? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(3 \ast 3 = 3 + 3 - 3 = 3 \in H\). Da.</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-parte-stabila.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

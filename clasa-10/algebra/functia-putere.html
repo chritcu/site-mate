@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funcția putere – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a X-a</a> / <span>Funcția putere</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-functia-putere"></div>
+
+    <article class="lesson">
+      <h1>Funcția putere</h1>
+
+      <h2>1. Definiție</h2>
+      <p>Funcția \(f : \mathbb{R} \to \mathbb{R}\) de forma:</p>
+      <div class="formula">\[
+f(x) = x^n,\quad n \in \mathbb{N}^*
+\]</div>
+      <p>se numește <strong>funcție putere</strong>. Pentru \(n = 1\) obținem funcția identică, pentru \(n = 2\) funcția de gradul II particulară, etc.</p>
+
+      <h2>2. Paritate</h2>
+      <ul>
+        <li>Dacă \(n\) este <strong>par</strong>, funcția este pară: \(f(-x) = f(x)\).</li>
+        <li>Dacă \(n\) este <strong>impar</strong>, funcția este impară: \(f(-x) = -f(x)\).</li>
+      </ul>
+
+      <h2>3. Domeniu și imagine</h2>
+      <ul>
+        <li>Domeniul de definiție: \(\mathbb{R}\).</li>
+        <li>Pentru \(n\) par, imaginea este \([0, \infty)\).</li>
+        <li>Pentru \(n\) impar, imaginea este \(\mathbb{R}\).</li>
+      </ul>
+
+      <h2>4. Monotonia</h2>
+      <ul>
+        <li>Pentru \(n\) par: descrescătoare pe \((-\infty, 0]\) și crescătoare pe \([0, \infty)\).</li>
+        <li>Pentru \(n\) impar: strict crescătoare pe \(\mathbb{R}\).</li>
+      </ul>
+
+      <h2>5. Injectivitate și bijectivitate</h2>
+      <p>Funcția \(f(x) = x^n\) cu \(n\) impar este <strong>injectivă și bijectivă</strong> de la \(\mathbb{R}\) la \(\mathbb{R}\), iar inversa ei este funcția radical de ordin \(n\).</p>
+      <p>Funcția \(f(x) = x^n\) cu \(n\) par <strong>nu este injectivă</strong> pe \(\mathbb{R}\); restricția ei la \([0, \infty)\) este bijectivă, inversa fiind \(\sqrt[n]{x}\).</p>
+
+      <p><strong>Exemplu:</strong> \(f(x) = x^3\). Funcție impară, strict crescătoare. \(f(2) = 8\), \(f(-2) = -8\).</p>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="8">
+        <p class="problem">1. Pentru \(f(x) = x^3\), calculează \(f(2) =\) ?</p>
+        <input type="number" placeholder="f(2) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">2. Pentru \(f(x) = x^4\), calculează \(f(-1) =\) ?</p>
+        <input type="number" placeholder="f(-1) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">3. Pentru \(f(x) = x^2\), calculează \(f(0) =\) ?</p>
+        <input type="number" placeholder="f(0) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="9">
+        <p class="problem">4. Pentru \(f(x) = x^2\), calculează \(f(-3) =\) ?</p>
+        <input type="number" placeholder="f(-3) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">5. Pentru \(f(x) = x^5\), calculează \(f(1) =\) ?</p>
+        <input type="number" placeholder="f(1) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

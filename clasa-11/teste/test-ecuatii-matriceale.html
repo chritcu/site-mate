@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Ecuații matriceale – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Teste</a> / <span>Test Ecuații matriceale</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Ecuații matriceale</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>1. Din \(AX = B\), cu \(A\) inversabilă, \(X =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qem1" value="A" /> A) \(BA^{-1}\)</label>
+        <label><input type="radio" name="qem1" value="B" /> B) \(A^{-1}B\)</label>
+        <label><input type="radio" name="qem1" value="C" /> C) \(AB^{-1}\)</label>
+        <label><input type="radio" name="qem1" value="D" /> D) \(B^{-1}A\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>2. Din \(XA = B\), cu \(A\) inversabilă, \(X =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qem2" value="A" /> A) \(BA^{-1}\)</label>
+        <label><input type="radio" name="qem2" value="B" /> B) \(A^{-1}B\)</label>
+        <label><input type="radio" name="qem2" value="C" /> C) \(AB^{-1}\)</label>
+        <label><input type="radio" name="qem2" value="D" /> D) \(A^{-1}BA\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>3. \(A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}\), \(B = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix}\). \(X = A^{-1}B\), cu \(A^{-1} = \begin{pmatrix} 1 & -2 \\ 0 & 1 \end{pmatrix}\). \(X_{11} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qem3" value="A" /> A) 19</label>
+        <label><input type="radio" name="qem3" value="B" /> B) 5</label>
+        <label><input type="radio" name="qem3" value="C" /> C) -9</label>
+        <label><input type="radio" name="qem3" value="D" /> D) 14</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>4. Pentru aceeași ecuație, \(X_{12} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qem4" value="A" /> A) 6</label>
+        <label><input type="radio" name="qem4" value="B" /> B) -8</label>
+        <label><input type="radio" name="qem4" value="C" /> C) 16</label>
+        <label><input type="radio" name="qem4" value="D" /> D) -10</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>5. \(A = \begin{pmatrix} 1 & 0 \\ 2 & 1 \end{pmatrix}\), \(A^{-1} = \begin{pmatrix} 1 & 0 \\ -2 & 1 \end{pmatrix}\). \((A^{-1})_{21} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qem5" value="A" /> A) 2</label>
+        <label><input type="radio" name="qem5" value="B" /> B) -2</label>
+        <label><input type="radio" name="qem5" value="C" /> C) 1</label>
+        <label><input type="radio" name="qem5" value="D" /> D) 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>6. \(2X = B\), cu \(B = \begin{pmatrix} 4 & 6 \\ 8 & 10 \end{pmatrix}\). \(X_{11} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qem6" value="A" /> A) 4</label>
+        <label><input type="radio" name="qem6" value="B" /> B) 8</label>
+        <label><input type="radio" name="qem6" value="C" /> C) 2</label>
+        <label><input type="radio" name="qem6" value="D" /> D) 6</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>7. \(X + A = B\), \(A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\), \(B = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix}\). \(X_{12} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qem7" value="A" /> A) 4</label>
+        <label><input type="radio" name="qem7" value="B" /> B) 6</label>
+        <label><input type="radio" name="qem7" value="C" /> C) 2</label>
+        <label><input type="radio" name="qem7" value="D" /> D) 12</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>8. Din \(AXB = C\), cu \(A, B\) inversabile, \(X =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qem8" value="A" /> A) \(A^{-1}CB^{-1}\)</label>
+        <label><input type="radio" name="qem8" value="B" /> B) \(ACB\)</label>
+        <label><input type="radio" name="qem8" value="C" /> C) \(B^{-1}CA^{-1}\)</label>
+        <label><input type="radio" name="qem8" value="D" /> D) \(A^{-1}BC^{-1}\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>9. Ecuația \(2X - I_2 = A\), cu \(A = \begin{pmatrix} 1 & 0 \\ 0 & 3 \end{pmatrix}\). \(X =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qem9" value="A" /> A) \(\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\)</label>
+        <label><input type="radio" name="qem9" value="B" /> B) \(\begin{pmatrix} 1 & 0 \\ 0 & 2 \end{pmatrix}\)</label>
+        <label><input type="radio" name="qem9" value="C" /> C) \(\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}\)</label>
+        <label><input type="radio" name="qem9" value="D" /> D) \(\begin{pmatrix} 3 & 0 \\ 0 & 6 \end{pmatrix}\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>10. Ecuația \(X - A = O_2\cdot B\), cu \(A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\). \(X =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qem10" value="A" /> A) \(O_2\)</label>
+        <label><input type="radio" name="qem10" value="B" /> B) \(A - O_2\)</label>
+        <label><input type="radio" name="qem10" value="C" /> C) \(A\)</label>
+        <label><input type="radio" name="qem10" value="D" /> D) \(A + O_2\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

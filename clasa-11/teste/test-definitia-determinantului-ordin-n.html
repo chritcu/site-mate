@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Definiția determinantului de ordin \(n\) – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Teste</a> / <span>Test Definiția determinantului</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Definiția determinantului de ordin \(n\)</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>1. Minorul \(M_{ij}\) se obține:</h4>
+      <div class="options">
+        <label><input type="radio" name="qdn1" value="A" /> A) eliminând linia \(i\) și linia \(j\)</label>
+        <label><input type="radio" name="qdn1" value="B" /> B) eliminând coloana \(i\) și linia \(j\)</label>
+        <label><input type="radio" name="qdn1" value="C" /> C) eliminând linia \(i\) și coloana \(j\)</label>
+        <label><input type="radio" name="qdn1" value="D" /> D) eliminând elementul \(a_{ji}\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>2. Cofactorul \(\alpha_{ij} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qdn2" value="A" /> A) \(M_{ij}\)</label>
+        <label><input type="radio" name="qdn2" value="B" /> B) \((-1)^{i+j} M_{ij}\)</label>
+        <label><input type="radio" name="qdn2" value="C" /> C) \((-1)^{ij} M_{ij}\)</label>
+        <label><input type="radio" name="qdn2" value="D" /> D) \((i+j) M_{ij}\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>3. Dezvoltarea lui \(\det A\) după prima linie:</h4>
+      <div class="options">
+        <label><input type="radio" name="qdn3" value="A" /> A) \(\sum_{j} a_{ij}\)</label>
+        <label><input type="radio" name="qdn3" value="B" /> B) \(\sum_{j} \alpha_{ij}\)</label>
+        <label><input type="radio" name="qdn3" value="C" /> C) \(\prod_{j} a_{1j}\alpha_{1j}\)</label>
+        <label><input type="radio" name="qdn3" value="D" /> D) \(\sum_{j} a_{1j}\alpha_{1j}\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>4. Pentru \(A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\), minorul \(M_{12} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qdn4" value="A" /> A) 4</label>
+        <label><input type="radio" name="qdn4" value="B" /> B) 3</label>
+        <label><input type="radio" name="qdn4" value="C" /> C) 1</label>
+        <label><input type="radio" name="qdn4" value="D" /> D) 2</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>5. \(\det(A^T)\) față de \(\det A\):</h4>
+      <div class="options">
+        <label><input type="radio" name="qdn5" value="A" /> A) egal</label>
+        <label><input type="radio" name="qdn5" value="B" /> B) opus</label>
+        <label><input type="radio" name="qdn5" value="C" /> C) dublu</label>
+        <label><input type="radio" name="qdn5" value="D" /> D) nul</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>6. Dacă \(\det A = 5\), atunci \(\det(A^T) =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qdn6" value="A" /> A) -5</label>
+        <label><input type="radio" name="qdn6" value="B" /> B) 25</label>
+        <label><input type="radio" name="qdn6" value="C" /> C) 5</label>
+        <label><input type="radio" name="qdn6" value="D" /> D) 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>7. \(A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{pmatrix}\). Minorul \(M_{11} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qdn7" value="A" /> A) 0</label>
+        <label><input type="radio" name="qdn7" value="B" /> B) \(5\cdot10 - 6\cdot 8\)</label>
+        <label><input type="radio" name="qdn7" value="C" /> C) \(1\cdot(5\cdot10 - 6\cdot8)\)</label>
+        <label><input type="radio" name="qdn7" value="D" /> D) \(4\cdot8 - 5\cdot7\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>8. \(M_{12}\) pentru matricea din ex. 7 este \(4\cdot 10 - 6\cdot 7\). Valoarea ei este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qdn8" value="A" /> A) -2</label>
+        <label><input type="radio" name="qdn8" value="B" /> B) 2</label>
+        <label><input type="radio" name="qdn8" value="C" /> C) 40</label>
+        <label><input type="radio" name="qdn8" value="D" /> D) 42</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>9. \(\det A\) pentru matricea din ex. 7 este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qdn9" value="A" /> A) 2</label>
+        <label><input type="radio" name="qdn9" value="B" /> B) 3</label>
+        <label><input type="radio" name="qdn9" value="C" /> C) -3</label>
+        <label><input type="radio" name="qdn9" value="D" /> D) 8</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>10. Dezvoltarea determinantului se poate face după:</h4>
+      <div class="options">
+        <label><input type="radio" name="qdn10" value="A" /> A) doar prima linie</label>
+        <label><input type="radio" name="qdn10" value="B" /> B) doar prima coloană</label>
+        <label><input type="radio" name="qdn10" value="C" /> C) doar diagonala principală</label>
+        <label><input type="radio" name="qdn10" value="D" /> D) orice linie sau coloană</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

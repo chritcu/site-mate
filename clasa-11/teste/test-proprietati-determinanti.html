@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Proprietățile determinanților – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Teste</a> / <span>Test Proprietățile determinanților</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Proprietățile determinanților</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>1. Dacă \(\det A = 5\), atunci \(\det(A^T) =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpd1" value="A" /> A) -5</label>
+        <label><input type="radio" name="qpd1" value="B" /> B) 5</label>
+        <label><input type="radio" name="qpd1" value="C" /> C) 10</label>
+        <label><input type="radio" name="qpd1" value="D" /> D) 25</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>2. Schimbând două linii între ele, determinantul:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpd2" value="A" /> A) rămâne neschimbat</label>
+        <label><input type="radio" name="qpd2" value="B" /> B) se dublează</label>
+        <label><input type="radio" name="qpd2" value="C" /> C) își schimbă semnul</label>
+        <label><input type="radio" name="qpd2" value="D" /> D) devine 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>3. \(\det\begin{pmatrix} 1 & 2 \\ 1 & 2 \end{pmatrix} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpd3" value="A" /> A) 0</label>
+        <label><input type="radio" name="qpd3" value="B" /> B) 1</label>
+        <label><input type="radio" name="qpd3" value="C" /> C) 2</label>
+        <label><input type="radio" name="qpd3" value="D" /> D) -2</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>4. Dacă două linii sunt identice, determinantul este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpd4" value="A" /> A) 1</label>
+        <label><input type="radio" name="qpd4" value="B" /> B) produsul lor</label>
+        <label><input type="radio" name="qpd4" value="C" /> C) suma lor</label>
+        <label><input type="radio" name="qpd4" value="D" /> D) 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>5. Pentru o matrice \(2\times 2\) cu \(\det A = 2\), \(\det(2A) =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpd5" value="A" /> A) 2</label>
+        <label><input type="radio" name="qpd5" value="B" /> B) 8</label>
+        <label><input type="radio" name="qpd5" value="C" /> C) 4</label>
+        <label><input type="radio" name="qpd5" value="D" /> D) 16</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>6. \(\det(AB) =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpd6" value="A" /> A) \(\det A + \det B\)</label>
+        <label><input type="radio" name="qpd6" value="B" /> B) \(\det A - \det B\)</label>
+        <label><input type="radio" name="qpd6" value="C" /> C) \(\det A \cdot \det B\)</label>
+        <label><input type="radio" name="qpd6" value="D" /> D) \(\det B\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>7. Dacă \(\det A = 2\) și \(\det B = 3\), atunci \(\det(AB) =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpd7" value="A" /> A) 6</label>
+        <label><input type="radio" name="qpd7" value="B" /> B) 5</label>
+        <label><input type="radio" name="qpd7" value="C" /> C) 9</label>
+        <label><input type="radio" name="qpd7" value="D" /> D) 1</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>8. Scoțând factorul \(\lambda\) de pe o linie a matricei, determinantul:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpd8" value="A" /> A) se înmulțește cu \(\lambda\)</label>
+        <label><input type="radio" name="qpd8" value="B" /> B) se împarte la \(\lambda\)</label>
+        <label><input type="radio" name="qpd8" value="C" /> C) rămâne neschimbat</label>
+        <label><input type="radio" name="qpd8" value="D" /> D) devine 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>9. Adunând unui rând un multiplu al altui rând, determinantul:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpd9" value="A" /> A) se înjumătățește</label>
+        <label><input type="radio" name="qpd9" value="B" /> B) se dublează</label>
+        <label><input type="radio" name="qpd9" value="C" /> C) rămâne neschimbat</label>
+        <label><input type="radio" name="qpd9" value="D" /> D) devine 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>10. \(\det A = 4\). După ce adunăm de 3 ori linia 1 la linia 2, determinantul devine:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpd10" value="A" /> A) 4</label>
+        <label><input type="radio" name="qpd10" value="B" /> B) 12</label>
+        <label><input type="radio" name="qpd10" value="C" /> C) 16</label>
+        <label><input type="radio" name="qpd10" value="D" /> D) 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

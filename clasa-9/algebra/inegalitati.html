@@ -1,0 +1,187 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inegalități – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Inegalități</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-inegalitati"></div>
+
+    <article class="lesson">
+      <h1>Inegalități</h1>
+
+      <h2>I. Termeni pozitivi</h2>
+      <div class="formula">\[
+x^2 \geq 0,\quad \forall x \in \mathbb{R}
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow x = 0\).</p>
+      <div class="formula">\[
+x_1^2 + x_2^2 + \ldots + x_n^2 \geq 0,\quad \forall x_k \in \mathbb{R},\; k = \overline{1,n},\; n \in \mathbb{N},\; n \geq 2
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow x_1 = x_2 = \ldots = x_n = 0\).</p>
+
+      <h2>II. Suma de 3 pătrate</h2>
+      <div class="formula">\[
+x^2 + y^2 + z^2 \geq xy + xz + yz,\quad \forall x, y, z \in \mathbb{R}
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow x = y = z\).</p>
+
+      <h2>III. Termen pozitiv adunat cu inversul</h2>
+      <div class="formula">\[
+x + \frac{1}{x} \geq 2,\quad \forall x \in \mathbb{R}_+^*
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow x = 1\).</p>
+      <div class="formula">\[
+\frac{x}{y} + \frac{y}{x} \geq 2,\quad \forall x, y \in \mathbb{R}_+^*
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow x = y\).</p>
+
+      <h2>IV. Produs de sume cu termeni inverși</h2>
+      <div class="formula">\[
+(x + y)\left(\frac{1}{x} + \frac{1}{y}\right) \geq 2^2,\quad \forall x, y \in \mathbb{R}_+^*
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow x = y\).</p>
+      <div class="formula">\[
+(x + y + z)\left(\frac{1}{x} + \frac{1}{y} + \frac{1}{z}\right) \geq 3^2,\quad \forall x, y, z \in \mathbb{R}_+^*
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow x = y = z\).</p>
+      <div class="formula">\[
+(x_1 + \ldots + x_n)\left(\frac{1}{x_1} + \ldots + \frac{1}{x_n}\right) \geq n^2,\quad \forall x_k \in \mathbb{R}_+^*,\; k = \overline{1,n},\; n \in \mathbb{N},\; n \geq 2
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow x_1 = x_2 = \ldots = x_n\).</p>
+
+      <h2>V. Inegalitatea mediilor</h2>
+      <div class="formula">\[
+\max(x, y) \geq m_p \geq m_a \geq m_g \geq m_h \geq \min(x, y),\quad \forall x, y \in \mathbb{R}_+^*
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow x = y\).</p>
+      <p>unde:</p>
+      <ul>
+        <li>\(m_h = \dfrac{2}{\frac{1}{x} + \frac{1}{y}}\) — media armonică</li>
+        <li>\(m_g = \sqrt{xy}\) — media geometrică</li>
+        <li>\(m_a = \dfrac{x + y}{2}\) — media aritmetică</li>
+        <li>\(m_p = \sqrt{\dfrac{x^2 + y^2}{2}}\) — media pătratică</li>
+        <li>\(\min(x, y) = \begin{cases} x, & x \leq y \\ y, & x > y \end{cases}\)</li>
+        <li>\(\max(x, y) = \begin{cases} y, & x \leq y \\ x, & x > y \end{cases}\)</li>
+      </ul>
+
+      <h2>VI. Inegalitatea Titu Andreescu</h2>
+      <div class="formula">\[
+\frac{a^2}{x} + \frac{b^2}{y} \geq \frac{(a + b)^2}{x + y},\quad \forall a, b \in \mathbb{R},\; \forall x, y \in \mathbb{R}_+^*
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow \dfrac{a}{x} = \dfrac{b}{y}\).</p>
+      <div class="formula">\[
+\frac{a^2}{x} + \frac{b^2}{y} + \frac{c^2}{z} \geq \frac{(a + b + c)^2}{x + y + z},\quad \forall a, b, c \in \mathbb{R},\; \forall x, y, z \in \mathbb{R}_+^*
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow \dfrac{a}{x} = \dfrac{b}{y} = \dfrac{c}{z}\).</p>
+      <div class="formula">\[
+\frac{a_1^2}{x_1} + \ldots + \frac{a_n^2}{x_n} \geq \frac{(a_1 + \ldots + a_n)^2}{x_1 + \ldots + x_n},\quad \forall a_k \in \mathbb{R},\; \forall x_k \in \mathbb{R}_+^*,\; k = \overline{1,n},\; n \geq 2
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow \dfrac{a_1}{x_1} = \ldots = \dfrac{a_n}{x_n}\).</p>
+
+      <h2>VII. Inegalitatea Radon</h2>
+      <div class="formula">\[
+\frac{a^p}{x^{p-1}} + \frac{b^p}{y^{p-1}} \geq \frac{(a + b)^p}{(x + y)^{p-1}},\quad \forall a, b \in \mathbb{R},\; \forall x, y \in \mathbb{R}_+^*,\; p \in \mathbb{R}_+^*
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow \dfrac{a}{x} = \dfrac{b}{y}\).</p>
+      <div class="formula">\[
+\frac{a_1^p}{x_1^{p-1}} + \ldots + \frac{a_n^p}{x_n^{p-1}} \geq \frac{(a_1 + \ldots + a_n)^p}{(x_1 + \ldots + x_n)^{p-1}},\quad \forall a_k \in \mathbb{R},\; \forall x_k \in \mathbb{R}_+^*,\; k = \overline{1,n},\; n \geq 2,\; p \in \mathbb{R}_+^*
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow \dfrac{a_1}{x_1} = \ldots = \dfrac{a_n}{x_n}\).</p>
+
+      <h2>VIII. Inegalitatea Cauchy-Buniakovski-Schwarz (CBS)</h2>
+      <div class="formula">\[
+(a^2 + b^2)(x^2 + y^2) \geq (ax + by)^2,\quad \forall a, b, x, y \in \mathbb{R}
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow \dfrac{a}{x} = \dfrac{b}{y}\).</p>
+      <div class="formula">\[
+(a_1^2 + \ldots + a_n^2)(x_1^2 + \ldots + x_n^2) \geq (a_1 x_1 + \ldots + a_n x_n)^2,\quad \forall a_k, x_k \in \mathbb{R},\; k = \overline{1,n},\; n \geq 2
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow \dfrac{a_1}{x_1} = \ldots = \dfrac{a_n}{x_n}\).</p>
+      <p><em>Observație:</em> se obțin inegalități folositoare pentru cazurile \(x = y = 1, \ldots\)</p>
+
+      <h2>IX. Inegalitate CBS cu radicali</h2>
+      <div class="formula">\[
+\sqrt{a + b} \cdot \sqrt{x + y} \geq \sqrt{ax} + \sqrt{by},\quad \forall a, b, x, y \in \mathbb{R}_+
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow \dfrac{a}{x} = \dfrac{b}{y}\).</p>
+      <div class="formula">\[
+\sqrt{a_1 + \ldots + a_n} \cdot \sqrt{x_1 + \ldots + x_n} \geq \sqrt{a_1 x_1} + \ldots + \sqrt{a_n x_n},\quad \forall a_k, x_k \in \mathbb{R}_+,\; k = \overline{1,n},\; n \geq 2
+\]</div>
+      <p>Egalitatea are loc \(\Leftrightarrow \dfrac{a_1}{x_1} = \ldots = \dfrac{a_n}{x_n}\).</p>
+
+      <hr />
+
+      <h2>Exerciții</h2>
+
+      <p><strong>1.</strong> Arătați că:</p>
+      <p>a) \(9a^2 + 25 \geq 30a,\; \forall a \in \mathbb{R}\)</p>
+      <p>b) \(16a^2 + 9 \geq 24a,\; \forall a \in \mathbb{R}\)</p>
+      <p>c) \(100a^2 + 121 \geq 220a,\; \forall a \in \mathbb{R}\)</p>
+
+      <p><strong>2.</strong> Arătați că:</p>
+      <p>a) \(16a^2 + 25b^2 \geq 40ab,\; \forall a, b \in \mathbb{R}\)</p>
+      <p>b) \(64a^2 + 49b^2 \geq 112ab,\; \forall a, b \in \mathbb{R}\)</p>
+      <p>c) \(16a^2 + 625b^2 \geq 200ab,\; \forall a, b \in \mathbb{R}\)</p>
+
+      <p><strong>3.</strong> Arătați că:</p>
+      <p>a) \(a + 7 \geq 2\sqrt{7a},\; \forall a \in \mathbb{R}_+\)</p>
+      <p>b) \(3a + 5 \geq \sqrt{60a},\; \forall a \in \mathbb{R}_+\)</p>
+      <p>c) \(10a + 1 \geq \sqrt{40a},\; \forall a \in \mathbb{R}_+\)</p>
+
+      <p><strong>4.</strong> Arătați că:</p>
+      <p>a) \(\dfrac{a + 5}{2} \geq \sqrt{5a},\; \forall a \in \mathbb{R}_+\)</p>
+      <p>b) \(\dfrac{a + 2b}{2} \geq \sqrt{2ab},\; \forall a, b \in \mathbb{R}_+\)</p>
+      <p>c) \(\dfrac{4a + 9b}{2} \geq 6\sqrt{ab},\; \forall a, b \in \mathbb{R}_+\)</p>
+
+      <p><strong>5.</strong> Arătați că:</p>
+      <p>a) \(5a + 7b \geq 2\sqrt{35ab},\; \forall a, b \in \mathbb{R}_+\)</p>
+      <p>b) \(2a + 5b \geq 2\sqrt{10ab},\; \forall a, b \in \mathbb{R}_+\)</p>
+      <p>c) \(11a + 10b \geq \sqrt{440ab},\; \forall a, b \in \mathbb{R}_+\)</p>
+
+      <p><strong>6.</strong> Arătați că:</p>
+      <p>a) \(8a^2 + 9b^2 \geq \sqrt{288}\,ab,\; \forall a, b \in \mathbb{R}_+\)</p>
+      <p>b) \(10a^2 + 11b^2 \geq \sqrt{440}\,ab,\; \forall a, b \in \mathbb{R}_+\)</p>
+      <p>c) \(12a^2 + 13b^2 \geq 2\sqrt{156}\,ab,\; \forall a, b \in \mathbb{R}_+\)</p>
+
+      <p><strong>7.</strong> Arătați că:</p>
+      <p>a) \(\sqrt{\dfrac{a + b}{2}} \geq \dfrac{\sqrt{a} + \sqrt{b}}{2},\; \forall a, b \in \mathbb{R}_+\)</p>
+      <p>b) \(\sqrt{\dfrac{a + 2b}{2}} \geq \dfrac{\sqrt{a} + \sqrt{2b}}{2},\; \forall a, b \in \mathbb{R}_+\)</p>
+      <p>c) \(\sqrt{\dfrac{2a + 3b}{2}} \geq \dfrac{\sqrt{2a} + \sqrt{3b}}{2},\; \forall a, b \in \mathbb{R}_+\)</p>
+
+      <p><strong>8.</strong> Arătați că:</p>
+      <p>a) \(\sqrt{\dfrac{3a^2 + 5b^2}{2}} \geq \dfrac{\sqrt{3}\,a + \sqrt{5}\,b}{2},\; \forall a, b \in \mathbb{R}_+\)</p>
+      <p>b) \(\sqrt{\dfrac{6a^2 + 7b^2}{2}} \geq \dfrac{\sqrt{6}\,a + \sqrt{7}\,b}{2},\; \forall a, b \in \mathbb{R}_+\)</p>
+      <p>c) \(\sqrt{\dfrac{4a^2 + 9b^2}{2}} \geq \dfrac{2a + 3b}{2},\; \forall a, b \in \mathbb{R}_+\)</p>
+
+      <p><strong>9.</strong> Arătați că:</p>
+      <p>a) \(\dfrac{1}{\sqrt{ab}} \geq \dfrac{2}{a + b},\; \forall a, b \in \mathbb{R}_+^*\)</p>
+      <p>b) \(\dfrac{1}{\sqrt{3ab}} \geq \dfrac{2}{a + 3b},\; \forall a, b \in \mathbb{R}_+^*\)</p>
+      <p>c) \(\dfrac{1}{10\sqrt{ab}} \geq \dfrac{2}{25a + 4b},\; \forall a, b \in \mathbb{R}_+^*\)</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

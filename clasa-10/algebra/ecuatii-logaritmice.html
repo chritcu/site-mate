@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecuații logaritmice – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../../clasa-10/index.html">Clasa a X-a</a> / <span>Ecuații logaritmice</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-ecuatii-logaritmice"></div>
+
+    <article class="lesson">
+      <h1>Ecuații logaritmice</h1>
+
+      <h2>Ce este o ecuație logaritmică?</h2>
+      <p>O ecuație în care necunoscuta apare sub semnul logaritmului (în argument sau în bază) se numește <strong>ecuație logaritmică</strong>.</p>
+      <div class="formula">\[\log_2 x = 3,\qquad \log_3(x-1) = 2,\qquad \log_2 x + \log_2(x-1) = 1\]</div>
+
+      <h2>Condițiile de existență (C.E.D.)</h2>
+      <p>Logaritmul \(\log_a b\) este definit dacă și numai dacă:</p>
+      <ul>
+        <li>baza \(a > 0,\; a \neq 1\);</li>
+        <li>argumentul \(b > 0\).</li>
+      </ul>
+      <p>Înainte de a rezolva o ecuație logaritmică determinăm <strong>domeniul de existență</strong>, apoi verificăm soluțiile găsite față de acest domeniu.</p>
+
+      <h2>Ecuația fundamentală \(\log_a x = b\)</h2>
+      <div class="formula">\[\log_a f(x) = b \;\Leftrightarrow\; f(x) = a^b,\quad a > 0,\; a \neq 1\]</div>
+      <p>Soluția obținută trebuie să satisfacă condițiile de existență (\(f(x) > 0\)).</p>
+
+      <h2>Ecuația \(\log_a f(x) = \log_a g(x)\)</h2>
+      <div class="formula">\[\log_a f(x) = \log_a g(x) \;\Leftrightarrow\;
+\begin{cases}
+f(x) > 0 \\
+f(x) = g(x)
+\end{cases}\]</div>
+      <p><strong>Observație:</strong> egalitatea logaritmilor cu aceeași bază este echivalentă cu egalitatea argumentelor, dar numai în condițiile de existență.</p>
+
+      <h2>Metode de rezolvare</h2>
+
+      <h3>1. Aplicarea definiției</h3>
+      <p>Scriem \(\log_a f(x) = b \;\Rightarrow\; f(x) = a^b\) și rezolvăm ecuația algebrică obținută.</p>
+
+      <h3>2. Reducerea la aceeași bază</h3>
+      <p>Folosind proprietățile logaritmilor (sumă, diferență, putere) aducem ecuația la forma \(\log_a f(x) = \log_a g(x)\) și egalăm argumentele.</p>
+      <div class="formula">\[\log_a A + \log_a B = \log_a(AB),\qquad \log_a A - \log_a B = \log_a\frac{A}{B},\qquad c\log_a A = \log_a A^c\]</div>
+
+      <h3>3. Substituția \(t = \log_a x\)</h3>
+      <p>Pentru ecuațiile de forma \(A \cdot \log_a^2 x + B \cdot \log_a x + C = 0\) notăm \(t = \log_a x\).</p>
+
+      <h3>4. Ecuații cu logaritmi în bază</h3>
+      <p>Dacă necunoscuta apare și în bază, se impun condițiile \(x > 0,\; x \neq 1\) și se folosește definiția.</p>
+
+      <h2>Exemple rezolvate</h2>
+
+      <p><strong>Exemplul 1.</strong> Rezolvați în \(\mathbb{R}\): \(\log_2 x = 3\).</p>
+      <p><strong>Soluție:</strong> C.E.D.: \(x > 0\). Aplicăm definiția:</p>
+      <div class="formula">\[\log_2 x = 3 \;\Leftrightarrow\; x = 2^3 = 8\]</div>
+      <p>\(x = 8 > 0\), deci \(S = \{8\}\).</p>
+
+      <p><strong>Exemplul 2.</strong> Rezolvați în \(\mathbb{R}\): \(\log_3(x-1) = 2\).</p>
+      <p><strong>Soluție:</strong> C.E.D.: \(x - 1 > 0\), adică \(x > 1\).</p>
+      <div class="formula">\[\log_3(x-1) = 2 \;\Leftrightarrow\; x - 1 = 3^2 = 9 \;\Leftrightarrow\; x = 10\]</div>
+      <p>\(x = 10 > 1\), deci \(S = \{10\}\).</p>
+
+      <p><strong>Exemplul 3.</strong> Rezolvați în \(\mathbb{R}\): \(\log_2(x+1) + \log_2(x-1) = 3\).</p>
+      <p><strong>Soluție:</strong> C.E.D.: \(x > 1\). Aducem la aceeași bază:</p>
+      <div class="formula">\[\log_2[(x+1)(x-1)] = 3 \;\Leftrightarrow\; x^2 - 1 = 2^3 = 8 \;\Leftrightarrow\; x^2 = 9\]</div>
+      <p>Soluțiile ecuației algebrice sunt \(x = \pm 3\). Doar \(x = 3\) aparține domeniului \(x > 1\).</p>
+      <p>Mulțimea soluțiilor este \(S = \{3\}\).</p>
+
+      <p><strong>Exemplul 4.</strong> Rezolvați în \(\mathbb{R}\): \(\log_3 x + \log_3(x-2) = 1\).</p>
+      <p><strong>Soluție:</strong> C.E.D.: \(x > 2\).</p>
+      <div class="formula">\[\log_3[x(x-2)] = 1 \;\Leftrightarrow\; x^2 - 2x = 3 \;\Leftrightarrow\; x^2 - 2x - 3 = 0\]</div>
+      <p>Soluțiile sunt \(x = -1\) și \(x = 3\). Doar \(x = 3 > 2\) convine.</p>
+      <p>Mulțimea soluțiilor este \(S = \{3\}\).</p>
+
+      <p><strong>Exemplul 5.</strong> Rezolvați în \(\mathbb{R}\): \(\log_2 x - \log_2(x-1) = 1\).</p>
+      <p><strong>Soluție:</strong> C.E.D.: \(x > 1\).</p>
+      <div class="formula">\[\log_2\frac{x}{x-1} = 1 \;\Leftrightarrow\; \frac{x}{x-1} = 2 \;\Leftrightarrow\; x = 2x - 2 \;\Leftrightarrow\; x = 2\]</div>
+      <p>\(x = 2 > 1\), deci \(S = \{2\}\).</p>
+
+      <p><strong>Exemplul 6.</strong> Rezolvați în \(\mathbb{R}\): \(\log_2^2 x - 3\log_2 x + 2 = 0\).</p>
+      <p><strong>Soluție:</strong> C.E.D.: \(x > 0\). Notăm \(t = \log_2 x\):</p>
+      <div class="formula">\[t^2 - 3t + 2 = 0 \;\Rightarrow\; t_1 = 1,\; t_2 = 2\]</div>
+      <ul>
+        <li>\(t = 1 \;\Rightarrow\; \log_2 x = 1 \;\Rightarrow\; x = 2\);</li>
+        <li>\(t = 2 \;\Rightarrow\; \log_2 x = 2 \;\Rightarrow\; x = 4\).</li>
+      </ul>
+      <p>Ambele soluții sunt pozitive, deci \(S = \{2, 4\}\).</p>
+
+      <p><strong>Exemplul 7.</strong> Rezolvați în \(\mathbb{R}\): \(\log_2(\log_3 x) = 0\).</p>
+      <p><strong>Soluție:</strong> C.E.D.: \(\log_3 x > 0\), adică \(x > 1\).</p>
+      <div class="formula">\[\log_2(\log_3 x) = 0 \;\Leftrightarrow\; \log_3 x = 2^0 = 1 \;\Leftrightarrow\; x = 3\]</div>
+      <p>\(x = 3 > 1\), deci \(S = \{3\}\).</p>
+
+      <p><strong>Exemplul 8.</strong> Rezolvați în \(\mathbb{R}\): \(\log_x 4 = 2\).</p>
+      <p><strong>Soluție:</strong> C.E.D.: \(x > 0,\; x \neq 1\).</p>
+      <div class="formula">\[\log_x 4 = 2 \;\Leftrightarrow\; x^2 = 4 \;\Leftrightarrow\; x = \pm 2\]</div>
+      <p>Doar \(x = 2\) respectă \(x > 0,\; x \neq 1\).</p>
+      <p>Mulțimea soluțiilor este \(S = \{2\}\).</p>
+
+      <hr />
+
+      <h2>Exerciții</h2>
+
+      <p><strong>1.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(\log_2 x = 3\) &emsp; ii) \(\log_3 x = 2\) &emsp; iii) \(\log_5 x = 1\) &emsp; iv) \(\log_4 x = 0\)</p>
+      <p><strong>b)</strong> i) \(\lg x = 2\) &emsp; ii) \(\log_2 x = 5\) &emsp; iii) \(\log_3 x = -1\) &emsp; iv) \(\log_{10} x = -2\)</p>
+
+      <p><strong>2.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(\log_2(x-1) = 3\) &emsp; ii) \(\log_3(x+1) = 2\) &emsp; iii) \(\log_2(x+3) = 2\) &emsp; iv) \(\log_5(2x-1) = 1\)</p>
+      <p><strong>b)</strong> i) \(\log_2(3x+1) = 4\) &emsp; ii) \(\log_3(2x+5) = 2\) &emsp; iii) \(\log_4(2x) = 1\) &emsp; iv) \(\log_7(x^2) = 2\)</p>
+
+      <p><strong>3.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(\log_2 x + \log_2(x-1) = 1\) &emsp; ii) \(\log_3 x + \log_3(x-2) = 1\) &emsp; iii) \(\log_2(x+1) + \log_2(x-1) = 3\)</p>
+      <p><strong>b)</strong> i) \(\log_5(x+1) + \log_5(x-3) = 1\) &emsp; ii) \(\log_2 x + \log_2(x+2) = 3\) &emsp; iii) \(\log_4 x + \log_4(x-3) = 1\)</p>
+
+      <p><strong>4.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(\log_2 x - \log_2(x-1) = 1\) &emsp; ii) \(\log_3(x+2) - \log_3 x = 1\) &emsp; iii) \(\log_2(x+1) - \log_2 x = 2\)</p>
+      <p><strong>b)</strong> i) \(\log_3(x-1) - \log_3 x = -1\) &emsp; ii) \(\log_5(x+5) - \log_5 x = 1\)</p>
+
+      <p><strong>5.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(\log_2^2 x - 3\log_2 x + 2 = 0\) &emsp; ii) \(\log_3^2 x - \log_3 x - 2 = 0\) &emsp; iii) \(\log_2^2 x - \log_2 x - 2 = 0\)</p>
+      <p><strong>b)</strong> i) \(\log_2^2 x - 5\log_2 x + 4 = 0\) &emsp; ii) \(2\log_3^2 x - 3\log_3 x + 1 = 0\)</p>
+
+      <p><strong>6.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(\log_2(\log_3 x) = 0\) &emsp; ii) \(\log_3(\log_2 x) = 1\) &emsp; iii) \(\log_4(\log_2 x) = 1\)</p>
+      <p><strong>b)</strong> i) \(\log_x 4 = 2\) &emsp; ii) \(\log_x 9 = 2\) &emsp; iii) \(\log_x 8 = 3\)</p>
+
+      <div class="exercise" data-answer="8">
+        <p class="problem"><strong>Verifică ex.1.a.i:</strong> Soluția ecuației \(\log_2 x = 3\) este:</p>
+        <input type="text" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

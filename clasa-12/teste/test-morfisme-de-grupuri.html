@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Morfisme de grupuri – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../algebra/index.html">Algebră</a> / <span>Test Morfisme de grupuri</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Morfisme de grupuri</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>1. Fie \((G, \cdot)\) și \((G', \circ)\) grupuri. Funcția \(f: G \to G'\) este morfism de grupuri dacă:</h4>
+      <div class="options">
+        <label><input type="radio" name="qfm1" value="A" /> A) \(f(x \cdot y) = f(x) \circ f(y), \forall x, y \in G\)</label>
+        <label><input type="radio" name="qfm1" value="B" /> B) \(f(x \cdot y) = f(y) \circ f(x), \forall x, y \in G\)</label>
+        <label><input type="radio" name="qfm1" value="C" /> C) \(f(x) = x, \forall x \in G\)</label>
+        <label><input type="radio" name="qfm1" value="D" /> D) \(f\) este doar bijectivă</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>2. Funcția \(f: (\mathbb{Z}, +) \to (\mathbb{Z}, +)\), \(f(x) = 2x\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qfm2" value="A" /> A) izomorfism</label>
+        <label><input type="radio" name="qfm2" value="B" /> B) epimorfism</label>
+        <label><input type="radio" name="qfm2" value="C" /> C) monomorfism</label>
+        <label><input type="radio" name="qfm2" value="D" /> D) nu este morfism</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>3. Funcția \(f: (\mathbb{R}, +) \to (\mathbb{R}^*_+, \cdot)\), \(f(x) = e^x\) este un:</h4>
+      <div class="options">
+        <label><input type="radio" name="qfm3" value="A" /> A) izomorfism</label>
+        <label><input type="radio" name="qfm3" value="B" /> B) morfism neinjectiv</label>
+        <label><input type="radio" name="qfm3" value="C" /> C) endomorfism</label>
+        <label><input type="radio" name="qfm3" value="D" /> D) nu este morfism</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>4. Un morfism de grupuri injectiv se numește:</h4>
+      <div class="options">
+        <label><input type="radio" name="qfm4" value="A" /> A) monomorfism</label>
+        <label><input type="radio" name="qfm4" value="B" /> B) epimorfism</label>
+        <label><input type="radio" name="qfm4" value="C" /> C) automorfism</label>
+        <label><input type="radio" name="qfm4" value="D" /> D) endomorfism</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>5. Un izomorfism \(f: G \to G\) al grupului \(G\) cu el însuși se numește:</h4>
+      <div class="options">
+        <label><input type="radio" name="qfm5" value="A" /> A) epimorfism</label>
+        <label><input type="radio" name="qfm5" value="B" /> B) automorfism</label>
+        <label><input type="radio" name="qfm5" value="C" /> C) monomorfism</label>
+        <label><input type="radio" name="qfm5" value="D" /> D) antihomomorfism</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>6. Dacă \(f: (G, \cdot) \to (G', \circ)\) este morfism de grupuri și \(e, e'\) sunt elementele neutre, atunci:</h4>
+      <div class="options">
+        <label><input type="radio" name="qfm6" value="A" /> A) \(f(e) = e\)</label>
+        <label><input type="radio" name="qfm6" value="B" /> B) \(f(e) = 1\)</label>
+        <label><input type="radio" name="qfm6" value="C" /> C) \(f(e) = e'\)</label>
+        <label><input type="radio" name="qfm6" value="D" /> D) \(f(e) = 0\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>7. Pentru morfismul \(f: (G, \cdot) \to (G', \circ)\), \(f(x^{-1})\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qfm7" value="A" /> A) \(f(x)\)</label>
+        <label><input type="radio" name="qfm7" value="B" /> B) \(\big(f(x)\big)^{-1}\)</label>
+        <label><input type="radio" name="qfm7" value="C" /> C) \(x^{-1}\)</label>
+        <label><input type="radio" name="qfm7" value="D" /> D) \(e'\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>8. Morfismul \(f: (G, \cdot) \to (G', \circ)\) este injectiv dacă și numai dacă:</h4>
+      <div class="options">
+        <label><input type="radio" name="qfm8" value="A" /> A) \(\operatorname{Ker} f = G\)</label>
+        <label><input type="radio" name="qfm8" value="B" /> B) \(\operatorname{Im} f = G'\)</label>
+        <label><input type="radio" name="qfm8" value="C" /> C) \(\operatorname{Ker} f\) are două elemente</label>
+        <label><input type="radio" name="qfm8" value="D" /> D) \(\operatorname{Ker} f = \{ e \}\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>9. Pentru un morfism \(f: (G, \cdot) \to (G', \circ)\), \(\operatorname{Ker} f\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qfm9" value="A" /> A) orice submulțime a lui \(G'\)</label>
+        <label><input type="radio" name="qfm9" value="B" /> B) subgrup al lui \(G'\)</label>
+        <label><input type="radio" name="qfm9" value="C" /> C) subgrup al lui \(G\)</label>
+        <label><input type="radio" name="qfm9" value="D" /> D) mulțimea vidă</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>10. Grupurile \((\mathbb{Z}, +)\) și \((2\mathbb{Z}, +)\) sunt izomorfe prin morfismul:</h4>
+      <div class="options">
+        <label><input type="radio" name="qfm10" value="A" /> A) \(f(x) = x + 1\)</label>
+        <label><input type="radio" name="qfm10" value="B" /> B) \(f(x) = 2x\)</label>
+        <label><input type="radio" name="qfm10" value="C" /> C) \(f(x) = x^2\)</label>
+        <label><input type="radio" name="qfm10" value="D" /> D) \(f(x) = 0\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

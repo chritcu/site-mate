@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Parte stabilă – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../algebra/index.html">Algebră</a> / <span>Test Parte stabilă</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Parte stabilă</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>1. \(H \subseteq A\), \(H \neq \varnothing\), este parte stabilă față de legea \(\ast\) dacă:</h4>
+      <div class="options">
+        <label><input type="radio" name="qps1" value="A" /> A) \(\forall x \in H,\ x \ast x = x\)</label>
+        <label><input type="radio" name="qps1" value="B" /> B) \(\forall x, y \in H,\ x \ast y \in H\)</label>
+        <label><input type="radio" name="qps1" value="C" /> C) \(\forall x, y \in A,\ x \ast y \in H\)</label>
+        <label><input type="radio" name="qps1" value="D" /> D) \(\exists x \in H,\ x \ast x \in H\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>2. Pe \((\mathbb{Z}, +)\) fie \(H = 3\mathbb{Z}\), mulțimea multiplilor lui 3. \(H\) este parte stabilă?</h4>
+      <div class="options">
+        <label><input type="radio" name="qps2" value="A" /> A) Da</label>
+        <label><input type="radio" name="qps2" value="B" /> B) Nu</label>
+        <label><input type="radio" name="qps2" value="C" /> C) Doar pentru numerele pozitive</label>
+        <label><input type="radio" name="qps2" value="D" /> D) Depinde de alegerea legii</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>3. Pe \((\mathbb{Z}, +)\), \(H =\) mulțimea numerelor impare este parte stabilă?</h4>
+      <div class="options">
+        <label><input type="radio" name="qps3" value="A" /> A) Da</label>
+        <label><input type="radio" name="qps3" value="B" /> B) Nu</label>
+        <label><input type="radio" name="qps3" value="C" /> C) Doar față de adunare</label>
+        <label><input type="radio" name="qps3" value="D" /> D) Doar față de înmulțire</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>4. Pe \((\mathbb{R}, \cdot)\), \(H =\) mulțimea numerelor iraționale este parte stabilă?</h4>
+      <div class="options">
+        <label><input type="radio" name="qps4" value="A" /> A) Da</label>
+        <label><input type="radio" name="qps4" value="B" /> B) Nu</label>
+        <label><input type="radio" name="qps4" value="C" /> C) Da, doar pentru numere radicalice</label>
+        <label><input type="radio" name="qps4" value="D" /> D) Da, doar dacă \(\sqrt{2} \in H\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>5. Pe \((\mathbb{Z}, \cdot)\), \(H = 2\mathbb{Z}\), mulțimea numerelor pare. \(H\) este parte stabilă?</h4>
+      <div class="options">
+        <label><input type="radio" name="qps5" value="A" /> A) Da</label>
+        <label><input type="radio" name="qps5" value="B" /> B) Nu</label>
+        <label><input type="radio" name="qps5" value="C" /> C) Doar pentru adunare</label>
+        <label><input type="radio" name="qps5" value="D" /> D) Doar dacă \(0 \notin H\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>6. Fie \(x \ast y = x + y - 3\) pe \(\mathbb{R}\). \(H = \{3\}\) este parte stabilă?</h4>
+      <div class="options">
+        <label><input type="radio" name="qps6" value="A" /> A) Da</label>
+        <label><input type="radio" name="qps6" value="B" /> B) Nu</label>
+        <label><input type="radio" name="qps6" value="C" /> C) Doar dacă \(3\) este element neutru</label>
+        <label><input type="radio" name="qps6" value="D" /> D) Depinde de valoarea lui \(x\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>7. Fie \(x \ast y = x + y + 3\) pe \(\mathbb{R}\). Pentru care \(a\) este \(H = \{a\}\) parte stabilă?</h4>
+      <div class="options">
+        <label><input type="radio" name="qps7" value="A" /> A) \(a = 3\)</label>
+        <label><input type="radio" name="qps7" value="B" /> B) \(a = -3\)</label>
+        <label><input type="radio" name="qps7" value="C" /> C) \(a = 0\)</label>
+        <label><input type="radio" name="qps7" value="D" /> D) \(a = -1\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>8. Dacă \(\ast\) este asociativă pe \(A\) și \(H \subseteq A\) este parte stabilă, atunci:</h4>
+      <div class="options">
+        <label><input type="radio" name="qps8" value="A" /> A) \(\ast\) nu mai este lege pe \(H\)</label>
+        <label><input type="radio" name="qps8" value="B" /> B) restricția lui \(\ast\) la \(H\) rămâne asociativă</label>
+        <label><input type="radio" name="qps8" value="C" /> C) asociativitatea se pierde pe \(H\)</label>
+        <label><input type="radio" name="qps8" value="D" /> D) \(\ast\) nu este definită pe \(H\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>9. Dacă \(e\) este elementul neutru al lui \(A\) și \(e \notin H\), atunci \(H\):</h4>
+      <div class="options">
+        <label><input type="radio" name="qps9" value="A" /> A) nu poate fi parte stabilă</label>
+        <label><input type="radio" name="qps9" value="B" /> B) poate fi parte stabilă (ex.: \(2\mathbb{Z}\) față de \(\cdot\))</label>
+        <label><input type="radio" name="qps9" value="C" /> C) este parte stabilă doar dacă \(H = A\)</label>
+        <label><input type="radio" name="qps9" value="D" /> D) este parte stabilă doar dacă \(\ast\) este comutativă</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>10. Intersecția a două părți stabile \(H_1\) și \(H_2\) ale lui \(A\) față de \(\ast\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qps10" value="A" /> A) întotdeauna parte stabilă</label>
+        <label><input type="radio" name="qps10" value="B" /> B) niciodată parte stabilă</label>
+        <label><input type="radio" name="qps10" value="C" /> C) parte stabilă doar dacă \(H_1 \subseteq H_2\)</label>
+        <label><input type="radio" name="qps10" value="D" /> D) parte stabilă doar dacă \(\ast\) este comutativă</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

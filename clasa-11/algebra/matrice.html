@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matrice și determinanți – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Algebră</a> / <span>Matrice și determinanți</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-matrice"></div>
+
+    <article class="lesson">
+      <h1>Matrice și determinanți</h1>
+
+      <h2>1. Definiție</h2>
+      <p>O matrice de tip \(m \times n\) este un tablou cu \(m\) linii și \(n\) coloane:</p>
+      <div class="formula">\[
+A = \begin{pmatrix}
+a_{11} & a_{12} & \cdots & a_{1n} \\
+a_{21} & a_{22} & \cdots & a_{2n} \\
+\vdots & \vdots & \ddots & \vdots \\
+a_{m1} & a_{m2} & \cdots & a_{mn}
+\end{pmatrix}
+\]</div>
+
+      <h2>2. Operații cu matrice</h2>
+      <p><strong>Adunarea:</strong> \((A + B)_{ij} = a_{ij} + b_{ij}\) (aceeași dimensiune).</p>
+      <p><strong>Înmulțirea cu scalar:</strong> \((\lambda A)_{ij} = \lambda \cdot a_{ij}\).</p>
+      <p><strong>Înmulțirea:</strong> \(A_{m \times n} \cdot B_{n \times p} = C_{m \times p}\), unde</p>
+      <div class="formula">\[
+c_{ij} = \sum_{k=1}^{n} a_{ik} \cdot b_{kj}
+\]</div>
+
+      <h2>3. Determinantul de ordin 3</h2>
+      <div class="formula">\[
+\det A = \begin{vmatrix}
+a_{11} & a_{12} & a_{13} \\
+a_{21} & a_{22} & a_{23} \\
+a_{31} & a_{32} & a_{33}
+\end{vmatrix}
+\]</div>
+      <p>Regula lui Sarrus: se adună produsele pe diagonalele principale și se scad cele de pe diagonalele secundare.</p>
+
+      <h2>4. Inversa unei matrice</h2>
+      <p>Pentru o matrice pătratică \(A\) cu \(\det A \neq 0\):</p>
+      <div class="formula">\[
+A^{-1} = \frac{1}{\det A} \cdot A^*
+\]</div>
+      <p>unde \(A^*\) este matricea adjunctă (transpusa matricei cofactorilor).</p>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="-2">
+        <p class="problem">1. Calculați determinantul: \(\begin{vmatrix} 1 & 2 \\ 3 & 4 \end{vmatrix}\)</p>
+        <input type="number" placeholder="Det = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="-1">
+        <p class="problem">2. Fie \(A = \begin{pmatrix} 1 & 2 \\ 0 & -1 \end{pmatrix}\). \(\det(A) =\) ?</p>
+        <input type="number" placeholder="Det = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

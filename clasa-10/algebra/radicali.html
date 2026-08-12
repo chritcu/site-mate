@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radicali – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../../clasa-10/index.html">Clasa a X-a</a> / <span>Radicali</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-radicali"></div>
+
+    <article class="lesson">
+      <h1>Radicali</h1>
+
+      <h2>Radicalul unui număr pozitiv</h2>
+      <p>Dacă avem \(x^n = a,\; a \ge 0,\; n \ge 2,\; n \in \mathbb{N}\), atunci ecuația are o singură rădăcină reală pozitivă care se numește <strong>radical de ordinul \(n\) din \(a\)</strong> și se notează \(\sqrt[n]{a}\).</p>
+
+      <div class="formula">\[\sqrt[n]{a} = x \;\Leftrightarrow\; x^n = a,\; x \ge 0\]</div>
+
+      <p><strong>Observații:</strong></p>
+      <ul>
+        <li>\(n\) se numește <em>indicele</em> radicalului</li>
+        <li>dacă \(n\) par și \(a < 0\), atunci \(\sqrt[n]{a}\) nu este definit în \(\mathbb{R}\)</li>
+        <li>dacă \(n = 2\), notăm \(\sqrt{a}\) (rădăcină pătrată)</li>
+        <li>dacă \(n = 3\), notăm \(\sqrt[3]{a}\) (rădăcină cubică)</li>
+        <li>\(\sqrt[n]{a} \ge 0\) (deoarece \(a \ge 0\))</li>
+        <li>\(\sqrt[n]{0} = 0\)</li>
+        <li>\((\sqrt[n]{a})^n = \sqrt[n]{a^n} = a,\; a \ge 0\)</li>
+      </ul>
+
+      <p><strong>Reținem:</strong></p>
+      <ul>
+        <li>radicalul cu indice par se poate calcula doar din numere pozitive.</li>
+        <li>ecuațiile binome de grad par de forma \(x^{2k} = a,\; a \ge 0,\; k \in \mathbb{N}^*\) au rădăcinile reale \(x = \pm\sqrt[2k]{a}\).</li>
+      </ul>
+
+      <h2>Radicalul unui număr negativ</h2>
+      <p>Dacă avem \(x^n = a,\; a < 0,\; n > 2,\; n \in \mathbb{N}\) și \(n\) <strong>impar</strong>, atunci ecuația are o singură rădăcină reală negativă care se numește <strong>radical de ordinul \(n\) din \(a\)</strong> și se notează \(\sqrt[n]{a}\).</p>
+
+      <p><strong>Observații:</strong></p>
+      <ul>
+        <li>dacă \(n\) par și \(a < 0\), \(\sqrt[n]{a}\) nu este definit în \(\mathbb{R}\)</li>
+        <li>\(\sqrt[n]{a} < 0\) (deoarece \(a < 0\) și \(n\) impar)</li>
+        <li>\((\sqrt[n]{a})^n = \sqrt[n]{a^n} = a,\; a < 0\) și \(n\) impar</li>
+      </ul>
+
+      <p><strong>Reținem:</strong></p>
+      <ul>
+        <li>radicalul cu indice impar se poate calcula din orice numere reale.</li>
+        <li>ecuațiile binome de grad impar de forma \(x^{2k+1} = a,\; a \in \mathbb{R},\; k \in \mathbb{N}\) au rădăcina reală \(x = \sqrt[2k+1]{a}\).</li>
+      </ul>
+
+      <h2>Proprietăți</h2>
+
+      <h3>Pentru \(n\) par</h3>
+      <ul>
+        <li>\(\sqrt[n]{a^n} = |a|,\quad a \in \mathbb{R}\)</li>
+        <li>\(\sqrt[n]{a} \cdot \sqrt[n]{b} = \sqrt[n]{ab},\quad a,b \ge 0\)</li>
+        <li>\(\sqrt[n]{ab} = \sqrt[n]{|a|} \cdot \sqrt[n]{|b|},\quad a,b \in \mathbb{R}\)</li>
+        <li>\(\displaystyle\frac{\sqrt[n]{a}}{\sqrt[n]{b}} = \sqrt[n]{\frac{a}{b}},\quad a \ge 0,\; b > 0\)</li>
+        <li>\(\displaystyle\sqrt[n]{\frac{a}{b}} = \frac{\sqrt[n]{|a|}}{\sqrt[n]{|b|}},\quad a,b \in \mathbb{R},\; b \neq 0\)</li>
+        <li>\((\sqrt[n]{a})^m = \sqrt[n]{a^m},\quad a \ge 0,\; m \in \mathbb{R}\)</li>
+        <li>\(\sqrt[n]{\sqrt[m]{a}} = \sqrt[nm]{a},\quad a \ge 0,\; m \in \mathbb{R}\)</li>
+        <li>\(\sqrt[n]{a^{m \cdot n}} = |a|^m,\quad a \in \mathbb{R},\; m \in \mathbb{R}\)</li>
+        <li>\(\sqrt[n]{a} \cdot \sqrt[m]{b} = \sqrt[nm]{a^m} \cdot \sqrt[mn]{b^n} = \sqrt[nm]{a^m \cdot b^n}\)</li>
+        <li>\(\sqrt[n]{a^n b} = |a|\sqrt[n]{b},\quad a,b \in \mathbb{R},\; b \ge 0\)</li>
+        <li>\(a < b \;\Rightarrow\; \sqrt[n]{a} < \sqrt[n]{b},\quad a,b \ge 0\)</li>
+      </ul>
+
+      <h3>Pentru \(n\) impar</h3>
+      <ul>
+        <li>\(\sqrt[n]{a^n} = a,\quad a \in \mathbb{R}\)</li>
+        <li>\(\sqrt[n]{a} \cdot \sqrt[n]{b} = \sqrt[n]{ab},\quad a,b \in \mathbb{R}\)</li>
+        <li>\(\sqrt[n]{ab} = \sqrt[n]{a} \cdot \sqrt[n]{b},\quad a,b \in \mathbb{R}\)</li>
+        <li>\(\displaystyle\frac{\sqrt[n]{a}}{\sqrt[n]{b}} = \sqrt[n]{\frac{a}{b}},\quad a,b \in \mathbb{R},\; b \neq 0\)</li>
+        <li>\(\displaystyle\sqrt[n]{\frac{a}{b}} = \frac{\sqrt[n]{a}}{\sqrt[n]{b}},\quad a,b \in \mathbb{R},\; b \neq 0\)</li>
+        <li>\((\sqrt[n]{a})^m = \sqrt[n]{a^m},\quad a \in \mathbb{R},\; m \in \mathbb{R}\)</li>
+        <li>\(\sqrt[n]{\sqrt[m]{a}} = \sqrt[nm]{a},\quad a \in \mathbb{R},\; m \in \mathbb{R}\)</li>
+        <li>\(\sqrt[n]{a^{m \cdot n}} = a^m,\quad a \in \mathbb{R},\; m \in \mathbb{R}\)</li>
+        <li>\(\sqrt[n]{a} \cdot \sqrt[m]{b} = \sqrt[nm]{a^m} \cdot \sqrt[mn]{b^n} = \sqrt[nm]{a^m \cdot b^n}\)</li>
+        <li>\(\sqrt[n]{a^n b} = a\sqrt[n]{b},\quad a,b \in \mathbb{R}\)</li>
+        <li>\(a < b \;\Rightarrow\; \sqrt[n]{a} < \sqrt[n]{b}\)</li>
+      </ul>
+
+      <p><strong>Reținem:</strong></p>
+      <ul>
+        <li>adunarea și scăderea se efectuează numai cu radicali asemenea</li>
+        <li>înmulțirea și împărțirea se efectuează numai dacă radicalii au același indice</li>
+      </ul>
+
+      <h2>Radicali compuși</h2>
+      <div class="formula">\[
+\sqrt{a \pm \sqrt{b}} = \sqrt{\frac{a + c}{2}} \pm \sqrt{\frac{a - c}{2}},\qquad
+c = \sqrt{a^2 - b},\; a \ge 0,\; b \ge 0,\; a^2 - b \ge 0
+\]</div>
+      <p><strong>Observație:</strong> este indicat să observăm o restrângere a unui binom sub radical și să aplicăm formula \(\sqrt{(p \pm r)^2} = |p \pm r|\).</p>
+
+      <h2>Raționalizarea numitorului</h2>
+      <p>Dacă \(E\) este o expresie care conține radicali, spunem că \(F\) este <strong>conjugata</strong> expresiei \(E\) dacă \(E \cdot F\) nu conține radicali. Raționalizarea numitorului se efectuează prin amplificarea fracției cu expresia conjugată a numitorului.</p>
+
+      <h3>Exemple de expresii conjugate</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>\(E\)</th><th>\(F\)</th><th>\(E \cdot F\)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>\(\sqrt[n]{a^m}\)</td><td>\(\sqrt[n]{a^{n-m}}\)</td><td>\(a\)</td></tr>
+            <tr><td>\(a - k\sqrt{b}\)</td><td>\(a + k\sqrt{b}\)</td><td>\(a^2 - k^2 b\)</td></tr>
+            <tr><td>\(k\sqrt{a} - b\)</td><td>\(k\sqrt{a} + b\)</td><td>\(k^2 a - b^2\)</td></tr>
+            <tr><td>\(\sqrt{a} - k\sqrt{b}\)</td><td>\(\sqrt{a} + k\sqrt{b}\)</td><td>\(a - k^2 b\)</td></tr>
+            <tr><td>\(\sqrt[3]{a} + \sqrt[3]{b}\)</td><td>\(\sqrt[3]{a^2} - \sqrt[3]{ab} + \sqrt[3]{b^2}\)</td><td>\(a + b\)</td></tr>
+            <tr><td>\(\sqrt[3]{a} - \sqrt[3]{b}\)</td><td>\(\sqrt[3]{a^2} + \sqrt[3]{ab} + \sqrt[3]{b^2}\)</td><td>\(a - b\)</td></tr>
+            <tr><td>\(\sqrt[3]{a} + k\)</td><td>\(\sqrt[3]{a^2} - k\sqrt[3]{a} + k^2\)</td><td>\(a + k^3\)</td></tr>
+            <tr><td>\(\sqrt[3]{a} - k\)</td><td>\(\sqrt[3]{a^2} + k\sqrt[3]{a} + k^2\)</td><td>\(a - k^3\)</td></tr>
+            <tr><td>\(k + \sqrt[3]{b}\)</td><td>\(k^2 - k\sqrt[3]{b} + \sqrt[3]{b^2}\)</td><td>\(k^3 + b\)</td></tr>
+            <tr><td>\(k - \sqrt[3]{b}\)</td><td>\(k^2 + k\sqrt[3]{b} + \sqrt[3]{b^2}\)</td><td>\(k^3 - b\)</td></tr>
+            <tr><td>\(\sqrt[n]{a} - \sqrt[n]{b}\)</td><td>\(\sqrt[n]{a^{n-1}} + \sqrt[n]{a^{n-2}b} + \cdots + \sqrt[n]{b^{n-1}}\)</td><td>\(a - b\)</td></tr>
+            <tr><td>\(\sqrt[n]{a} + \sqrt[n]{b}\)</td><td>\(\sqrt[n]{a^{n-1}} - \sqrt[n]{a^{n-2}b} + \cdots + \sqrt[n]{b^{n-1}}\)</td><td>\(a + b,\; n\) impar</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Puteri cu exponent rațional</h2>
+      <div class="formula">\[
+\sqrt[n]{a^p} = a^{\frac{p}{n}}
+\]</div>
+
+      <h2>Inegalitatea mediilor</h2>
+      <div class="formula">\[
+\frac{a + b}{2} \ge \sqrt{ab},\quad \forall a,b \in \mathbb{R}_+
+\]</div>
+      <p>Egalitatea are loc când \(a = b\).</p>
+      <div class="formula">\[
+\frac{a + b + c}{3} \ge \sqrt[3]{abc},\quad \forall a,b,c \in \mathbb{R}_+
+\]</div>
+      <div class="formula">\[
+\frac{x_1 + x_2 + \cdots + x_n}{n} \ge \sqrt[n]{x_1 x_2 \cdots x_n},\quad \forall x_i \in \mathbb{R}_+
+\]</div>
+
+      <hr />
+
+      <h2>Exerciții</h2>
+
+      <p><strong>1.</strong> Scrieți următorii radicali ca puteri cu exponent rațional:</p>
+      <p><strong>a)</strong> i) \(\sqrt[3]{3^2}\) &emsp; ii) \(\sqrt[3]{7}\) &emsp; iii) \(\sqrt[3]{11^{10}}\) &emsp; iv) \(\sqrt[3]{4^{2011}}\)</p>
+      <p><strong>b)</strong> i) \(\sqrt[4]{5^2}\) &emsp; ii) \(\sqrt[4]{4}\) &emsp; iii) \(\sqrt[4]{11^{11}}\) &emsp; iv) \(\sqrt[4]{3^{2011}}\)</p>
+      <p><strong>c)</strong> i) \(\sqrt[5]{x^2}\) &emsp; ii) \(\sqrt[6]{x}\) &emsp; iii) \(\sqrt[7]{z^{11}}\) &emsp; iv) \(\sqrt[4]{y^{2011}}\)</p>
+
+      <p><strong>2.</strong> Rezolvați următoarele ecuații în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(x^2 = 4\) &emsp; ii) \(3x^2 = 5\) &emsp; iii) \(x^2 = \sqrt{10}\) &emsp; iv) \(x^2 = -1\)</p>
+      <p><strong>b)</strong> i) \(x^4 = 81\) &emsp; ii) \(x^6 = \frac{1}{64}\) &emsp; iii) \(x^{22} = 1\) &emsp; iv) \(5x^{2012} = -1\)</p>
+      <p><strong>c)</strong> i) \(x^4 = \frac{8}{625}\) &emsp; ii) \(x^8 = 6\) &emsp; iii) \(x^{24} = 11\) &emsp; iv) \(x^{2012} = 2011\)</p>
+
+      <p><strong>3.</strong> Rezolvați următoarele ecuații în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \((x+1)^2 = 9\) &emsp; ii) \((x-1)^2 = 25\) &emsp; iii) \((x-2)^2 = 3\) &emsp; iv) \((x-\sqrt{3})^2 = -1\)</p>
+      <p><strong>b)</strong> i) \((2x-1)^4 = 256\) &emsp; ii) \((3-x)^6 = 729\) &emsp; iii) \(\left(\frac{x}{2} - 5\right)^{2012} = 1\) &emsp; iv) \((\sqrt{3}\,x)^{2012} = -1\)</p>
+      <p><strong>c)</strong> i) \((x-1)^4 = 16\) &emsp; ii) \((2x)^8 = 6\) &emsp; iii) \((x-1)^{24} = 10\) &emsp; iv) \((1-x)^{2012} = 2\)</p>
+
+      <p><strong>4.</strong> Rezolvați următoarele ecuații în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(x^3 = 8\) &emsp; ii) \(2x^3 = 54\) &emsp; iii) \(x^3 = -8\) &emsp; iv) \(x^3 = -125\)</p>
+      <p><strong>b)</strong> i) \(x^5 = 32\) &emsp; ii) \(x^7 = -128\) &emsp; iii) \(x^{23} = -1\) &emsp; iv) \(x^{2011} = -1\)</p>
+      <p><strong>c)</strong> i) \(x^3 = -\frac{8}{27}\) &emsp; ii) \(x^9 = -6\) &emsp; iii) \(x^{23} = 11\) &emsp; iv) \(x^{2011} = -2012\)</p>
+
+      <p><strong>5.</strong> Rezolvați următoarele ecuații în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \((x+1)^3 = -64\) &emsp; ii) \((x-1)^3 = -125\) &emsp; iii) \((x-2)^3 = 216\) &emsp; iv) \((x-\sqrt{3})^3 = -1\)</p>
+      <p><strong>b)</strong> i) \((2x-1)^5 = -32\) &emsp; ii) \((3-x)^5 = 243\) &emsp; iii) \(\left(\frac{x}{2} - 1\right)^{2011} = 1\) &emsp; iv) \((7x)^{2011} = -1\)</p>
+      <p><strong>c)</strong> i) \((x-1)^{11} = 2048\) &emsp; ii) \((2x)^5 = 6\) &emsp; iii) \((x-1)^{27} = 10\) &emsp; iv) \((1-x)^{2011} = -2\)</p>
+
+      <p><strong>6.</strong> Aflați valorile lui \(x\) pentru care radicalii următori sunt definiți:</p>
+      <p><strong>a)</strong> i) \(\sqrt{x-3}\) &emsp; ii) \(\sqrt{5-x}\) &emsp; iii) \(\sqrt{2-3x}\) &emsp; iv) \(\sqrt{\frac{1}{x}}\)</p>
+      <p><strong>b)</strong> i) \(\sqrt[4]{(1-x)(x+3)}\) &emsp; ii) \(\sqrt[6]{x^2-9}\) &emsp; iii) \(\sqrt[10]{x^2-3x+2}\) &emsp; iv) \(\sqrt[3]{x^3-2} - \sqrt{x^3+1}\)</p>
+      <p><strong>c)</strong> i) \(\sqrt{\frac{2}{x-3}}\) &emsp; ii) \(\sqrt{\frac{5-x}{3-x}}\) &emsp; iii) \(\sqrt[4]{\frac{x^2-1}{x+2}}\) &emsp; iv) \(\sqrt{\frac{x-1}{x^3-8}}\)</p>
+
+      <p><strong>7.</strong> Aduceți expresiile la o formă mai simplă:</p>
+      <p><strong>a)</strong> i) \(\sqrt{(x-2)^2} + \sqrt{(x+3)^2},\; x \in (-3,2)\)</p>
+      <p>ii) \(\sqrt{(x-1)^2} + \sqrt[4]{(x+2)^4},\; x \in (-2,1)\)</p>
+      <p><strong>b)</strong> i) \(\sqrt{(x+2)^2} + \sqrt{(x+5)^2},\; x \in (-5,-2)\)</p>
+      <p>ii) \(\sqrt{(x-5)^2} + \sqrt[6]{(x+4)^6},\; x \in (-4,5)\)</p>
+      <p><strong>c)</strong> i) \(\sqrt[8]{(x^2+x+1)^8} - \sqrt[5]{x^{10}} - \sqrt{(x-1)^2},\; x > 1\)</p>
+      <p>ii) \(\sqrt[16]{(-x^2+3x-2)^{16}} + \sqrt[4]{x^8},\; x \in (1,2)\)</p>
+
+      <p><strong>8.</strong> Introduceți factori sub radicali:</p>
+      <p><strong>a)</strong> i) \(3\sqrt{2}\) &emsp; ii) \(-2\sqrt{3}\) &emsp; iii) \(-3\sqrt[4]{2}\) &emsp; iv) \(2\sqrt[3]{3}\)</p>
+      <p><strong>b)</strong> i) \(2\sqrt[5]{3}\) &emsp; ii) \(-2\sqrt[6]{5}\) &emsp; iii) \(-3\sqrt[3]{2}\) &emsp; iv) \(\sqrt{3\sqrt{3}}\)</p>
+      <p><strong>c)</strong> i) \(x\sqrt{3}\) &emsp; ii) \(x\sqrt[4]{2}\) &emsp; iii) \(x\sqrt[3]{5}\) &emsp; iv) \(x\sqrt{x}\)</p>
+
+      <p><strong>9.</strong> Scoateți factori de sub radicali:</p>
+      <p><strong>a)</strong> i) \(\sqrt{20}\) &emsp; ii) \(\sqrt[3]{40}\) &emsp; iii) \(\sqrt[4]{2500}\) &emsp; iv) \(\sqrt[3]{81}\)</p>
+
+      <div class="exercise" data-answer="10">
+        <p class="problem"><strong>Verifică ex.2.a.i:</strong> Soluțiile ecuației \(x^2 = 4\) sunt:</p>
+        <input type="text" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

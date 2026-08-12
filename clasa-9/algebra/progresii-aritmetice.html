@@ -1,0 +1,150 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Progresii aritmetice – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Progresii aritmetice</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-progresii-aritmetice"></div>
+
+    <article class="lesson">
+      <h1>Progresii aritmetice</h1>
+
+      <p>Şirul \((a_n)_{n \geq 1}\) se numește <strong>progresie aritmetică</strong> de rație \(r\) dacă</p>
+      <div class="formula">\[
+a_n = a_{n-1} + r,\quad \forall n \geq 2
+\]</div>
+
+      <p><strong>Reținem:</strong> \((a_n) \div \;\Leftrightarrow\; a_n - a_{n-1} = k\) adică diferența este mereu constantă.</p>
+      <p><strong>Reținem:</strong> dacă \((a_n) \div\) atunci \(a_n - a_{n-1} = r\) și</p>
+      <div class="formula">\[
+a_n - a_p = (n-p) r,\quad n &gt; p
+\]</div>
+
+      <div class="formula">\[
+\begin{aligned}
+r &gt; 0 &amp;\Rightarrow (a_n) \nearrow \text{ crescător} \\
+r = 0 &amp;\Rightarrow (a_n) \text{ constant} \\
+r &lt; 0 &amp;\Rightarrow (a_n) \searrow \text{ descrescător}
+\end{aligned}
+\]</div>
+
+      <p><strong>Teoremă:</strong></p>
+      <div class="formula">\[
+a_n = \frac{a_{n-1} + a_{n+1}}{2},\quad \forall n \geq 2
+\]</div>
+
+      <p><strong>Reținem:</strong> \(x, y, z\) în \(\div \;\Leftrightarrow\; y = \dfrac{x + z}{2}\)</p>
+
+      <p><strong>Teoremă:</strong> (formula termenului general)</p>
+      <div class="formula">\[
+a_n = a_1 + (n-1) r,\quad \forall n \geq 2
+\]</div>
+
+      <p>Numărul de termeni:</p>
+      <div class="formula">\[
+n = \frac{a_n - a_1}{r} + 1
+\]</div>
+
+      <p><strong>Teoremă:</strong> (suma primilor \(n\) termeni)</p>
+      <div class="formula">\[
+S_n = a_1 + \ldots + a_n = \frac{(a_1 + a_n)n}{2} = \frac{[2a_1 + (n-1)r]n}{2}
+\]</div>
+
+      <p><strong>Reținem:</strong> \(S_n = S_{n-1} + a_n \;\Rightarrow\; a_n = S_n - S_{n-1}\)</p>
+
+      <hr />
+
+      <h2>Exerciții</h2>
+
+      <h3>1. Arătați că următoarele șiruri sunt progresii aritmetice:</h3>
+
+      <p><strong>a) i)</strong> \(y_n = 2n + 1\)</p>
+      <p><strong>ii)</strong> \(y_n = 2n - 7\)</p>
+      <p><strong>b) i)</strong> \(y_n = 4n - 3\)</p>
+      <p><strong>ii)</strong> \(y_n = 10 - 7n\)</p>
+      <p><strong>iii)</strong> \(y_n = \dfrac{11 - 9n}{3}\)</p>
+      <p><strong>c) i)</strong> \(y_n = \dfrac{5 - 8n}{2}\)</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem"><strong>Verifică:</strong> Pentru \(y_n = 2n + 1\), diferența \(y_{n+1} - y_n\) este constantă și egală cu:</p>
+        <input type="number" placeholder="r = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <h3>2. Determinați \(a_n\) și verificați dacă șirul \((a_n)_{n \in \mathbb{N}}\) determină o progresie aritmetică:</h3>
+
+      <p><strong>a) i)</strong> \(S_n = n^2\)</p>
+      <p><strong>ii)</strong> \(S_n = n^2 + 5n\)</p>
+      <p><strong>b) i)</strong> \(S_n = 2n^2 + 3n\)</p>
+      <p><strong>ii)</strong> \(S_n = \dfrac{n^2}{4} - n\)</p>
+      <p><strong>iii)</strong> \(S_n = n^2 - 2n + 2\)</p>
+      <p><strong>c) i)</strong> \(S_n = n^2 - n + 3\)</p>
+
+      <h3>3. Scrieți primii 5 termeni ai \((a_n)\) dacă:</h3>
+
+      <p><strong>a) i)</strong> \(a_1 = 7,\; r = 2\)</p>
+      <p><strong>ii)</strong> \(a_1 = -3,\; r = -\dfrac{1}{2}\)</p>
+      <p><strong>b) i)</strong> \(a_1 = 1,3,\; a_2 = 0,3\)</p>
+      <p><strong>ii)</strong> \(a_1 = \dfrac{2}{7},\; a_2 = \dfrac{1}{5}\)</p>
+      <p><strong>iii)</strong> \(a_4 = \dfrac{1}{2},\; a_5 = 2\dfrac{1}{2}\)</p>
+      <p><strong>c) i)</strong> \(a_3 = -1,\; r = \dfrac{3}{2}\)</p>
+
+      <div class="exercise" data-answer="7">
+        <p class="problem"><strong>Verifică:</strong> Pentru \(a_1 = 7,\; r = 2\), al 5-lea termen \(a_5\) este:</p>
+        <input type="number" placeholder="a_5 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <h3>4. Fie \((a_n)_{n \geq 1}\) o progresie aritmetică:</h3>
+
+      <p><strong>a)</strong> \((a_n): 1, 3, 5, 7, \ldots\). Verificați dacă 2013 este termen al șirului. În caz afirmativ stabiliți rangul lui. Dar 2014?</p>
+      <p><strong>b)</strong> \((a_n): 1, 4, 7, 10, \ldots\). Verificați dacă 2013 este termen al șirului. În caz afirmativ stabiliți rangul lui. Dar 2014?</p>
+      <p><strong>c)</strong> \((a_n): 5, 9, 13, 17, \ldots\). Verificați dacă 2013 este termen al șirului. În caz afirmativ stabiliți rangul lui. Dar 2014?</p>
+
+      <h3>5. Fie șirul \((a_n) \div\). Determinați rația dacă:</h3>
+
+      <p><strong>a) i)</strong> \(a_5 = 27,\; a_7 = 60\)</p>
+      <p><strong>ii)</strong> \(a_7 = 20,\; a_4 = 5\)</p>
+      <p><strong>b) i)</strong> \(a_{20} = 0,\; a_{22} = 8\)</p>
+      <p><strong>ii)</strong> \(a_{11} = 13,5,\; a_{22} = 134,5\)</p>
+      <p><strong>iii)</strong> \(a_{14} = -33,\; a_4 = -13\)</p>
+      <p><strong>c) i)</strong> \(a_{12} = 24,\; a_6 = -6\)</p>
+
+      <h3>6. Fie șirul \((a_n) \div\). Determinați primul termen și rația progresiei dacă:</h3>
+
+      <p><strong>a) i)</strong> \(a_5 = 27,\; a_{27} = 60\)</p>
+      <p><strong>ii)</strong> \(a_{47} = 74,\; a_{74} = 47\)</p>
+      <p><strong>b) i)</strong> \(a_{20} = 0,\; a_{22} = 8\)</p>
+      <p><strong>ii)</strong> \(a_{44} = 13,5,\; a_{22} = 33,5\)</p>
+      <p><strong>iii)</strong> \(a_{14} = 33,\; a_4 = 13\)</p>
+      <p><strong>c) i)</strong> \(a_{12} = 24,\; a_2 = -2\)</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

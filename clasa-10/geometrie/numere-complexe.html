@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Numere Complexe – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Geometrie</a> / <span>Numere Complexe</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="numere-complexe"></div>
+
+    <article class="lesson">
+      <h1>Numere Complexe</h1>
+
+      <section>
+        <p>Numere complexe în formă algebrică \(z=a+b i\)</p>
+        <p>\(\mathbb{C}=\{z \mid z=a+b i, a, b \in \mathbb{R}, i^2=-1\}\) – mulțimea numerelor complexe.</p>
+        <p>Fie \(z \in \mathbb{C}, z=a+b i, a, b \in \mathbb{R}, i^2=-1\)</p>
+        <ul>
+          <li>Se numește <strong>partea reală</strong> a numărului complex \(z\): \(\operatorname{Re}(z)=a\)</li>
+          <li>Se numește <strong>coeficientul părții imaginare</strong> a numărului complex \(z\): \(\operatorname{Im}(z)=b\)</li>
+          <li>Se numește <strong>modulul</strong> numărului complex \(z\): \(|z|=\sqrt{a^2+b^2}\), și evident \(|z| \in[0, \infty) \subset \mathbb{R}\)</li>
+          <li>Se numește <strong>conjugatul</strong> numărului complex \(z=a+b i\), numărul complex \(\bar{z}=a-b i\)</li>
+        </ul>
+        <p class="obs">Obs: \(z \cdot \bar{z}=(a+b i)(a-b i)=a^2-b^2 i^2=a^2+b^2=|z|^2\)</p>
+      </section>
+
+      <section>
+        <h2>Operații cu numere complexe în formă algebrică</h2>
+        <p>Fie \(z_1=a_1+b_1 i\) și \(z_2=a_2+b_2 i\)</p>
+
+        <div class="formula">\[(a_1+b_1 i) \pm (a_2+b_2 i) = (a_1 \pm a_2) + (b_1 \pm b_2)i\]</div>
+        <div class="formula">\[(a_1+b_1 i)(a_2+b_2 i) = (a_1a_2 - b_1b_2) + (a_1b_2 + a_2b_1)i\]</div>
+        <div class="formula">\[\frac{z_1}{z_2} = \frac{z_1 \cdot \bar{z}_2}{|z_2|^2},\quad z_2 \neq 0\]</div>
+      </section>
+
+      <section>
+        <h2>Puterile lui \(i\)</h2>
+        <div class="table-wrap">
+          <table class="formula-table">
+            <tr><td>\(i^1=i\)</td><td>\(i^5=i\)</td><td>\(i^{4k+1}=i\)</td></tr>
+            <tr><td>\(i^2=-1\)</td><td>\(i^6=-1\)</td><td>\(i^{4k+2}=-1\)</td></tr>
+            <tr><td>\(i^3=-i\)</td><td>\(i^7=-i\)</td><td>\(i^{4k+3}=-i\)</td></tr>
+            <tr><td>\(i^4=1\)</td><td>\(i^8=1\)</td><td>\(i^{4k}=1\)</td></tr>
+          </table>
+        </div>
+        <p>Reținem:</p>
+        <div class="formula">\[i^{4k+1}+i^{4k+2}+i^{4k+3}+i^{4k}=0\]</div>
+        <div class="formula">\[(1+i)^2=2i\]</div>
+        <div class="formula">\[(1-i)^2=-2i\]</div>
+      </section>
+
+      <section>
+        <h2>Numere complexe conjugate – Proprietăți</h2>
+        <ol>
+          <li>\(z+\bar{z} \in \mathbb{R}, \forall z \in \mathbb{C}\)</li>
+          <li>\(z \cdot \bar{z} \in \mathbb{R}, \forall z \in \mathbb{C}\)</li>
+          <li>\(\overline{z_1+z_2}=\overline{z_1}+\overline{z_2}, \forall z_1, z_2 \in \mathbb{C}\)</li>
+          <li>\(\overline{z_1 \cdot z_2}=\overline{z_1} \cdot \overline{z_2}, \forall z_1, z_2 \in \mathbb{C}\)</li>
+          <li>\(\overline{\left(\frac{z_1}{z_2}\right)}=\frac{\overline{z_1}}{\overline{z_2}}, \forall z_1, z_2 \in \mathbb{C}\)</li>
+          <li>\(\left(\overline{z^n}\right)=\bar{z}^n\)</li>
+          <li>\(z \in \mathbb{R} \Leftrightarrow \bar{z}=z\)</li>
+          <li>\(z \in \mathbb{R}^* i \Leftrightarrow \bar{z}=-z\) (pur imaginar)</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Modulul unui număr complex – Proprietăți</h2>
+        <ol>
+          <li>\(|z| \geq 0, (\forall) z \in \mathbb{C}\)</li>
+          <li>\(|z|=|\bar{z}|=|-z|=|\overline{-z}|, \forall z \in \mathbb{C}\)</li>
+          <li>\(|z|^2=z \cdot \bar{z}, \forall z \in \mathbb{C}\) (deci \(|z|=1 \Leftrightarrow \bar{z}=\frac{1}{z}, \forall z \in \mathbb{C}\))</li>
+          <li>\(\left|z_1 \cdot z_2\right|=\left|z_1\right| \cdot\left|z_2\right|, \forall z_1, z_2 \in \mathbb{C}\)</li>
+          <li>\(\left|\frac{z_1}{z_2}\right|=\frac{\left|z_1\right|}{\left|z_2\right|}, \forall z_1, z_2 \in \mathbb{C}, z_2 \neq 0\)</li>
+          <li>\(\left|z^n\right|=|z|^n, \forall z \in \mathbb{C}\)</li>
+          <li>\(\left|z_1+z_2\right| \leq\left|z_1\right|+\left|z_2\right|, \forall z_1, z_2 \in \mathbb{C}\) (egalitate dacă \(z_1=k z_2, k \in \mathbb{Z}\))</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Rădăcinile de ordinul III ale unității</h2>
+        <p>Sunt soluțiile ecuației \(x^3=1\):</p>
+        <div class="formula">\[x^3=1 \Leftrightarrow x^3-1=0 \Leftrightarrow(x-1)(x^2+x+1)=0\]</div>
+        <p>\(x_1=1\), \(\Delta=1-4=-3=3 i^2\) \(\Rightarrow\) \(x_{2,3}=\frac{-1 \pm i \sqrt{3}}{2}\)</p>
+        <div class="formula">\[\varepsilon \in\left\{1 ;-\frac{1}{2}+\frac{i \sqrt{3}}{2} ;-\frac{1}{2}-\frac{i \sqrt{3}}{2}\right\}\]</div>
+        <p class="obs">Obs: \(\varepsilon^3=1\) și dacă \(\varepsilon \neq 1\) atunci \(\varepsilon^2+\varepsilon+1=0\)</p>
+      </section>
+
+      <section>
+        <h2>Rădăcinile de ordinul IV ale unității</h2>
+        <p>Sunt soluțiile ecuației \(x^4=1\):</p>
+        <div class="formula">\[x^4=1 \Leftrightarrow x^4-1=0 \Leftrightarrow\left(x^2-1\right)\left(x^2+1\right)=0 \Leftrightarrow(x-1)(x+1)(x-i)(x+i)=0\]</div>
+        <div class="formula">\[\varepsilon \in\{1 ;-1 ; i ;-i\}\]</div>
+        <p class="obs">Obs: \(\varepsilon^4=1\) și dacă \(\varepsilon \neq 1\) atunci \(\varepsilon^3+\varepsilon^2+\varepsilon+1=0\)</p>
+      </section>
+
+      <section>
+        <h2>Rădăcinile de ordinul \(n\) ale unității</h2>
+        <p>Sunt soluțiile ecuației \(z^n=1\):</p>
+        <div class="formula">\[z^n=1 \Leftrightarrow \varepsilon_k=\cos \frac{2 k \pi}{n}+i \sin \frac{2 k \pi}{n}\]</div>
+        <p>unde \(\varepsilon_k, k=\overline{0 ; n-1}\) sunt rădăcinile de ordin \(n\) ale unității scrise sub formă trigonometrică.</p>
+        <p class="obs">Obs: \(\varepsilon^n=1\) și dacă \(\varepsilon \neq 1\) atunci \(\varepsilon^{n-1}+\varepsilon^{n-2}+\ldots+\varepsilon+1=0\)</p>
+      </section>
+
+      <section>
+        <h2>Formula lui Moivre</h2>
+        <div class="formula">\[(\cos \alpha+i \sin \alpha)^k = \cos k\alpha + i \sin k\alpha\]</div>
+      </section>
+
+      <section>
+        <h2>Forma trigonometrică a numerelor complexe</h2>
+        <div class="formula">\[z = r \cdot (\cos \alpha + i \sin \alpha)\]</div>
+        <p>unde \(r = |z|\) și \(\alpha = \arg z\) (argumentul redus al lui \(z\)).</p>
+        <p>Pentru aflarea argumentului redus aplicăm regula (dacă nu ne aflăm pe axe):</p>
+        <div class="formula">\[
+        \alpha = \begin{cases}
+          \operatorname{arctg} \frac{b}{a} & \text{dacă suntem în primul cadran} \\
+          \pi + \operatorname{arctg} \frac{b}{a} & \text{dacă suntem în II sau III} \\
+          2\pi + \operatorname{arctg} \frac{b}{a} & \text{dacă suntem în IV}
+        \end{cases}
+        \]</div>
+        <p>și folosim \(\operatorname{arctg}(-x) = -\operatorname{arctg} x\)</p>
+      </section>
+
+      <section>
+        <h2>Exerciții</h2>
+
+        <div class="exercise" data-answer="-4+13i">
+          <p class="problem">1. Fie numărul complex \(z=2-3i\). Să se calculeze \(2z-3\bar{z}\).</p>
+          <input type="text" placeholder="a+bi" />
+          <button class="btn btn-primary check-exercise">Verifică</button>
+          <p class="feedback"></p>
+        </div>
+
+        <div class="exercise" data-answer="10+8i">
+          <p class="problem">2. Să se determine \(a,b \in \mathbb{R}\) astfel încât \((1+3i)(4-2i)=a+bi\).</p>
+          <input type="text" placeholder="a+bi" />
+          <button class="btn btn-primary check-exercise">Verifică</button>
+          <p class="feedback"></p>
+        </div>
+
+        <div class="exercise" data-answer="-i">
+          <p class="problem">3. Să se determine partea reală a numărului \(z = i \cdot i^2 \cdot i^3 \cdot \ldots \cdot i^{2009}\).</p>
+          <input type="text" placeholder="Re(z)=?" />
+          <button class="btn btn-primary check-exercise">Verifică</button>
+          <p class="feedback"></p>
+        </div>
+
+        <div class="exercise" data-answer="-4+9i">
+          <p class="problem">4. Să se determine conjugatul numărului complex \(z=-4-9i\).</p>
+          <input type="text" placeholder="a+bi" />
+          <button class="btn btn-primary check-exercise">Verifică</button>
+          <p class="feedback"></p>
+        </div>
+
+        <div class="exercise" data-answer="sqrt(13)">
+          <p class="problem">5. Să se calculeze modulul numărului complex \(z=(2+3i)^2\).</p>
+          <input type="text" placeholder="|z|=?" />
+          <button class="btn btn-primary check-exercise">Verifică</button>
+          <p class="feedback"></p>
+        </div>
+
+        <div class="exercise" data-answer="2i">
+          <p class="problem">6. Să se calculeze \(z_1 + \bar{z}_2\), unde \(z_1=1+i\) și \(z_2=-1+i\).</p>
+          <input type="text" placeholder="a+bi" />
+          <button class="btn btn-primary check-exercise">Verifică</button>
+          <p class="feedback"></p>
+        </div>
+      </section>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

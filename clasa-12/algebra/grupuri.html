@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grupuri – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Grupuri</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-grupuri"></div>
+
+    <article class="lesson">
+      <h1>Grupuri</h1>
+
+      <h2>1. Definiția grupului</h2>
+      <p>Fie \(G\) o mulțime nevidă și \(\ast\) o lege de compoziție pe \(G\). Perechea \((G, \ast)\) se numește <strong>monoid</strong> dacă legea \(\ast\) este asociativă și există element neutru. Perechea \((G, \ast)\) se numește <strong>grup</strong> dacă:</p>
+      <div class="formula">\[
+      \begin{array}{l}
+      \text{G1. } \exists\, e \in G \text{ astfel încât } x \ast e = e \ast x = x,\ \forall x \in G \quad (\text{element neutru});\\[2mm]
+      \text{G2. pentru orice } x \in G \text{ există } x' \in G \text{ cu } x \ast x' = x' \ast x = e \quad (\text{simetrice});\\[2mm]
+      \text{G3. } (x \ast y) \ast z = x \ast (y \ast z),\ \forall x, y, z \in G \quad (\text{asociativitate}).
+      \end{array}
+      \]</div>
+      <p>Cu alte cuvinte, \((G, \ast)\) este grup dacă \(\ast\) este asociativă, are element neutru și orice element este simetrizabil.</p>
+      <p><strong>Observație:</strong> Dacă în plus legea este comutativă, grupul se numește <strong>abelian</strong> (comutativ). Notația aditivă \((G, +)\) se folosește de regulă pentru grupuri abeliene, iar cea multiplicativă \((G, \cdot)\) pentru grupuri generale.</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 1. Este \((\mathbb{Z}, +)\) un grup? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <h2>2. Exemple remarcabile de grupuri</h2>
+      <p>Următoarele structuri sunt grupuri abeliene:</p>
+      <p>\((\mathbb{Z}, +)\), \((\mathbb{Q}, +)\), \((\mathbb{R}, +)\), \((\mathbb{C}, +)\), cu elementul neutru \(0\) și simetricul lui \(x\) egal cu \(-x\).</p>
+      <p>\((\mathbb{Q}^*, \cdot)\), \((\mathbb{R}^*, \cdot)\), \((\mathbb{C}^*, \cdot)\) sau \((\mathbb{R}^*_+, \cdot)\), cu elementul neutru \(1\) și simetricul lui \(x\) egal cu \(\dfrac{1}{x}\).</p>
+      <p><strong>Atenție:</strong> \((\mathbb{Z}, \cdot)\), \((\mathbb{Q}, \cdot)\), \((\mathbb{R}, \cdot)\) și \((\mathbb{N}, +)\) <strong>nu</strong> sunt grupuri (nu toate elementele au simetrice, respectiv nu există simetricele).</p>
+      <p>Un exemplu important de grup neabelian: mulțimea \(GL_2(\mathbb{R})\) a matricelor pătratice de ordin 2 cu determinant nenul, împreună cu înmulțirea matricelor; elementul neutru este matricea unitate \(I_2\).</p>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 2. Este \((\mathbb{Z}, \cdot)\) un grup? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Doar \(1\) și \(-1\) au simetrice față de înmulțire în \(\mathbb{Z}\). De exemplu, \(2\) nu are simetric în \(\mathbb{Z}\). Nu este grup.</p>
+
+      <h2>3. Proprietăți ale grupului</h2>
+      <p>Fie \((G, \cdot)\) un grup.</p>
+      <p><strong>P1. Unicitatea elementului neutru:</strong> elementul neutru \(e\) este unic.</p>
+      <p><strong>P2. Unicitatea simetricului:</strong> pentru orice \(x \in G\), simetricul \(x^{-1}\) (notat și \(-x\) în notație aditivă) este unic.</p>
+      <p><strong>P3. Regula simplificării:</strong> dacă \(x \cdot a = x \cdot b\), atunci \(a = b\). Analog, dacă \(a \cdot x = b \cdot x\), atunci \(a = b\).</p>
+      <p><strong>P4. Simetricul unui produs:</strong></p>
+      <div class="formula">\[
+      (x \cdot y)^{-1} = y^{-1} \cdot x^{-1}
+      \]</div>
+      <p><strong>P5. Ecuațiile</strong> \(a \cdot x = b\) și \(y \cdot a = b\) au soluții <strong>unice</strong> în \(G\): \(x = a^{-1} \cdot b\), respectiv \(y = b \cdot a^{-1}\).</p>
+
+      <div class="exercise" data-answer="-5">
+        <p class="problem">Ex. 3. În grupul \((\mathbb{Z}, +)\), simetricul lui 5 este?</p>
+        <input type="number" placeholder="x' = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="0.5">
+        <p class="problem">Ex. 4. În grupul \((\mathbb{R}^*_+, \cdot)\), simetricul lui 2 este?</p>
+        <input type="number" placeholder="x' = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(2 \cdot x' = 1 \Rightarrow x' = \dfrac{1}{2} = 0{,}5\).</p>
+
+      <h2>4. Ordinul unui element</h2>
+      <p>Fie \((G, \cdot)\) un grup cu elementul neutru \(e\). Pentru \(x \in G\) definim, pentru \(n \in \mathbb{N}^*\):</p>
+      <div class="formula">\[
+      x^n = \underbrace{x \cdot x \cdot \ldots \cdot x}_{n \text{ ori}}, \qquad x^0 = e, \qquad x^{-n} = (x^{-1})^n
+      \]</div>
+      <p>Dacă există \(n \in \mathbb{N}^*\) astfel încât \(x^n = e\), atunci cel mai mic astfel de număr se numește <strong>ordinul elementului</strong> (ord \(x\)). Dacă un astfel de \(n\) nu există, spunem că \(x\) are <strong>ordin infinit</strong>. Un element de ordin \(n\) se numește <strong>rădăcină a unității de ordin \(n\)</strong>.</p>
+      <p>Dacă totuși \(x^k = e\), atunci ord \(x\) divide \(k\). De asemenea, dacă ord \(x = n\), atunci \(x^m = e \Leftrightarrow n \mid m\).</p>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">Ex. 5. În grupul \((\mathbb{C}^*, \cdot)\), fie \(x = i\). Ce ordin are elementul \(x\)?</p>
+        <input type="number" placeholder="ord x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(i^1 = i\), \(i^2 = -1\), \(i^3 = -i\), \(i^4 = 1\). Cel mai mic \(n\) cu \(i^n = 1\) este \(4\).</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 6. În grupul \((\mathbb{R}^*, \cdot)\), ce ordin are elementul \(-1\)?</p>
+        <input type="number" placeholder="ord x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((-1)^1 = -1\), \((-1)^2 = 1\). Deci ord \((-1) = 2\).</p>
+
+      <h2>5. Subgrupuri</h2>
+      <p>O submulțime nevidă \(H \subseteq G\) se numește <strong>subgrup</strong> al grupului \((G, \cdot)\) dacă \((H, \cdot)\) este, la rândul ei, grup.</p>
+      <p><strong>Criteriul subgrupului:</strong> \(H\) nevidă este subgrup al grupului \((G, \cdot)\) dacă și numai dacă pentru orice \(x, y \in H\):</p>
+      <div class="formula">\[
+      x \cdot y^{-1} \in H
+      \]</div>
+      <p>Dacă \(G\) este finit, este suficient ca \(H\) să fie parte stabilă (închisă față de \(\cdot\)); condiția cu simetricele se obține automat. Fiecare grup \(G\) are cel puțin subgrupurile: întregul \(G\) și \(\{e\}\) (subgrupul <strong>trivial</strong>).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 7. În grupul \((\mathbb{Z}, +)\), este \(H = 2\mathbb{Z}\) (numerele pare) un subgrup? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(0 \in H\); dacă \(x, y \in 2\mathbb{Z}\), atunci \(x + (-y) = x - y \in 2\mathbb{Z}\). Da.</p>
+
+      <h2>6. Exemple rezolvate</h2>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 8. Fie \(x \ast y = xy + x + y\) pe \(\mathbb{R}\). Care este elementul neutru al acestei legi?</p>
+        <input type="number" placeholder="e = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x \ast e = x \Rightarrow x(e + 1) + e = x \Rightarrow e = 0\). Simetricul lui \(x \neq -1\) este \(x' = \dfrac{-x}{x+1}\), deci \((\mathbb{R} \setminus \{-1\}, \ast)\) este grup abelian izomorf cu \((\mathbb{R}^*, \cdot)\).</p>
+
+      <div class="exercise" data-answer="-0.5">
+        <p class="problem">Ex. 9. În grupul cu legea \(x \ast y = xy + x + y\), simetricul lui 1 este?</p>
+        <input type="number" placeholder="x' = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(1 \ast x' = 0 \Rightarrow (1 + 1)(x' + 1) - 1 = 0 \Rightarrow 2(x' + 1) = 1 \Rightarrow x' = -\dfrac{1}{2} = -0{,}5\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-grupuri.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Puterile unei matrice – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Teste</a> / <span>Test Puterile unei matrice</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Puterile unei matrice</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>1. \(A^0 =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpm1" value="A" /> A) \(O_n\)</label>
+        <label><input type="radio" name="qpm1" value="B" /> B) \(I_n\)</label>
+        <label><input type="radio" name="qpm1" value="C" /> C) \(A\)</label>
+        <label><input type="radio" name="qpm1" value="D" /> D) nu există</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>2. \(I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\). \(I^5 =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpm2" value="A" /> A) \(5I\)</label>
+        <label><input type="radio" name="qpm2" value="B" /> B) \(O_2\)</label>
+        <label><input type="radio" name="qpm2" value="C" /> C) \(I\)</label>
+        <label><input type="radio" name="qpm2" value="D" /> D) nu există</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>3. \(A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}\). Dacă \(A^2 = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}\), atunci \((A^2)_{21} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpm3" value="A" /> A) 0</label>
+        <label><input type="radio" name="qpm3" value="B" /> B) 1</label>
+        <label><input type="radio" name="qpm3" value="C" /> C) 2</label>
+        <label><input type="radio" name="qpm3" value="D" /> D) 4</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>4. \((A^2)_{12}\) pentru aceeași matrice din ex. 3?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpm4" value="A" /> A) 0</label>
+        <label><input type="radio" name="qpm4" value="B" /> B) 1</label>
+        <label><input type="radio" name="qpm4" value="C" /> C) 2</label>
+        <label><input type="radio" name="qpm4" value="D" /> D) 3</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>5. \(B = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpm5" value="A" /> A) nilpotentă (\(B^2 = O_2\))</label>
+        <label><input type="radio" name="qpm5" value="B" /> B) unitate</label>
+        <label><input type="radio" name="qpm5" value="C" /> C) inversabilă</label>
+        <label><input type="radio" name="qpm5" value="D" /> D) scalară</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>6. \(A = 2I_2\). \(A^2 =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpm6" value="A" /> A) \(2I_2\)</label>
+        <label><input type="radio" name="qpm6" value="B" /> B) \(O_2\)</label>
+        <label><input type="radio" name="qpm6" value="C" /> C) \(I_2\)</label>
+        <label><input type="radio" name="qpm6" value="D" /> D) \(4I_2\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>7. Pentru \(A = 2I_2\), \((A^3)_{22} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpm7" value="A" /> A) 2</label>
+        <label><input type="radio" name="qpm7" value="B" /> B) 4</label>
+        <label><input type="radio" name="qpm7" value="C" /> C) 8</label>
+        <label><input type="radio" name="qpm7" value="D" /> D) 16</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>8. \(A^n \cdot A = ?\)</h4>
+      <div class="options">
+        <label><input type="radio" name="qpm8" value="A" /> A) \(A^{n-1}\)</label>
+        <label><input type="radio" name="qpm8" value="B" /> B) \(A^{n+1}\)</label>
+        <label><input type="radio" name="qpm8" value="C" /> C) \(I_n\)</label>
+        <label><input type="radio" name="qpm8" value="D" /> D) \(O_n\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>9. Dacă \(A^3 = O\), iar \(A^{k} = O\) pentru \(k\ge 3\), atunci \(A\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpm9" value="A" /> A) unitate</label>
+        <label><input type="radio" name="qpm9" value="B" /> B) inversabilă</label>
+        <label><input type="radio" name="qpm9" value="C" /> C) scalară</label>
+        <label><input type="radio" name="qpm9" value="D" /> D) nilpotentă</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>10. \((I_2)^{100} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qpm10" value="A" /> A) \(I_2\)</label>
+        <label><input type="radio" name="qpm10" value="B" /> B) \(O_2\)</label>
+        <label><input type="radio" name="qpm10" value="C" /> C) \(100I_2\)</label>
+        <label><input type="radio" name="qpm10" value="D" /> D) nu există</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

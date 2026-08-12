@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecuații matriceale – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Algebră</a> / <span>Ecuații matriceale</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-ecuatii-matriceale"></div>
+
+    <article class="lesson">
+      <h1>Ecuații matriceale</h1>
+
+      <h2>1. Tipuri de ecuații matriceale</h2>
+      <p>Dacă matricea \(A\) este inversabilă, ecuațiile matriceale se rezolvă înmulțind cu inversa la stânga sau la dreapta:</p>
+      <div class="formula">\[
+      AX = B \;\;\Rightarrow\;\; X = A^{-1}B
+      \]</div>
+      <div class="formula">\[
+      XA = B \;\;\Rightarrow\;\; X = BA^{-1}
+      \]</div>
+
+      <h2>2. Exemplu rezolvat</h2>
+      <p>Fie \(A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}\) și \(B = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix}\). Atunci \(\det A = 1\), deci \(A^{-1} = \begin{pmatrix} 1 & -2 \\ 0 & 1 \end{pmatrix}\), iar \(X = A^{-1}B\).</p>
+
+      <div class="exercise" data-answer="-9">
+        <p class="problem">Ex. 1. Folosind \(X = A^{-1}B\), calculează \(X_{11} = 1\cdot 5 + (-2)\cdot 7\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(5 - 14 = -9\).</p>
+
+      <div class="exercise" data-answer="-10">
+        <p class="problem">Ex. 2. Pentru aceeași ecuație, calculează \(X_{12} = 1\cdot 6 + (-2)\cdot 8\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(6 - 16 = -10\).</p>
+
+      <h2>3. Inversa unei matrice \(2\times 2\)</h2>
+
+      <div class="exercise" data-answer="-2">
+        <p class="problem">Ex. 3. Fie \(A = \begin{pmatrix} 1 & 0 \\ 2 & 1 \end{pmatrix}\). Știind că \(A^{-1} = \begin{pmatrix} 1 & 0 \\ -2 & 1 \end{pmatrix}\), calculează \((A^{-1})_{21}\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((A^{-1})_{21} = -2\).</p>
+
+      <h2>4. Ecuații simple: \(2X = B\) și \(X + A = B\)</h2>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 4. Rezolvă ecuația matriceală \(2X = B\), unde \(B = \begin{pmatrix} 4 & 6 \\ 8 & 10 \end{pmatrix}\). Calculează \(X_{11}\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(X = \frac12 B\), deci \(X_{11} = \frac{4}{2} = 2\).</p>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">Ex. 5. Rezolvă \(X + A = B\), unde \(A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\) și \(B = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix}\). Calculează \(X_{12}\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(X = B - A\), deci \(X_{12} = 6 - 2 = 4\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-ecuatii-matriceale.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

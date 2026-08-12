@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecuații exponențiale – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../../clasa-10/index.html">Clasa a X-a</a> / <span>Ecuații exponențiale</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-ecuatii-exponentiale"></div>
+
+    <article class="lesson">
+      <h1>Ecuații exponențiale</h1>
+
+      <h2>Ce este o ecuație exponențială?</h2>
+      <p>O ecuație în care necunoscuta apare la exponent se numește <strong>ecuație exponențială</strong>.</p>
+      <div class="formula">\[2^x = 16,\qquad 3^{x+1} = 27,\qquad 2^{2x} - 5 \cdot 2^x + 4 = 0\]</div>
+
+      <h2>Ecuația fundamentală \(a^x = b\)</h2>
+      <p>Fie \(a > 0,\; a \neq 1\):</p>
+      <ul>
+        <li>dacă \(b > 0\), atunci \(a^x = b \;\Leftrightarrow\; x = \log_a b\);</li>
+        <li>dacă \(b \le 0\), atunci ecuația <strong>nu are soluții</strong> (o putere cu bază pozitivă este strict pozitivă).</li>
+      </ul>
+      <div class="formula">\[a^x = b,\; a > 0,\; a \neq 1,\; b > 0 \;\Leftrightarrow\; x = \log_a b\]</div>
+      <p><strong>Observație:</strong> în special, \(a^x = a^y \;\Leftrightarrow\; x = y\). Deci, dacă ambii membri pot fi scriși ca puteri cu aceeași bază, egalăm exponenții.</p>
+
+      <h2>Metode de rezolvare</h2>
+
+      <h3>1. Reducerea la aceeași bază</h3>
+      <p>Scriem ambii membri ca puteri cu aceeași bază și egalăm exponenții:</p>
+      <div class="formula">\[a^{f(x)} = a^{g(x)} \;\Leftrightarrow\; f(x) = g(x)\]</div>
+
+      <h3>2. Factorizarea</h3>
+      <p>Dacă toți termenii au același factor exponențial, dăm factor comun și rezolvăm ecuația algebrică obținută:</p>
+      <div class="formula">\[a^{x} + a^{x+1} + \cdots = b \;\Rightarrow\; a^x \cdot (1 + a + \cdots) = b\]</div>
+
+      <h3>3. Substituția \(t = a^x\)</h3>
+      <p>Pentru ecuațiile de forma \(A \cdot a^{2x} + B \cdot a^x + C = 0\) notăm \(t = a^x > 0\) și rezolvăm ecuația de gradul al doilea în \(t\). Se rețin numai valorile \(t > 0\).</p>
+      <div class="formula">\[a^{2x} = (a^x)^2,\qquad a^{x+y} = a^x \cdot a^y,\qquad a^{-x} = \frac{1}{a^x}\]</div>
+
+      <h3>4. Folosirea logaritmilor</h3>
+      <p>Dacă bazele nu pot fi aduse la aceeași valoare, se logaritmează ambii membri:</p>
+      <div class="formula">\[a^{f(x)} = b \;\Rightarrow\; f(x) = \log_a b\]</div>
+
+      <h2>Exemple rezolvate</h2>
+
+      <p><strong>Exemplul 1.</strong> Rezolvați în \(\mathbb{R}\): \(2^x = 16\).</p>
+      <p><strong>Soluție:</strong> \(16 = 2^4\), deci \(2^x = 2^4 \;\Rightarrow\; x = 4\).</p>
+      <p>Mulțimea soluțiilor este \(S = \{4\}\).</p>
+
+      <p><strong>Exemplul 2.</strong> Rezolvați în \(\mathbb{R}\): \(3^{x+1} = 27\).</p>
+      <p><strong>Soluție:</strong> \(27 = 3^3\), deci \(3^{x+1} = 3^3 \;\Rightarrow\; x + 1 = 3 \;\Rightarrow\; x = 2\).</p>
+      <p>Mulțimea soluțiilor este \(S = \{2\}\).</p>
+
+      <p><strong>Exemplul 3.</strong> Rezolvați în \(\mathbb{R}\): \(2^{2x} - 5 \cdot 2^x + 4 = 0\).</p>
+      <p><strong>Soluție:</strong> notăm \(t = 2^x > 0\). Obținem:</p>
+      <div class="formula">\[t^2 - 5t + 4 = 0 \;\Rightarrow\; t_1 = 1,\; t_2 = 4\]</div>
+      <ul>
+        <li>\(t = 1 \;\Rightarrow\; 2^x = 1 \;\Rightarrow\; x = 0\);</li>
+        <li>\(t = 4 \;\Rightarrow\; 2^x = 4 \;\Rightarrow\; x = 2\).</li>
+      </ul>
+      <p>Mulțimea soluțiilor este \(S = \{0, 2\}\).</p>
+
+      <p><strong>Exemplul 4.</strong> Rezolvați în \(\mathbb{R}\): \(2^x + 2^{x+1} = 24\).</p>
+      <p><strong>Soluție:</strong> dăm factor comun \(2^x\):</p>
+      <div class="formula">\[2^x(1 + 2) = 24 \;\Rightarrow\; 3 \cdot 2^x = 24 \;\Rightarrow\; 2^x = 8 \;\Rightarrow\; x = 3\]</div>
+      <p>Mulțimea soluțiilor este \(S = \{3\}\).</p>
+
+      <p><strong>Exemplul 5.</strong> Rezolvați în \(\mathbb{R}\): \(3^{2x} - 2 \cdot 3^x = 3\).</p>
+      <p><strong>Soluție:</strong> notăm \(t = 3^x > 0\):</p>
+      <div class="formula">\[t^2 - 2t - 3 = 0 \;\Rightarrow\; t_1 = -1,\; t_2 = 3\]</div>
+      <ul>
+        <li>\(t = -1 < 0\) – nu convine;</li>
+        <li>\(t = 3 \;\Rightarrow\; 3^x = 3 \;\Rightarrow\; x = 1\).</li>
+      </ul>
+      <p>Mulțimea soluțiilor este \(S = \{1\}\).</p>
+
+      <p><strong>Exemplul 6.</strong> Rezolvați în \(\mathbb{R}\): \(5^x = 7\).</p>
+      <p><strong>Soluție:</strong> bazele nu pot fi aduse la aceeași valoare, deci folosim logaritmul:</p>
+      <div class="formula">\[5^x = 7 \;\Rightarrow\; x = \log_5 7\]</div>
+      <p>Mulțimea soluțiilor este \(S = \{\log_5 7\}\).</p>
+
+      <p><strong>Exemplul 7.</strong> Rezolvați în \(\mathbb{R}\): \(4^x = 8\).</p>
+      <p><strong>Soluție:</strong> scriem totul în baza \(2\): \(4^x = (2^2)^x = 2^{2x}\) și \(8 = 2^3\). Deci:</p>
+      <div class="formula">\[2^{2x} = 2^3 \;\Rightarrow\; 2x = 3 \;\Rightarrow\; x = \frac{3}{2}\]</div>
+      <p>Mulțimea soluțiilor este \(S = \left\{\frac{3}{2}\right\}\).</p>
+
+      <p><strong>Exemplul 8.</strong> Rezolvați în \(\mathbb{R}\): \(\left(\frac{1}{2}\right)^x = 4\).</p>
+      <p><strong>Soluție:</strong> \(\frac{1}{2} = 2^{-1}\) și \(4 = 2^2\), deci:</p>
+      <div class="formula">\[2^{-x} = 2^2 \;\Rightarrow\; -x = 2 \;\Rightarrow\; x = -2\]</div>
+      <p>Mulțimea soluțiilor este \(S = \{-2\}\).</p>
+
+      <h2>Ecuații de forma \(a^{f(x)} = b^{f(x)}\)</h2>
+      <p>Dacă \(a \neq b\) și exponenții sunt identici, împărțim prin \(b^{f(x)}\) (pozitiv):</p>
+      <div class="formula">\[\left(\frac{a}{b}\right)^{f(x)} = 1 \;\Rightarrow\; f(x) = 0\]</div>
+
+      <p><strong>Exemplul 9.</strong> Rezolvați în \(\mathbb{R}\): \(2^x = 5^x\).</p>
+      <p><strong>Soluție:</strong> împărțim prin \(5^x\):</p>
+      <div class="formula">\[\left(\frac{2}{5}\right)^x = 1 \;\Rightarrow\; x = 0\]</div>
+      <p>Mulțimea soluțiilor este \(S = \{0\}\).</p>
+
+      <hr />
+
+      <h2>Exerciții</h2>
+
+      <p><strong>1.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(2^x = 8\) &emsp; ii) \(3^x = 81\) &emsp; iii) \(5^x = 25\) &emsp; iv) \(10^x = 1000\)</p>
+      <p><strong>b)</strong> i) \(2^x = 1\) &emsp; ii) \(2^x = \frac{1}{4}\) &emsp; iii) \(3^x = \frac{1}{9}\) &emsp; iv) \(4^x = \frac{1}{16}\)</p>
+
+      <p><strong>2.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(2^{x+1} = 16\) &emsp; ii) \(3^{x-1} = 9\) &emsp; iii) \(5^{2x} = 125\) &emsp; iv) \(2^{3x} = 64\)</p>
+      <p><strong>b)</strong> i) \(4^x = 8\) &emsp; ii) \(9^x = 27\) &emsp; iii) \(8^x = 16\) &emsp; iv) \(16^x = 64\)</p>
+
+      <p><strong>3.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(2^{2x} - 5 \cdot 2^x + 4 = 0\) &emsp; ii) \(3^{2x} - 4 \cdot 3^x + 3 = 0\) &emsp; iii) \(2^{2x} - 3 \cdot 2^x + 2 = 0\)</p>
+      <p><strong>b)</strong> i) \(4^x - 6 \cdot 2^x + 8 = 0\) &emsp; ii) \(9^x - 3^{x+1} + 2 = 0\) &emsp; iii) \(4^x + 2^{x+1} - 3 = 0\)</p>
+
+      <p><strong>4.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(2^x + 2^{x+1} = 24\) &emsp; ii) \(3^x + 3^{x+1} = 36\) &emsp; iii) \(2^{x+1} + 2^{x+2} = 48\)</p>
+      <p><strong>b)</strong> i) \(2^{x+1} + 2^{x-1} = 10\) &emsp; ii) \(3^{x+2} - 3^x = 72\) &emsp; iii) \(2^{x+1} + 2^x + 2^{x-1} = 14\)</p>
+
+      <p><strong>5.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(3^{2x} - 2 \cdot 3^x = 3\) &emsp; ii) \(2^{2x} - 2^x = 2\) &emsp; iii) \(5^{2x} - 5^x - 20 = 0\)</p>
+      <p><strong>b)</strong> i) \(2^x = 5\) &emsp; ii) \(3^x = 7\) &emsp; iii) \(10^x = 4\)</p>
+
+      <p><strong>6.</strong> Rezolvați în \(\mathbb{R}\):</p>
+      <p><strong>a)</strong> i) \(2^x = 5^x\) &emsp; ii) \(3^x = 7^x\) &emsp; iii) \(2^{x+1} = 4^x\)</p>
+      <p><strong>b)</strong> i) \(5^{x+1} = 25^x\) &emsp; ii) \(2^{x^2-1} = 8\) &emsp; iii) \(3^{x^2} = 27\)</p>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem"><strong>Verifică ex.1.a.i:</strong> Soluția ecuației \(2^x = 8\) este:</p>
+        <input type="text" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

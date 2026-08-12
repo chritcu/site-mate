@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alte aplicații ale integralei definite – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Analiză</a> / <span>Alte aplicații ale integralei definite</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-alte-aplicatii-integrala-definita"></div>
+
+    <article class="lesson">
+      <h1>Alte aplicații ale integralei definite</h1>
+
+      <h2>1. Valoarea medie a unei funcții</h2>
+      <p>Valoarea medie a unei funcții continue \(f\) pe \([a, b]\) este:</p>
+      <div class="formula">\[
+      \overline{f} = \frac{1}{b - a}\int_a^b f(x)\,dx
+      \]</div>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 1. \(f(x) = x\) pe \([0, 2]\). \(\int_0^2 x\,dx = 2\), iar \(b - a = 2\). Calculează valoarea medie.</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\overline{f} = \frac{2}{2} = 1\).</p>
+
+      <h2>2. Lungimea unui arc de curbă</h2>
+      <p>Lungimea curbei \(y = f(x)\) de la \(x = a\) la \(x = b\) este:</p>
+      <div class="formula">\[
+      L = \int_a^b \sqrt{1 + (f'(x))^2}\,dx
+      \]</div>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">Ex. 2. Dacă pentru o curbă \(f'(x) = 0\) pe \([1, 5]\), \(\sqrt{1 + 0} = 1\), deci \(L = \int_1^5 1\,dx\). Calculează lungimea.</p>
+        <input type="number" placeholder="L = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(L = x\big|_1^5 = 5 - 1 = 4\).</p>
+
+      <h2>3. Aria laterală a unui corp de rotație</h2>
+      <p>Aria laterală a suprafeței obținute prin rotirea graficului lui \(f\) în jurul axei \(Ox\) este:</p>
+      <div class="formula">\[
+      A_l = 2\pi \int_a^b f(x)\sqrt{1 + (f'(x))^2}\,dx
+      \]</div>
+
+      <h2>4. Exemple rezolvate</h2>
+
+      <div class="exercise" data-answer="1.5">
+        <p class="problem">Ex. 3. \(f(x) = x\) pe \([0, 3]\). \(\int_0^3 x\,dx = \frac{9}{2}\), iar \(b - a = 3\). Calculează valoarea medie.</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\overline{f} = \frac{9/2}{3} = \frac{3}{2} = 1{,}5\).</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 4. \(f(x) = 1\) pe \([0, 2]\), deci \(f'(x) = 0\) și \(\sqrt{1 + 0} = 1\). Aria laterală este \(2\pi \int_0^2 1\,dx\). Calculează \(A_l/\pi\).</p>
+        <input type="number" placeholder="A_l/π = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(A_l/\pi = 2\cdot 2 = 4\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-alte-aplicatii-integrala-definita.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

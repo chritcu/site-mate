@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Metoda lui Gauss – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Algebră</a> / <span>Metoda lui Gauss</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-metoda-gauss"></div>
+
+    <article class="lesson">
+      <h1>Metoda lui Gauss</h1>
+
+      <h2>1. Matricea extinsă a sistemului</h2>
+      <p>Pentru sistemul</p>
+      <div class="formula">\[
+      \begin{cases} a_{11}x + a_{12}y + a_{13}z = b_1 \\ a_{21}x + a_{22}y + a_{23}z = b_2 \\ a_{31}x + a_{32}y + a_{33}z = b_3 \end{cases}
+      \]</div>
+      <p>se asociază <strong>matricea extinsă</strong>, obținută prin adăugarea coloanei termenilor liberi:</p>
+      <div class="formula">\[
+      \left[\begin{array}{ccc|c}
+      a_{11} & a_{12} & a_{13} & b_1 \\
+      a_{21} & a_{22} & a_{23} & b_2 \\
+      a_{31} & a_{32} & a_{33} & b_3
+      \end{array}\right]
+      \]</div>
+
+      <h2>2. Selecția transformărilor echivalente</h2>
+      <p>Transformările elementare care nu schimbă soluțiile sistemului:</p>
+      <ul>
+        <li>schimbarea a două linii între ele;</li>
+        <li>înmulțirea unei linii cu un scalar nenul;</li>
+        <li>adunarea unei linii cu un multiplu al altei linii.</li>
+      </ul>
+
+      <h2>3. Metoda eliminării (Gauss)</h2>
+      <p>Se urmărește aducerea matricei la formă <strong>triunghiulară superior</strong>, obținând ecuațiile pas cu pas.</p>
+
+      <h2>4. Exemplu rezolvat (sistem \(2\times 2\))</h2>
+      <div class="formula">\[
+      \begin{cases} x + y = 3 \\ x - y = 1 \end{cases}
+      \quad\Rightarrow\quad
+      \left[\begin{array}{cc|c} 1 & 1 & 3 \\ 1 & -1 & 1 \end{array}\right]
+      \]</div>
+      <p>Se aplică \(L_2 \leftarrow L_2 - L_1\):</p>
+      <div class="formula">\[
+      \left[\begin{array}{cc|c} 1 & 1 & 3 \\ 0 & -2 & -2 \end{array}\right]
+      \]</div>
+      <p>Din \(L_2\): \(-2y = -2 \Rightarrow y = 1\), apoi din \(L_1\): \(x = 2\).</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 1. După eliminare, din \(L_2\) obținem \(-2y = -2\). Calculează \(y\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(y = \frac{-2}{-2} = 1\).</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 2. Din \(x + y = 3\) și \(y = 1\), calculează \(x\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x = 3 - 1 = 2\).</p>
+
+      <h2>5. Exemplu rezolvat (sistem \(3\times 3\))</h2>
+      <div class="formula">\[
+      \begin{cases} x + y + z = 6 \\ 2x - y + z = 3 \\ x + 2y - z = 2 \end{cases}
+      \qquad
+      \left[\begin{array}{ccc|c} 1 & 1 & 1 & 6 \\ 2 & -1 & 1 & 3 \\ 1 & 2 & -1 & 2 \end{array}\right]
+      \]</div>
+      <p>Transformări: \(L_2 \leftarrow L_2 - 2L_1\), \(L_3 \leftarrow L_3 - L_1\):</p>
+      <div class="formula">\[
+      \left[\begin{array}{ccc|c} 1 & 1 & 1 & 6 \\ 0 & -3 & -1 & -9 \\ 0 & 1 & -2 & -4 \end{array}\right]
+      \]</div>
+      <p>Apoi \(L_3 \leftarrow L_3 + \frac13 L_2\):</p>
+      <div class="formula">\[
+      \left[\begin{array}{ccc|c} 1 & 1 & 1 & 6 \\ 0 & -3 & -1 & -9 \\ 0 & 0 & -\frac73 & -7 \end{array}\right]
+      \]</div>
+      <p>Din \(L_3\): \(z = 3\); din \(L_2\): \(-3y - 3 = -9 \Rightarrow y = 2\); din \(L_1\): \(x = 1\).</p>
+
+      <div class="exercise" data-answer="3">
+        <p class="problem">Ex. 3. Din \(-\frac73 z = -7\), calculează \(z\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(z = 3\).</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 4. Din \(-3y - z = -9\), cu \(z = 3\), calculează \(y\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(-3y - 3 = -9 \Rightarrow y = 2\).</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 5. Din \(x + y + z = 6\), cu \(y = 2\) și \(z = 3\), calculează \(x\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x = 6 - 2 - 3 = 1\).</p>
+
+      <h2>6. Sisteme incompatibile</h2>
+      <div class="formula">\[
+      \begin{cases} x + y = 3 \\ 2x + 2y = 5 \end{cases}
+      \quad\Rightarrow\quad
+      \left[\begin{array}{cc|c} 1 & 1 & 3 \\ 2 & 2 & 5 \end{array}\right]
+      \]</div>
+      <p>Se aplică \(L_2 \leftarrow L_2 - 2L_1\):</p>
+      <div class="formula">\[
+      \left[\begin{array}{cc|c} 1 & 1 & 3 \\ 0 & 0 & -1 \end{array}\right]
+      \]</div>
+      <p>Apare linia \(0 = -1\), falsă, deci sistemul este <strong>incompatibil</strong> (nu are soluții).</p>
+
+      <h2>7. Sisteme compatibile nedeterminate</h2>
+      <div class="formula">\[
+      \begin{cases} x + y = 3 \\ 2x + 2y = 6 \end{cases}
+      \quad\Rightarrow\quad
+      \left[\begin{array}{cc|c} 1 & 1 & 3 \\ 0 & 0 & 0 \end{array}\right]
+      \]</div>
+      <p>Linia \(0 = 0\) se elimină; sistemul are <strong>infinitate de soluții</strong> (\(x = 3 - y\), cu \(y \in \mathbb{R}\)).</p>
+
+      <div class="exercise" data-answer="-1">
+        <p class="problem">Ex. 6. În sistemul incompatibil, după eliminare apare linia \(0x + 0y = -1\). Ce valoare are termenul liber din membrul drept al acestei linii?</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Termenul liber este \(-1\), deci \(0 = -1\), fals.</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-metoda-gauss.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

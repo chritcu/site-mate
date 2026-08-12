@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logaritmi – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../../clasa-10/index.html">Clasa a X-a</a> / <span>Logaritmi</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-logaritmi"></div>
+
+    <article class="lesson">
+      <h1>Logaritmi</h1>
+
+      <h2>1. Definiție</h2>
+      <div class="formula">
+        \[
+        \log_a b = x \iff a^x = b, \quad a \neq 1,\; a > 0,\; b > 0
+        \]
+      </div>
+      <p>\(x\) este soluția unică a ecuației \(a^x = b\).</p>
+
+      <p><strong>Notații:</strong></p>
+      <ul>
+        <li>\(\log_{10} b = \lg b\) (logaritm zecimal)</li>
+        <li>\(\log_e b = \ln b\) (logaritm natural), \(e = 2{,}718281\ldots \in \mathbb{I}\)</li>
+      </ul>
+
+      <h2>2. Proprietăți</h2>
+      <div class="formula">
+        \[
+        \begin{aligned}
+        \log_a a &= 1; \quad \log_a 1 = 0; \quad \log_a b^c = c \cdot \log_a b; \\[4pt]
+        \log_a a^x &= x; \quad a^{\log_a x} = x; \quad a^{\log_b c} = c^{\log_b a}; \\[4pt]
+        \log_{a^m} b &= \frac{1}{m} \log_a b; \quad \log_a (b \cdot c) = \log_a b + \log_a c; \\[4pt]
+        \log_a (b_1 \cdot b_2 \cdot \ldots \cdot b_n) &= \log_a b_1 + \log_a b_2 + \ldots + \log_a b_n; \\[4pt]
+        \log_a \frac{b}{c} &= \log_a b - \log_a c.
+        \end{aligned}
+        \]
+      </div>
+
+      <h3>Formule pentru schimbarea bazei</h3>
+      <div class="formula">
+        \[
+        \log_a b = \frac{1}{\log_b a}; \quad
+        \log_a b = \log_c b \cdot \log_a c = \frac{\log_c b}{\log_c a}.
+        \]
+      </div>
+
+      <h3>Semnul logaritmului</h3>
+      <p>\(\log_a b > 0 \iff a, b \in (0,1)\) sau \(a, b \in (1, \infty)\).</p>
+      <p>\(\log_a b < 0 \iff \begin{cases} a \in (0,1);\; b \in (1, \infty) \\ \text{sau} \\ a \in (1, \infty);\; b \in (0,1) \end{cases}\).</p>
+
+      <h3>Compararea logaritmilor</h3>
+      <p>\(0 < a < 1: \quad \log_a b > \log_a c \iff b < c\).</p>
+      <p>\(1 < a: \quad \log_a b > \log_a c \iff b > c\).</p>
+
+      <h2>3. Aplicații</h2>
+
+      <p><strong>1.</strong> Stabiliți domeniul de definiție al logaritmilor:</p>
+      <p>a) \(\log_a (x+1)\); b) \(\log_{x-2} (x+3)\); c) \(\log_{2x-5} a\).</p>
+
+      <p><strong>2.</strong> Calculați:</p>
+      <p>
+        a) \(\log_3 27 =\) &emsp; b) \(\log_2 32 =\) &emsp; c) \(\log_4 2 =\) &emsp; d) \(\log_5 25 =\) &emsp; e) \(\log_2 1024 =\)<br>
+        f) \(\log_{10} 1000 =\) &emsp; g) \(\log_2 \frac{1}{64} =\) &emsp; h) \(\log_3 \frac{1}{9} =\) &emsp; i) \(\ln \sqrt[3]{e} =\)<br>
+        j) \(\ln e^5 =\) &emsp; k) \(\lg 100 =\) &emsp; l) \(\lg 0{,}01 =\) &emsp; m) \(\log_{\frac{1}{2}} 16 =\)<br>
+        n) \(\ln e^{\frac{5}{7}} =\) &emsp; o) \(\log_4 0{,}25 =\) &emsp; p) \(\log_2 0{,}25 =\)
+      </p>
+
+      <p><strong>3.</strong> Determinați \(x \in \mathbb{R}\) știind că:</p>
+      <p>
+        a) \(\log_2 (x+1) = 1\) &emsp; b) \(\log_3 (2x-1) = 2\) &emsp; c) \(\log_4 (3-x) = 2\)<br>
+        d) \(\log_5 (x^2-5) = 2\) &emsp; e) \(\log_4 (3x-2) = 2\) &emsp; f) \(\log_2 x + \log_4 x = 6\)<br>
+        g) \(\log_3 x + \log_9 x = 3\) &emsp; h) \(\log_4 x - \log_2 x = 0\) &emsp; i) \(\log_{x-1} 16 = 2\)
+      </p>
+
+      <p><strong>4.</strong> Comparați:</p>
+      <p>
+        a) \(2^2\) și \(\log_2 32\); &emsp; b) \(6^{\log_6 10}\) și \(2^4 - 6\);<br>
+        c) \(\log_3 \frac{1}{81}\) și \(\sqrt[3]{-81 \cdot 9}\); &emsp; d) \(\sqrt[3]{-64}\) și \(\log_3 \frac{1}{27}\).
+      </p>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="3">
+        <p class="problem"><strong>1.</strong> Calculați: \(\log_3 27\)</p>
+        <input type="number" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="5">
+        <p class="problem"><strong>2.</strong> Calculați: \(\log_2 32\)</p>
+        <input type="number" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem"><strong>3.</strong> Calculați: \(\log_5 25\)</p>
+        <input type="number" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

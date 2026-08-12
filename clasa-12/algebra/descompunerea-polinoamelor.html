@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Descompunerea polinoamelor. Polinoame ireductibile – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Descompunerea polinoamelor. Polinoame ireductibile</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-descompunerea-polinoamelor"></div>
+
+    <article class="lesson">
+      <h1>Descompunerea polinoamelor. Polinoame ireductibile</h1>
+
+      <h2>1. Polinoame ireductibile</h2>
+      <p>Un polinom \(f\) de grad cel puțin 1 se numește <strong>ireductibil</strong> dacă nu poate fi scris ca produs de două polinoame de grad cel puțin 1. În caz contrar, polinomul se numește <strong>reductibil</strong>.</p>
+      <p>În \(\mathbb{R}[X]\), polinoamele ireductibile sunt exact:</p>
+      <div class="formula">\[
+      X - a \quad \text{(binome de grad 1)} \qquad \text{și} \qquad X^2 + pX + q \quad \text{(cu } \Delta < 0 \text{)}
+      \]</div>
+      <p>Un trinom de grad 2 este reductibil în \(\mathbb{R}[X]\) dacă și numai dacă discriminantul său este negativ, iar în \(\mathbb{C}[X]\) singurele polinoame ireductibile sunt binomele \(X - a\).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 1. Este un polinom de grad 1 ireductibil în \(\mathbb{R}[X]\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 2. Este \(X^2 + 1\) ireductibil în \(\mathbb{R}[X]\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Discriminantul \(\Delta = -4 < 0\), deci nu are rădăcini reale. Da.</p>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 3. Este \(X^2 - 1\) ireductibil în \(\mathbb{R}[X]\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(X^2 - 1 = (X - 1)(X + 1)\). Este reductibil.</p>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 4. Este \(X^2 + 1\) ireductibil în \(\mathbb{C}[X]\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(X^2 + 1 = (X - i)(X + i)\). Nu.</p>
+
+      <h2>2. Descompunerea în factori ireductibili</h2>
+      <p>Orice polinom de grad \(n \geq 1\) se descompune în mod unic (până la ordinea factorilor) ca produs de polinoame ireductibile. Dacă rădăcinile reale \(a_1, \ldots, a_k\) au multiplicitățile \(m_1, \ldots, m_k\), descompunerea în \(\mathbb{R}[X]\) are forma:</p>
+      <div class="formula">\[
+      f(X) = a_n (X - a_1)^{m_1} \cdots (X - a_k)^{m_k} \cdot q_1 \cdots q_s
+      \]</div>
+      <p>unde \(q_1, \ldots, q_s\) sunt trinome de grad 2 ireductibile. Pentru a găsi factorii se folosesc criteriul lui Bézout, schema lui Horner și împărțirile succesive.</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 5. Câți factori ireductibili are descompunerea lui \(X^2 - 4\) în \(\mathbb{R}[X]\)?</p>
+        <input type="number" placeholder="n = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(X^2 - 4 = (X - 2)(X + 2)\). Doi factori.</p>
+
+      <div class="exercise" data-answer="3">
+        <p class="problem">Ex. 6. Câți factori ireductibili are descompunerea lui \(X^4 - 1\) în \(\mathbb{R}[X]\)?</p>
+        <input type="number" placeholder="n = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(X^4 - 1 = (X^2 - 1)(X^2 + 1) = (X-1)(X+1)(X^2+1)\). Trei factori.</p>
+
+      <h2>3. Descompuneri remarcabile</h2>
+      <p>Formule uzuale de descompunere cu polinoame ireductibile caracteristice:</p>
+      <div class="formula">\[
+      X^3 - 1 = (X - 1)(X^2 + X + 1), \qquad X^3 + 1 = (X + 1)(X^2 - X + 1)
+      \]</div>
+      <div class="formula">\[
+      X^3 - a^3 = (X - a)(X^2 + aX + a^2), \qquad X^3 + a^3 = (X + a)(X^2 - aX + a^2)
+      \]</div>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 7. Este \(X^2 + X + 1\) ireductibil în \(\mathbb{R}[X]\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\Delta = 1 - 4 = -3 < 0\). Da.</p>
+
+      <h2>4. Factorizarea cu ajutorul rădăcinilor</h2>
+      <p>Dacă \(a\) este rădăcină a lui \(f\), atunci \(X - a\) este factor al lui \(f\) și se efectuează împărțirea lui \(f\) la \(X - a\). Se repetă până se obține descompunerea completă.</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 8. Este \(X - 2\) un factor al polinomului \(f(X) = X^3 - 8\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(2) = 8 - 8 = 0\), deci \(X - 2 \mid X^3 - 8\). Da, iar \(X^3 - 8 = (X - 2)(X^2 + 2X + 4)\).</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 9. Care este multiplicitatea factorului \(X + 1\) în descompunerea lui \((X + 1)^2 (X - 2)\)?</p>
+        <input type="number" placeholder="m = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Factorul \(X + 1\) apare la puterea 2, deci multiplicitatea rădăcinii \(-1\) este 2.</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-descompunerea-polinoamelor.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

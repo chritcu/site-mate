@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asimptotele graficului funcțiilor – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Analiză</a> / <span>Asimptotele graficului funcțiilor</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-asimptote"></div>
+
+    <article class="lesson">
+      <h1>Asimptotele graficului funcțiilor reale</h1>
+
+      <h2>1. Asimptota verticală</h2>
+      <p>Dreapta \(x = a\) este <strong>asimptotă verticală</strong> la graficul lui \(f\) dacă cel puțin o limită laterală în \(a\) este infinită:</p>
+      <div class="formula">\[
+      \lim_{x \to a^{\nearrow}} f(x) = \pm\infty \quad\text{sau}\quad
+      \lim_{x \to a^{\searrow}} f(x) = \pm\infty
+      \]</div>
+      <p>Se caută la <strong>punctele în care funcția nu e definită</strong> (numitorul se anulează).</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 1. \(f(x) = \frac{1}{x-2}\). Care este asimptota verticală? Scrie valoarea lui \(a\).</p>
+        <input type="number" placeholder="a = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Numitorul se anulează la \(x = 2\), deci \(x = 2\).</p>
+
+      <h2>2. Asimptota orizontală</h2>
+      <p>Dreapta \(y = L\) este asimptotă orizontală la \(\pm\infty\) dacă:</p>
+      <div class="formula">\[
+      \lim_{x\to \infty} f(x) = L \quad\text{sau}\quad \lim_{x\to -\infty} f(x) = L
+      \]</div>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 2. \(f(x) = \frac{1}{x}\). Care este asimptota orizontală la \(\infty\)? Scrie valoarea lui \(L\).</p>
+        <input type="number" placeholder="L = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\lim_{x\to\infty} \frac{1}{x} = 0\), deci \(y = 0\).</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 3. \(f(x) = \frac{2x + 1}{x}\). Asimptota orizontală?</p>
+        <input type="number" placeholder="L = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\lim_{x\to\infty} \frac{2x+1}{x} = 2\), deci \(y = 2\).</p>
+
+      <h2>3. Asimptota oblică</h2>
+      <p>Dreapta \(y = mx + n\) este asimptotă oblică la \(\pm\infty\) dacă:</p>
+      <div class="formula">\[
+      m = \lim_{x\to\infty} \frac{f(x)}{x}, \qquad
+      n = \lim_{x\to\infty} \bigl(f(x) - mx\bigr)
+      \]</div>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 4. \(f(x) = \frac{x^2 + 1}{x}\). Calculează \(m = \lim_{x\to\infty} \frac{f(x)}{x}\).</p>
+        <input type="number" placeholder="m = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\frac{f(x)}{x} = \frac{x^2+1}{x^2} = 1 + \frac{1}{x^2} \to 1\).</p>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 5. Pentru aceeași \(f\), calculează \(n = \lim_{x\to\infty} (f(x) - m x)\), cu \(m = 1\).</p>
+        <input type="number" placeholder="n = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(x) - x = \frac{x^2+1}{x} - x = \frac{1}{x} \to 0\).</p>
+
+      <h2>4. Observații</h2>
+      <ul>
+        <li>O funcție poate avea mai multe asimptote (orizontală/oblică distinct la \(\pm\infty\)).</li>
+        <li>La același \(\pm\infty\) nu coexistă asimptotă orizontală și oblică.</li>
+      </ul>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-asimptote.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

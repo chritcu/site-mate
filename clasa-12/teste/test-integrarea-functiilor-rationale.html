@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Integrarea funcțiilor raționale – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../analiza/index.html">Analiză</a> / <span>Test Integrarea funcțiilor raționale</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Integrarea funcțiilor raționale</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>1. \(\int \dfrac{1}{x - 1}\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qif1" value="A" /> A) \(\ln|x - 1| + C\)</label>
+        <label><input type="radio" name="qif1" value="B" /> B) \(-\ln|x - 1| + C\)</label>
+        <label><input type="radio" name="qif1" value="C" /> C) \(\ln(x - 1) + C\)</label>
+        <label><input type="radio" name="qif1" value="D" /> D) \(\dfrac{1}{(x-1)^2} + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>2. \(\int \dfrac{1}{x^2 + 1}\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qif2" value="A" /> A) \(\ln(x^2 + 1) + C\)</label>
+        <label><input type="radio" name="qif2" value="B" /> B) \(\arctan x + C\)</label>
+        <label><input type="radio" name="qif2" value="C" /> C) \(-\arctan x + C\)</label>
+        <label><input type="radio" name="qif2" value="D" /> D) \(\dfrac{1}{x} + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>3. \(\int \dfrac{1}{x^2 + a^2}\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qif3" value="A" /> A) \(\ln(x^2 + a^2) + C\)</label>
+        <label><input type="radio" name="qif3" value="B" /> B) \(\arctan\dfrac{x}{a} + C\)</label>
+        <label><input type="radio" name="qif3" value="C" /> C) \(\dfrac{1}{a}\arctan\dfrac{x}{a} + C\)</label>
+        <label><input type="radio" name="qif3" value="D" /> D) \(\dfrac{1}{a}\ln|x| + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>4. \(\int \dfrac{1}{x^2 - a^2}\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qif4" value="A" /> A) \(\dfrac{1}{a}\ln\left|\dfrac{x + a}{x - a}\right| + C\)</label>
+        <label><input type="radio" name="qif4" value="B" /> B) \(\dfrac{1}{2a}\ln\left|\dfrac{x - a}{x + a}\right| + C\)</label>
+        <label><input type="radio" name="qif4" value="C" /> C) \(\arctan\dfrac{x}{a} + C\)</label>
+        <label><input type="radio" name="qif4" value="D" /> D) \(\ln|x^2 - a^2| + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>5. Descompunerea în fracții simple a lui \(\dfrac{1}{x^2 - 1}\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qif5" value="A" /> A) \(\dfrac{1}{x - 1} + \dfrac{1}{x + 1}\)</label>
+        <label><input type="radio" name="qif5" value="B" /> B) \(\dfrac{1}{x - 1}\)</label>
+        <label><input type="radio" name="qif5" value="C" /> C) \(\dfrac{1}{x + 1}\)</label>
+        <label><input type="radio" name="qif5" value="D" /> D) \(\dfrac{1}{2}\left(\dfrac{1}{x - 1} - \dfrac{1}{x + 1}\right)\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>6. În descompunerea \(\dfrac{1}{x^2 - 4} = \dfrac{A}{x - 2} + \dfrac{B}{x + 2}\), coeficientul \(A\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qif6" value="A" /> A) \(\dfrac{1}{4}\)</label>
+        <label><input type="radio" name="qif6" value="B" /> B) \(\dfrac{1}{2}\)</label>
+        <label><input type="radio" name="qif6" value="C" /> C) 1</label>
+        <label><input type="radio" name="qif6" value="D" /> D) 2</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>7. \(\int \dfrac{x}{x^2 + 1}\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qif7" value="A" /> A) \(\arctan x + C\)</label>
+        <label><input type="radio" name="qif7" value="B" /> B) \(\ln|x| + C\)</label>
+        <label><input type="radio" name="qif7" value="C" /> C) \(\dfrac{1}{2}\ln(x^2 + 1) + C\)</label>
+        <label><input type="radio" name="qif7" value="D" /> D) \(\ln(x^2 + 1) + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>8. Pentru a integra \(\dfrac{x^2 - 1}{x + 1}\), mai întâi simplificăm:</h4>
+      <div class="options">
+        <label><input type="radio" name="qif8" value="A" /> A) \(\dfrac{x^2 - 1}{x + 1} = x + 1\)</label>
+        <label><input type="radio" name="qif8" value="B" /> B) \(\dfrac{x^2 - 1}{x + 1} = x - 1\)</label>
+        <label><input type="radio" name="qif8" value="C" /> C) \(\dfrac{x^2 - 1}{x + 1} = 1 - x\)</label>
+        <label><input type="radio" name="qif8" value="D" /> D) \(\dfrac{x^2 - 1}{x + 1} = x^2 - 1\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>9. \(\int \dfrac{x^2 - 1}{x + 1}\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qif9" value="A" /> A) \(\dfrac{x^2}{2} - x + C\)</label>
+        <label><input type="radio" name="qif9" value="B" /> B) \(x - \dfrac{x^2}{2} + C\)</label>
+        <label><input type="radio" name="qif9" value="C" /> C) \(\ln(x + 1) + C\)</label>
+        <label><input type="radio" name="qif9" value="D" /> D) \(\dfrac{x^3}{3} + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>10. \(\int \dfrac{x^2 - 4}{x - 2}\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qif10" value="A" /> A) \(\dfrac{x^2}{2} - 2x + C\)</label>
+        <label><input type="radio" name="qif10" value="B" /> B) \(\ln(x - 2) + C\)</label>
+        <label><input type="radio" name="qif10" value="C" /> C) \(\dfrac{x^2}{2} + 2x + C\)</label>
+        <label><input type="radio" name="qif10" value="D" /> D) \(\dfrac{x^2}{2} + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

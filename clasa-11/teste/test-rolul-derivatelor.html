@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Rolul derivatelor – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Teste</a> / <span>Test Rolul derivatelor</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Rolul derivatelor</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>1. Dacă \(f'(x) > 0\) pentru orice \(x\) din intervalul \(I\), atunci \(f\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrd1" value="A" /> A) strict crescătoare pe \(I\)</label>
+        <label><input type="radio" name="qrd1" value="B" /> B) strict descrescătoare pe \(I\)</label>
+        <label><input type="radio" name="qrd1" value="C" /> C) constantă pe \(I\)</label>
+        <label><input type="radio" name="qrd1" value="D" /> D) concavă pe \(I\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>2. Fie \(f(x) = x^2\). Pe \((0, \infty)\) avem \(f'(x) = 2x > 0\), deci \(f\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrd2" value="A" /> A) descrescătoare</label>
+        <label><input type="radio" name="qrd2" value="B" /> B) constantă</label>
+        <label><input type="radio" name="qrd2" value="C" /> C) strict crescătoare</label>
+        <label><input type="radio" name="qrd2" value="D" /> D) concavă</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>3. Condiția suficientă pentru ca \(x_0\) să fie punct de extrem local pentru \(f\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrd3" value="A" /> A) \(f'(x_0) = 0\) și \(f'\) își schimbă semnul în \(x_0\)</label>
+        <label><input type="radio" name="qrd3" value="B" /> B) doar \(f'(x_0) = 0\), fără schimbare de semn</label>
+        <label><input type="radio" name="qrd3" value="C" /> C) \(f'(x_0) > 0\)</label>
+        <label><input type="radio" name="qrd3" value="D" /> D) \(f(x_0) = 0\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>4. \(f(x) = x^2 - 4x + 3\), cu \(f'(x) = 2x - 4\). Pe \((-\infty, 2)\) avem \(f'(x) < 0\), deci \(f\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrd4" value="A" /> A) crescătoare</label>
+        <label><input type="radio" name="qrd4" value="B" /> B) descrescătoare</label>
+        <label><input type="radio" name="qrd4" value="C" /> C) constantă</label>
+        <label><input type="radio" name="qrd4" value="D" /> D) convexă</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>5. \(f(x) = x^2 - 4x + 3\) are un minim local în \(x = 2\). Valoarea minimă este \(f(2) =\)</h4>
+      <div class="options">
+        <label><input type="radio" name="qrd5" value="A" /> A) -1</label>
+        <label><input type="radio" name="qrd5" value="B" /> B) 1</label>
+        <label><input type="radio" name="qrd5" value="C" /> C) 3</label>
+        <label><input type="radio" name="qrd5" value="D" /> D) 2</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>6. \(f(x) = x^3 - 3x\), \(f'(x) = 3x^2 - 3\). Rădăcinile ecuației \(f'(x) = 0\) sunt:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrd6" value="A" /> A) 0 și 3</label>
+        <label><input type="radio" name="qrd6" value="B" /> B) \(\pm 3\)</label>
+        <label><input type="radio" name="qrd6" value="C" /> C) \(\pm \sqrt{3}\)</label>
+        <label><input type="radio" name="qrd6" value="D" /> D) \(-1\) și 1</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>7. \(f(x) = x^3 - 3x\) are un maxim local în \(x = -1\). Valoarea maximă este \(f(-1) =\)</h4>
+      <div class="options">
+        <label><input type="radio" name="qrd7" value="A" /> A) -2</label>
+        <label><input type="radio" name="qrd7" value="B" /> B) 2</label>
+        <label><input type="radio" name="qrd7" value="C" /> C) 0</label>
+        <label><input type="radio" name="qrd7" value="D" /> D) 1</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>8. Dacă \(f''(x) < 0\) pentru orice \(x\) din intervalul \(I\), atunci \(f\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrd8" value="A" /> A) convexă pe \(I\)</label>
+        <label><input type="radio" name="qrd8" value="B" /> B) crescătoare pe \(I\)</label>
+        <label><input type="radio" name="qrd8" value="C" /> C) strict crescătoare pe \(I\)</label>
+        <label><input type="radio" name="qrd8" value="D" /> D) concavă pe \(I\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>9. Pentru \(g(x) = x^3 - 3x\), avem \(g''(x) = 6x\). Pe \((-\infty, 0)\), \(g''(x) < 0\), deci \(g\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrd9" value="A" /> A) convexă</label>
+        <label><input type="radio" name="qrd9" value="B" /> B) concavă</label>
+        <label><input type="radio" name="qrd9" value="C" /> C) crescătoare</label>
+        <label><input type="radio" name="qrd9" value="D" /> D) constantă</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>10. \(f(x) = x^3\) are \(f'(x) = 3x^2 \ge 0\), iar \(f'(x)\) NU își schimbă semnul în \(x = 0\). Însă \(f''(x) = 6x\) își schimbă semnul în \(x = 0\), deci \(x = 0\) este punct de:</h4>
+      <div class="options">
+        <label><input type="radio" name="qrd10" value="A" /> A) minim</label>
+        <label><input type="radio" name="qrd10" value="B" /> B) maxim</label>
+        <label><input type="radio" name="qrd10" value="C" /> C) inflexiune</label>
+        <label><input type="radio" name="qrd10" value="D" /> D) nul al funcției</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

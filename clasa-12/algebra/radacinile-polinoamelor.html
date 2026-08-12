@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rădăcinile polinoamelor – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Rădăcinile polinoamelor</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-radacinile-polinoamelor"></div>
+
+    <article class="lesson">
+      <h1>Rădăcinile polinoamelor</h1>
+
+      <h2>1. Definiția rădăcinii</h2>
+      <p>Fie \(f \in \mathbb{R}[X]\) un polinom. Numărul \(a\) se numește <strong>rădăcină</strong> a polinomului \(f\) dacă:</p>
+      <div class="formula">\[
+      f(a) = 0
+      \]</div>
+      <p>Conform teoremei lui Bézout, \(a\) este rădăcină a lui \(f\) dacă și numai dacă binomul \(X - a\) divide pe \(f\). Rezolvarea ecuației \(f(X) = 0\) revine la găsirea tuturor rădăcinilor polinomului.</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 1. Este 1 o rădăcină a polinomului \(f(X) = X^3 + X^2 - X - 1\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(1) = 1 + 1 - 1 - 1 = 0\). Da.</p>
+
+      <h2>2. Numărul rădăcinilor</h2>
+      <p>Un polinom de grad \(n\) are <strong>cel mult \(n\) rădăcini reale distincte</strong>. Dacă se numără rădăcinile cu multiplicitatea lor, un polinom de grad \(n\) are exact \(n\) rădăcini în \(\mathbb{C}\) (teorema fundamentală a algebrei).</p>
+      <p>Un polinom de grad impar cu coeficienți reali are cel puțin o rădăcină reală.</p>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 2. Câte rădăcini reale distincte are \(f(X) = X^2 + 1\)?</p>
+        <input type="number" placeholder="n = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Ecuația \(X^2 + 1 = 0\) nu are soluții reale. Zero rădăcini.</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 3. Câte rădăcini are \(f(X) = X^2 + 1\) în \(\mathbb{C}\)?</p>
+        <input type="number" placeholder="n = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(X^2 + 1 = 0 \Rightarrow X = \pm i\). Două rădăcini.</p>
+
+      <h2>3. Relațiile lui Viète</h2>
+      <p>Pentru ecuația de grad 2, \(aX^2 + bX + c = 0\), cu rădăcinile \(x_1, x_2\):</p>
+      <div class="formula">\[
+      x_1 + x_2 = -\frac{b}{a}, \qquad x_1 \cdot x_2 = \frac{c}{a}
+      \]</div>
+      <p>Pentru ecuația normalizată \(X^3 - s_1 X^2 + s_2 X - s_3 = 0\), cu rădăcinile \(x_1, x_2, x_3\):</p>
+      <div class="formula">\[
+      x_1 + x_2 + x_3 = s_1, \qquad x_1 x_2 + x_1 x_3 + x_2 x_3 = s_2, \qquad x_1 x_2 x_3 = s_3
+      \]</div>
+
+      <div class="exercise" data-answer="5">
+        <p class="problem">Ex. 4. Care este suma rădăcinilor ecuației \(X^2 - 5X + 6 = 0\)?</p>
+        <input type="number" placeholder="x1+x2 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1 + x_2 = -\dfrac{-5}{1} = 5\). (Rădăcinile reale sunt 2 și 3.)</p>
+
+      <div class="exercise" data-answer="6">
+        <p class="problem">Ex. 5. Care este produsul rădăcinilor ecuației \(X^2 - 5X + 6 = 0\)?</p>
+        <input type="number" placeholder="x1·x2 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1 \cdot x_2 = \dfrac{6}{1} = 6\).</p>
+
+      <div class="exercise" data-answer="-2">
+        <p class="problem">Ex. 6. Care este suma rădăcinilor ecuației \(X^2 + 2X + 1 = 0\)?</p>
+        <input type="number" placeholder="x1+x2 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1 + x_2 = -\dfrac{2}{1} = -2\). (Rădăcina este \(-1\), dublă.)</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 7. Care este produsul rădăcinilor ecuației \(X^2 + 2X + 1 = 0\)?</p>
+        <input type="number" placeholder="x1·x2 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x_1 \cdot x_2 = \dfrac{1}{1} = 1\).</p>
+
+      <h2>4. Rădăcini raționale</h2>
+      <p>Dacă polinomul \(f(X) = a_n X^n + \ldots + a_1 X + a_0\), cu coeficienți întregi, are o rădăcină rațională \(\dfrac{p}{q}\) (fracție ireductibilă), atunci:</p>
+      <div class="formula">\[
+      p \mid a_0, \qquad q \mid a_n
+      \]</div>
+      <p>Rădăcinile raționale se caută deci printre fracțiile cu numărătorul din divizorii termenului liber și numitorul din divizorii coeficientului dominant.</p>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 8. Este \(-1\) o rădăcină a polinomului \(f(X) = X^2 + X - 2\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(-1) = 1 - 1 - 2 = -2 \neq 0\). Nu.</p>
+
+      <h2>5. Determinarea parametrilor</h2>
+      <p>Dacă se cunoaște o rădăcină \(a\), se impune condiția \(f(a) = 0\) și se determină parametrul necunoscut.</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 9. Pentru ce valoare a lui \(k\), 1 este rădăcină a polinomului \(f(X) = X^2 - 3X + k\)?</p>
+        <input type="number" placeholder="k = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(1) = 1 - 3 + k = k - 2 = 0 \Rightarrow k = 2\).</p>
+
+      <div class="exercise" data-answer="-4">
+        <p class="problem">Ex. 10. Pentru ce valoare a lui \(k\), 2 este rădăcină a polinomului \(f(X) = X^2 + kX + 4\)?</p>
+        <input type="number" placeholder="k = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(2) = 4 + 2k + 4 = 8 + 2k = 0 \Rightarrow k = -4\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-radacinile-polinoamelor.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

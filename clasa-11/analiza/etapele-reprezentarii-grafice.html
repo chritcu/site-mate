@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Etapele reprezentării grafice a funcțiilor – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Analiză</a> / <span>Etapele reprezentării grafice</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-etapele-reprezentarii-grafice"></div>
+
+    <article class="lesson">
+      <h1>Etapele reprezentării grafice a funcțiilor</h1>
+
+      <h2>1. Etapele necesare</h2>
+      <p>Pentru a reprezenta grafic și corect o funcție \(f\), se parcurg pașii:</p>
+      <ol>
+        <li><strong>Domeniul</strong> de definiție;</li>
+        <li><strong>Intersecțiile</strong> cu axele (\(Ox\): \(f(x)=0\); \(Oy\): \(x=0\));</li>
+        <li><strong>Asimptotele</strong> (verticale, orizontale, oblice);</li>
+        <li><strong>Derivata întâi</strong>: semn, monotonie, puncte de extrem;</li>
+        <li><strong>Derivata a doua</strong>: convexitate/concavitate, puncte de inflexiune;</li>
+        <li><strong>Tabelul de variație</strong>;</li>
+        <li>Trasarea <strong>graficului</strong>.</li>
+      </ol>
+
+      <h2>2. Exemple rezolvate</h2>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 1. \(f(x) = x^2 - 1\). Intersecția cu axa \(Ox\). Rezolvă \(x^2 - 1 = 0\), rădăcina pozitivă.</p>
+        <input type="number" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x^2 - 1 = 0 \Rightarrow x = \pm 1\). Rădăcina pozitivă este 1.</p>
+
+      <div class="exercise" data-answer="-1">
+        <p class="problem">Ex. 2. Pentru aceeași \(f\), intersecția cu axa \(Ox\), rădăcina negativă.</p>
+        <input type="number" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Rădăcina negativă este \(-1\). Răspuns: -1.</p>
+
+      <div class="exercise" data-answer="3">
+        <p class="problem">Ex. 3. \(f(x) = \frac{1}{x-3}\). Determinarea domeniului: pentru ce \(x\) se anulează numitorul?</p>
+        <input type="number" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x - 3 \neq 0 \Rightarrow x \neq 3\). Domeniul este \(\mathbb{R} \setminus \{3\}\), iar \(x=3\) e asimptotă verticală.</p>
+
+      <h2>3. Tabelul de variație</h2>
+      <p>Se completează după semnul derivatei întâi și al derivatei a doua, marcând monotonia, extremele și inflexiunile.</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-etapele-reprezentarii-grafice.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

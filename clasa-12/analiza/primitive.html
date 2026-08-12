@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Primitive. Funcții care admit primitive – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Analiză</a> / <span>Primitive</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-primitive"></div>
+
+    <article class="lesson">
+      <h1>Primitive. Funcții care admit primitive</h1>
+
+      <h2>1. Definiția primitivei</h2>
+      <p>Fie \(I\) un interval și \(f: I \to \mathbb{R}\) o funcție. O funcție \(F: I \to \mathbb{R}\) se numește <strong>primitivă</strong> a lui \(f\) pe \(I\) dacă \(F\) este derivabilă pe \(I\) și:</p>
+      <div class="formula">\[
+      F'(x) = f(x), \qquad \forall x \in I
+      \]</div>
+      <p>Deoarece \(F\) este derivabilă, orice primitivă este, în particular, o funcție continuă.</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 1. Este \(F(x) = x^3\) o primitivă a lui \(f(x) = 3x^2\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((x^3)' = 3x^2\). Da.</p>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 2. Este \(F(x) = x^2\) o primitivă a lui \(f(x) = 2x + 1\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((x^2)' = 2x \neq 2x + 1\). Nu.</p>
+
+      <h2>2. Mulțimea primitivelor</h2>
+      <p>Dacă \(F\) este o primitivă a lui \(f\) pe \(I\), atunci pentru orice constantă \(C \in \mathbb{R}\), funcția \(F + C\) este tot o primitivă a lui \(f\).</p>
+      <p><strong>Teoremă:</strong> orice două primitive ale aceleiași funcții pe \(I\) diferă printr-o constantă. Cu alte cuvinte, mulțimea primitivelor lui \(f\) este:</p>
+      <div class="formula">\[
+      \{ F + C \mid C \in \mathbb{R} \}
+      \]</div>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 3. Dacă \(F\) este primitivă a lui \(f\), este și \(F + 5\) o primitivă a lui \(f\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <h2>3. Funcții care admit primitive</h2>
+      <p><strong>Teoremă (Lebesgue):</strong> orice funcție continuă pe un interval admite primitive.</p>
+      <p><strong>Atenție:</strong> nu orice funcție admite primitive. De exemplu, o funcție care are o discontinuitate de speța întâi (salt) pe interval nu admite primitive, deoarece o primitivă ar trebui să fie continuă cu derivată cu discontinuități doar de speța a doua (proprietatea lui Darboux).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 4. Admite orice funcție continuă pe un interval primitive? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 5. Există funcții care nu admit primitive? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Da, de exemplu funcțiile cu discontinuități de speța întâi pe interval nu admit primitive.</p>
+
+      <h2>4. Primitive uzuale</h2>
+      <div class="table-wrap">
+        <table>
+          <tr><th>\(f(x)\)</th><th>O primitivă</th></tr>
+          <tr><td>\(x^n\) (\(n \neq -1\))</td><td>\(\dfrac{x^{n+1}}{n+1}\)</td></tr>
+          <tr><td>\(\dfrac{1}{x}\)</td><td>\(\ln|x|\)</td></tr>
+          <tr><td>\(e^x\)</td><td>\(e^x\)</td></tr>
+          <tr><td>\(\sin x\)</td><td>\(-\cos x\)</td></tr>
+          <tr><td>\(\cos x\)</td><td>\(\sin x\)</td></tr>
+          <tr><td>\(\dfrac{1}{1+x^2}\)</td><td>\(\arctg x\)</td></tr>
+        </table>
+      </div>
+
+      <div class="exercise" data-answer="8">
+        <p class="problem">Ex. 6. \(F(x) = x^3\) este o primitivă a lui \(f(x) = 3x^2\). Calculați \(F(2)\).</p>
+        <input type="number" placeholder="F(2) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(F(2) = 2^3 = 8\).</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 7. \(F(x) = \ln x\) este o primitivă a lui \(f(x) = \dfrac{1}{x}\) pe \((0, \infty)\). Calculați \(F(e)\).</p>
+        <input type="number" placeholder="F(e) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\ln e = 1\).</p>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 8. \(F(x) = \sin x\) este o primitivă a lui \(f(x) = \cos x\). Calculați \(F(\pi)\).</p>
+        <input type="number" placeholder="F(π) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\sin \pi = 0\).</p>
+
+      <h2>5. Exemple rezolvate</h2>
+
+      <div class="exercise" data-answer="9">
+        <p class="problem">Ex. 9. \(F(x) = \dfrac{x^3}{3}\) este o primitivă a lui \(f(x) = x^2\). Calculați \(F(3)\).</p>
+        <input type="number" placeholder="F(3) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\dfrac{3^3}{3} = 9\).</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 10. \(F(x) = e^x\) este o primitivă a lui \(f(x) = e^x\). Calculați \(F(0)\).</p>
+        <input type="number" placeholder="F(0) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(e^0 = 1\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-primitive.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Metoda de integrare prin părți – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Analiză</a> / <span>Metoda de integrare prin părți</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-integrare-prin-parti"></div>
+
+    <article class="lesson">
+      <h1>Metoda de integrare prin părți</h1>
+
+      <h2>1. Formula integrării prin părți</h2>
+      <p>Pentru două funcții derivabile \(f\) și \(g\), avem formula integrării prin părți pentru integrala nedefinită:</p>
+      <div class="formula">\[
+      \int f(x)\,g'(x)\,dx = f(x)g(x) - \int f'(x)\,g(x)\,dx
+      \]</div>
+      <p>Pentru integrala definită:</p>
+      <div class="formula">\[
+      \int_a^b f(x)\,g'(x)\,dx = f(x)\,g(x)\big|_a^b - \int_a^b f'(x)\,g(x)\,dx
+      \]</div>
+
+      <div class="exercise" data-answer="e^x">
+        <p class="problem">Ex. 1. În \(\int x \cdot e^x \, dx\), alegem \(f(x) = x\) și \(g'(x) = e^x\). Atunci \(f'(x) = 1\) și \(g(x) = e^x\). Scrie valoarea lui \(g(x)\).</p>
+        <input type="text" placeholder="g(x) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(g(x) = e^x\).</p>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 2. \(\int_0^1 x e^x\,dx\). Folosind \(f(x) = x, g'(x) = e^x\), integrarea prin părți dă \(\int_0^1 x e^x\,dx = \left(x e^x - e^x\right)\big|_0^1\). Calculează valoarea.</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\left(x e^x - e^x\right)\big|_0^1 = (e - e) - (0 - 1) = 1\).</p>
+
+      <h2>2. Alegerea factorilor \(f\) și \(g'\)</h2>
+      <p>Se alege \(f\) a cărui derivată este mai simplă (polinoame) și \(g'\) care se integrează ușor (exponențială, sin, cos).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 3. La \(\int x\cos x\,dx\), alegem \(f(x) = x\) și \(g'(x) = \cos x\), fiindcă derivata lui \(x\) este mai simplă (\(f' = 1\)). Este corectă alegerea? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Da, pentru că derivata lui \(x\) este \(1\), fapt care simplifică integrala din membrul drept.</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 4. \(\int_0^{\pi/2} x\sin x\,dx\). Știind că \(\int x\sin x\,dx = -x\cos x + \sin x\), calculează valoarea.</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((-x\cos x + \sin x)\big|_0^{\pi/2} = 1 - 0 = 1\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-integrare-prin-parti.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

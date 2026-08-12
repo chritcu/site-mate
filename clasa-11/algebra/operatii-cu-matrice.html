@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operații cu matrice – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Algebră</a> / <span>Operații cu matrice</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-operatii-cu-matrice"></div>
+
+    <article class="lesson">
+      <h1>Operații cu matrice</h1>
+
+      <h2>1. Adunarea matricelor</h2>
+      <p>Două matrice de aceeași dimensiune se adună element cu element:</p>
+      <div class="formula">\[
+      (A + B)_{ij} = a_{ij} + b_{ij}
+      \]</div>
+
+      <div class="exercise" data-answer="6">
+        <p class="problem">Ex. 1. \(A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\), \(B = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix}\). Calculează \((A + B)_{11}\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((A+B)_{11} = 1 + 5 = 6\).</p>
+
+      <div class="exercise" data-answer="10">
+        <p class="problem">Ex. 2. Aceleași matrice: calculează \((A + B)_{21}\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((A+B)_{21} = 3 + 7 = 10\).</p>
+
+      <h2>2. Înmulțirea cu un scalar</h2>
+      <p>Fiecare element se înmulțește cu scalarul:</p>
+      <div class="formula">\[
+      (\lambda A)_{ij} = \lambda \cdot a_{ij}
+      \]</div>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 3. \(A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\). Calculează \((2A)_{11}\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((2A)_{11} = 2 \cdot 1 = 2\).</p>
+
+      <h2>3. Înmulțirea a două matrice</h2>
+      <p>Produsul \(C = A_{m\times n} \cdot B_{n\times p}\) este matrice \(m \times p\):</p>
+      <div class="formula">\[
+      c_{ij} = \sum_{k=1}^{n} a_{ik} \cdot b_{kj}
+      \]</div>
+
+      <div class="exercise" data-answer="19">
+        <p class="problem">Ex. 4. \(A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\), \(B = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix}\). Calculează \((AB)_{11} = 1\cdot 5 + 2\cdot 7\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(5 + 14 = 19\).</p>
+
+      <div class="exercise" data-answer="22">
+        <p class="problem">Ex. 5. Aceleași matrice: calculează \((AB)_{12} = 1\cdot 6 + 2\cdot 8\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(6 + 16 = 22\).</p>
+
+      <div class="exercise" data-answer="50">
+        <p class="problem">Ex. 6. Aceleași matrice: calculează \((AB)_{22} = 3\cdot 6 + 4\cdot 8\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(18 + 32 = 50\).</p>
+
+      <h2>4. Observații</h2>
+      <p>Înmulțirea matricelor nu este comutativă, în general: \(AB \neq BA\). Matricea nulă este element neutru la adunare.</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-operatii-cu-matrice.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puteri – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../../clasa-10/index.html">Clasa a X-a</a> / <span>Puteri</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-puteri"></div>
+
+    <article class="lesson">
+      <h1>Puteri cu exponent real</h1>
+
+      <h2>1. Noțiuni teoretice</h2>
+
+      <p>Au loc relațiile:</p>
+      <div class="formula">
+        \[
+        \mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R};\quad
+        \mathbb{I} \subset \mathbb{R};\quad
+        \mathbb{R} = \mathbb{Q} \cup \mathbb{I};\quad
+        \mathbb{I} = \mathbb{R} \setminus \mathbb{Q};\quad
+        \mathbb{Q} = \mathbb{R} \setminus \mathbb{I}
+        \]
+      </div>
+
+      <p><strong>Definiție:</strong> Se numește puterea cu exponentul real \(x\) a numărului real pozitiv \(a\), numărul:</p>
+      <div class="formula">
+        \[
+        a^x = \underbrace{a \cdot a \cdot a \cdot \ldots \cdot a}_{x-\text{factori}}
+        \]
+      </div>
+
+      <p><strong>Operație fără sens:</strong> \(0^0\).</p>
+
+      <h3>Formule</h3>
+      <div class="formula">
+        \[
+        \begin{aligned}
+        a^0 &= 1,\;(a \neq 0); \quad a^1 = a; \quad 1^n = 1; \quad 0^n = 0,\;(n \neq 0) \\[4pt]
+        (-1)^n &= \begin{cases}
+          -1, & n-\text{impar} \\
+          1, & n-\text{par}
+        \end{cases} \\[4pt]
+        a^n \cdot a^m &= a^{n+m}; \quad a^n : a^m = a^{n-m} \\[4pt]
+        (a^n)^m &= a^{n \cdot m}; \quad (a \cdot b)^n = a^n \cdot b^n \\[4pt]
+        (a : b)^n &= a^n : b^n = \dfrac{a^n}{b^n},\;(b \neq 0) \\[4pt]
+        a^{-n} &= \dfrac{1}{a^n},\;(a \neq 0); \quad
+        a^{\frac{n}{m}} = \sqrt[m]{a^n},\;(m \geq 2)
+        \end{aligned}
+        \]
+      </div>
+
+      <h2>2. Aplicații</h2>
+
+      <p><strong>1)</strong> Scrieți cu ajutorul radicalilor puterile:</p>
+      <p>
+        \(2^{\frac{1}{2}} = \sqrt{2}\quad\); 
+        \(5^{\frac{1}{2}} = \sqrt{5}\quad\); 
+        \(6^{\frac{1}{2}} = \sqrt{6}\quad\); 
+        \(13^{\frac{1}{2}} = \sqrt{13}\);
+      </p>
+      <p>
+        \(\left(\dfrac{4}{3}\right)^{\frac{1}{2}} = \sqrt{\dfrac{4}{3}}\quad\); 
+        \(\left(\dfrac{5}{11}\right)^{\frac{3}{2}} = \sqrt{\left(\dfrac{5}{11}\right)^3}\quad\); 
+        \(\left(\dfrac{9}{13}\right)^{-\dfrac{5}{3}} = \dfrac{1}{\sqrt[3]{\left(\dfrac{9}{13}\right)^5}}\).
+      </p>
+
+      <p><strong>2)</strong> Scrieți ca puteri:</p>
+      <p>
+        \(\sqrt{17} = 17^{\frac{1}{2}}\quad\); 
+        \(\sqrt[3]{19} = 19^{\frac{1}{3}}\quad\); 
+        \(\sqrt[4]{3^7} = 3^{\frac{7}{4}}\quad\); 
+        \(\sqrt[5]{\left(\dfrac{3}{16}\right)^2} = \left(\dfrac{3}{16}\right)^{\frac{2}{5}}\quad\); 
+        \(\sqrt[7]{\left(\dfrac{-5}{17}\right)^{-3}} = \left(\dfrac{-5}{17}\right)^{-\dfrac{3}{7}}\).
+      </p>
+
+      <p><strong>3)</strong> Efectuați:</p>
+      <p>a) \(5^{\frac{3}{2}} \cdot 125^{\frac{1}{2}} \cdot 5^{\frac{4}{5}} \cdot 25^{-0,4}\)</p>
+      <p>b) \(81^{-\dfrac{3}{4}} \cdot 27^{-\dfrac{2}{3}} \cdot 9^2 \cdot \left(\dfrac{1}{0,(3)}\right)^5\)</p>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem"><strong>1.</strong> Calculați: \(2^3\)</p>
+        <input type="number" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="125">
+        <p class="problem"><strong>2.</strong> Calculați: \(5^3\)</p>
+        <input type="number" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

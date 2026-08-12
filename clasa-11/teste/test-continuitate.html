@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Continuitate – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Teste</a> / <span>Test Continuitate</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Continuitate</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>1. \(f\) este continuă în \(x_0\) dacă:</h4>
+      <div class="options">
+        <label><input type="radio" name="qc1" value="A" /> A) există \(f(x_0)\)</label>
+        <label><input type="radio" name="qc1" value="B" /> B) există \(\lim_{x\to x_0} f(x)\)</label>
+        <label><input type="radio" name="qc1" value="C" /> C) \(\lim_{x\to x_0} f(x) = f(x_0)\)</label>
+        <label><input type="radio" name="qc1" value="D" /> D) \(f(x_0) = 0\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>2. \(f(x) = x^2 + 1\) este continuă în \(x_0 = 2\). \(f(2) =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qc2" value="A" /> A) 5</label>
+        <label><input type="radio" name="qc2" value="B" /> B) 4</label>
+        <label><input type="radio" name="qc2" value="C" /> C) 6</label>
+        <label><input type="radio" name="qc2" value="D" /> D) 3</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>3. Polinoamele sunt continue:</h4>
+      <div class="options">
+        <label><input type="radio" name="qc3" value="A" /> A) doar în puncte întregi</label>
+        <label><input type="radio" name="qc3" value="B" /> B) doar pe \(\mathbb{R}^+\)</label>
+        <label><input type="radio" name="qc3" value="C" /> C) doar pe \(\mathbb{R}^-\)</label>
+        <label><input type="radio" name="qc3" value="D" /> D) pe \(\mathbb{R}\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>4. \(f(x) = \sin x\) este continuă în 0. \(\sin 0 =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qc4" value="A" /> A) 1</label>
+        <label><input type="radio" name="qc4" value="B" /> B) 0</label>
+        <label><input type="radio" name="qc4" value="C" /> C) -1</label>
+        <label><input type="radio" name="qc4" value="D" /> D) \(\frac12\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>5. \(f(x) = \begin{cases} x + 1 & x < 1 \\ a & x = 1 \\ 2x & x > 1 \end{cases}\). Pentru continuitate în 1, \(a =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qc5" value="A" /> A) 1</label>
+        <label><input type="radio" name="qc5" value="B" /> B) 0</label>
+        <label><input type="radio" name="qc5" value="C" /> C) 2</label>
+        <label><input type="radio" name="qc5" value="D" /> D) 3</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>6. \(\lim_{x\to1^-}(x+1) =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qc6" value="A" /> A) 2</label>
+        <label><input type="radio" name="qc6" value="B" /> B) 1</label>
+        <label><input type="radio" name="qc6" value="C" /> C) 3</label>
+        <label><input type="radio" name="qc6" value="D" /> D) 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>7. Dacă \(f\) e continuă pe \([a,b]\) și \(f(a)\cdot f(b) < 0\), atunci:</h4>
+      <div class="options">
+        <label><input type="radio" name="qc7" value="A" /> A) f e strict crescătoare</label>
+        <label><input type="radio" name="qc7" value="B" /> B) f e strict descrescătoare</label>
+        <label><input type="radio" name="qc7" value="C" /> C) f nu se anulează</label>
+        <label><input type="radio" name="qc7" value="D" /> D) există \(c\in(a,b)\) cu \(f(c)=0\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>8. \(f(x) = x - 3\), \(f(2)\cdot f(4) < 0\). Rădăcina este \(x =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qc8" value="A" /> A) 2</label>
+        <label><input type="radio" name="qc8" value="B" /> B) 3</label>
+        <label><input type="radio" name="qc8" value="C" /> C) 4</label>
+        <label><input type="radio" name="qc8" value="D" /> D) 5</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>9. O funcție continuă pe \([a,b]\) (teorema lui Weierstrass):</h4>
+      <div class="options">
+        <label><input type="radio" name="qc9" value="A" /> A) este constantă</label>
+        <label><input type="radio" name="qc9" value="B" /> B) este strict monotonă</label>
+        <label><input type="radio" name="qc9" value="C" /> C) își atinge marginile</label>
+        <label><input type="radio" name="qc9" value="D" /> D) e neapărat liniară</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>10. \(f(x) = x + 6\), continuă pe \(\mathbb{R}^+\). \(f(1) =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qc10" value="A" /> A) 6</label>
+        <label><input type="radio" name="qc10" value="B" /> B) 7</label>
+        <label><input type="radio" name="qc10" value="C" /> C) 8</label>
+        <label><input type="radio" name="qc10" value="D" /> D) 5</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

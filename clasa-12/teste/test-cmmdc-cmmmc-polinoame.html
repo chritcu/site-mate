@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Cmmdc și Cmmmc a două polinoame – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../algebra/index.html">Algebră</a> / <span>Test Cmmdc și Cmmmc a două polinoame</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Cmmdc și Cmmmc a două polinoame</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>1. Fie \(X^2 - 1 = (X-1)(X+1)\) și \(X^2 - 2X + 1 = (X-1)^2\). Atunci \(\operatorname{cmmdc}\) al lor este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qcm1" value="A" /> A) \((X-1)^2 (X+1)\)</label>
+        <label><input type="radio" name="qcm1" value="B" /> B) \(X + 1\)</label>
+        <label><input type="radio" name="qcm1" value="C" /> C) \(X - 1\)</label>
+        <label><input type="radio" name="qcm1" value="D" /> D) 1</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>2. Pentru \(f = g \cdot q + r\), algoritmul lui Euclid pornește de la proprietatea:</h4>
+      <div class="options">
+        <label><input type="radio" name="qcm2" value="A" /> A) \(\operatorname{cmmdc}(f, g) = \operatorname{cmmdc}(f, q)\)</label>
+        <label><input type="radio" name="qcm2" value="B" /> B) \(\operatorname{cmmdc}(f, g) = \operatorname{cmmdc}(g, r)\)</label>
+        <label><input type="radio" name="qcm2" value="C" /> C) \(\operatorname{cmmdc}(f, g) = g\)</label>
+        <label><input type="radio" name="qcm2" value="D" /> D) \(\operatorname{cmmdc}(f, g) = f\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>3. Două polinoame sunt prime între ele dacă:</h4>
+      <div class="options">
+        <label><input type="radio" name="qcm3" value="A" /> A) \(\operatorname{cmmdc}(f, g) = 1\)</label>
+        <label><input type="radio" name="qcm3" value="B" /> B) \(\operatorname{cmmdc}(f, g) = f\)</label>
+        <label><input type="radio" name="qcm3" value="C" /> C) au grad egal</label>
+        <label><input type="radio" name="qcm3" value="D" /> D) \(\operatorname{cmmmc}(f, g) = 1\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>4. Sunt \(X^2 - 1\) și \(X^2 + 1\) prime între ele?</h4>
+      <div class="options">
+        <label><input type="radio" name="qcm4" value="A" /> A) nu, cmmdc-ul lor este \(X^2 - 1\)</label>
+        <label><input type="radio" name="qcm4" value="B" /> B) nu, cmmdc-ul lor este \(X\)</label>
+        <label><input type="radio" name="qcm4" value="C" /> C) nu, ambele au gradul 2</label>
+        <label><input type="radio" name="qcm4" value="D" /> D) da, cmmdc-ul lor este 1</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>5. \(\operatorname{cmmdc}(f, g) \cdot \operatorname{cmmmc}(f, g)\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qcm5" value="A" /> A) \(f \cdot g\)</label>
+        <label><input type="radio" name="qcm5" value="B" /> B) \(f + g\)</label>
+        <label><input type="radio" name="qcm5" value="C" /> C) \(\operatorname{cmmdc}(f,g)\)</label>
+        <label><input type="radio" name="qcm5" value="D" /> D) \(\operatorname{cmmmc}(f,g)\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>6. Care este gradul \(\operatorname{cmmdc}\) al polinoamelor prime între ele?</h4>
+      <div class="options">
+        <label><input type="radio" name="qcm6" value="A" /> A) 1</label>
+        <label><input type="radio" name="qcm6" value="B" /> B) 0</label>
+        <label><input type="radio" name="qcm6" value="C" /> C) gradul lui \(f\)</label>
+        <label><input type="radio" name="qcm6" value="D" /> D) nu există</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>7. Care este gradul \(\operatorname{cmmmc}\) al lui \(X^2 - 1 = (X-1)(X+1)\) și \(X^2 - 2X + 1 = (X-1)^2\)?</h4>
+      <div class="options">
+        <label><input type="radio" name="qcm7" value="A" /> A) 1</label>
+        <label><input type="radio" name="qcm7" value="B" /> B) 2</label>
+        <label><input type="radio" name="qcm7" value="C" /> C) 0</label>
+        <label><input type="radio" name="qcm7" value="D" /> D) 3</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>8. Pentru două polinoame prime între ele, \(\operatorname{cmmmc}(f, g)\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qcm8" value="A" /> A) \(\operatorname{cmmdc}(f, g)\)</label>
+        <label><input type="radio" name="qcm8" value="B" /> B) 1</label>
+        <label><input type="radio" name="qcm8" value="C" /> C) \(f \cdot g\)</label>
+        <label><input type="radio" name="qcm8" value="D" /> D) \(f + g\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>9. Care este gradul \(\operatorname{cmmdc}\) al lui \(X^3 - 1\) și \(X^2 - 1\)?</h4>
+      <div class="options">
+        <label><input type="radio" name="qcm9" value="A" /> A) 1</label>
+        <label><input type="radio" name="qcm9" value="B" /> B) 2</label>
+        <label><input type="radio" name="qcm9" value="C" /> C) 3</label>
+        <label><input type="radio" name="qcm9" value="D" /> D) 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>10. Care este gradul \(\operatorname{cmmdc}\) al lui \(X - 1\) și \(X^2 - 1\)?</h4>
+      <div class="options">
+        <label><input type="radio" name="qcm10" value="A" /> A) 0</label>
+        <label><input type="radio" name="qcm10" value="B" /> B) 1</label>
+        <label><input type="radio" name="qcm10" value="C" /> C) 2</label>
+        <label><input type="radio" name="qcm10" value="D" /> D) 3</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

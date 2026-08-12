@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resurse &amp; Formule – MathEdu</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix=".."></div>
+  <script src="../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../index.html">Acasă</a> / <span>Resurse &amp; Formule</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F4D6; Resurse &amp; Formule</h1>
+      <p>Formule esențiale, teoreme și fișe de lucru pentru toate clasele.</p>
+    </div>
+
+    <h2 class="section-title">Algebră</h2>
+    <div class="formula-card">
+      <div class="name">Ecuația de gradul II</div>
+      <div class="expr">\(ax^2 + bx + c = 0,\quad \Delta = b^2 - 4ac\)</div>
+      <div class="expr">\(x_{1,2} = \frac{-b \pm \sqrt{\Delta}}{2a}\)</div>
+    </div>
+    <div class="formula-card">
+      <div class="name">Relațiile lui Viète</div>
+      <div class="expr">\(S = x_1 + x_2 = -\frac{b}{a}\)</div>
+      <div class="expr">\(P = x_1 \cdot x_2 = \frac{c}{a}\)</div>
+    </div>
+
+    <h2 class="section-title">Geometrie</h2>
+    <div class="formula-card">
+      <div class="name">Teorema lui Pitagora</div>
+      <div class="expr">\(a^2 + b^2 = c^2\)</div>
+    </div>
+    <div class="formula-card">
+      <div class="name">Aria cercului</div>
+      <div class="expr">\(A = \pi R^2\)</div>
+    </div>
+
+    <h2 class="section-title">Trigonometrie</h2>
+    <div class="formula-card">
+      <div class="name">Formula fundamentală</div>
+      <div class="expr">\(\sin^2 x + \cos^2 x = 1\)</div>
+    </div>
+    <div class="formula-card">
+      <div class="name">Sinusul sumei</div>
+      <div class="expr">\(\sin(a + b) = \sin a \cos b + \cos a \sin b\)</div>
+    </div>
+
+    <h2 class="section-title">Analiză</h2>
+    <div class="formula-card">
+      <div class="name">Derivate uzuale</div>
+      <div class="expr">\((x^n)' = n \cdot x^{n-1}\)</div>
+      <div class="expr">\((\sin x)' = \cos x\)</div>
+      <div class="expr">\((\cos x)' = -\sin x\)</div>
+    </div>
+    <div class="formula-card">
+      <div class="name">Integrala definită</div>
+      <div class="expr">\(\int x^n \,dx = \frac{x^{n+1}}{n+1} + C,\; n \neq -1\)</div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

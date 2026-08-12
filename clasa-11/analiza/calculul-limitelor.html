@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculul limitelor de funcții – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Analiză</a> / <span>Calculul limitelor de funcții</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-calculul-limitelor"></div>
+
+    <article class="lesson">
+      <h1>Calculul limitelor de funcții</h1>
+
+      <h2>1. Operații cu limite</h2>
+      <p>Dacă \(\displaystyle\lim_{x\to a} f(x) = L\) și \(\displaystyle\lim_{x\to a} g(x) = M\), atunci:</p>
+      <div class="formula">\[
+      \lim_{x\to a} (f \pm g)(x) = L \pm M,\qquad
+      \lim_{x\to a} (f\cdot g)(x) = L \cdot M
+      \]</div>
+      <div class="formula">\[
+      \lim_{x\to a} \frac{f}{g}(x) = \frac{L}{M},\; M \neq 0
+      \]</div>
+
+      <h2>2. Tehnici de calcul</h2>
+      <ul>
+        <li>Dacă \(f\) este <strong>continuă</strong> în \(a\), limita se obține prin înlocuirea directă a lui \(x = a\).</li>
+        <li>Pentru cazul \(\frac{0}{0}\), se <strong>descompune în factori</strong> și se simplifică.</li>
+        <li>Pentru \(\frac{\infty}{\infty}\), se dă factor comun forțat cu termenul de grad maxim.</li>
+      </ul>
+
+      <h2>3. Exemple rezolvate</h2>
+
+      <div class="exercise" data-answer="5">
+        <p class="problem">Ex. 1. \(\displaystyle\lim_{x\to 1} \frac{x^2 + 3x - 4}{x - 1} =\) ?</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x^2+3x-4 = (x-1)(x+4)\), se simplifică: \(\lim_{x\to 1}(x+4) = 5\).</p>
+
+      <div class="exercise" data-answer="3">
+        <p class="problem">Ex. 2. \(\displaystyle\lim_{x\to 0} \frac{x^2 + 3x}{x} =\) ?</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Se simplifică cu \(x\): \(\lim_{x\to 0}(x + 3) = 3\).</p>
+
+      <div class="exercise" data-answer="4">
+        <p class="problem">Ex. 3. \(\displaystyle\lim_{x\to 2} \frac{x^2 - 4}{x - 2} =\) ?</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(x^2-4 = (x-2)(x+2)\), \(\lim_{x\to2}(x+2) = 4\).</p>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 4. \(\displaystyle\lim_{x\to \infty} \frac{2x^2 + 1}{x^2 + 3} =\) ?</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Împărțim cu \(x^2\): \(\frac{2 + \frac{1}{x^2}}{1 + \frac{3}{x^2}} \to \frac{2}{1} = 2\).</p>
+
+      <h2>4. Limita raportului a două polinoame la infinit</h2>
+      <p>Pentru \(\displaystyle\lim_{x\to \infty} \frac{P(x)}{Q(x)}\), cu \(P\) și \(Q\) polinoame, limita este raportul coeficienților termenilor de grad maxim.</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 5. \(\displaystyle\lim_{x\to \infty} \frac{3x + 2}{3x - 5} =\) ?</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Raportul coeficienților lui \(x\): \(\frac{3}{3} = 1\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-calculul-limitelor.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

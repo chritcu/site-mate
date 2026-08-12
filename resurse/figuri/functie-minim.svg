@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.6 -2.6 5.2 5.2" width="320" height="320">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#666"/>
+    </marker>
+  </defs>
+
+  <!-- Axe -->
+  <line x1="-2.3" y1="0" x2="2.3" y2="0" stroke="#888" stroke-width="0.03" marker-end="url(#arrow)"/>
+  <line x1="0" y1="2.3" x2="0" y2="-2.3" stroke="#888" stroke-width="0.03" marker-end="url(#arrow)"/>
+  <text x="2.35" y="0.12" font-size="0.18" fill="#666" font-family="sans-serif">x</text>
+  <text x="0.12" y="-2.25" font-size="0.18" fill="#666" font-family="sans-serif">y</text>
+  <text x="0.05" y="-0.06" font-size="0.14" fill="#666" font-family="sans-serif">O</text>
+  <text x="0.92" y="0.22" font-size="0.14" fill="#666" font-family="sans-serif">1</text>
+
+  <!-- Graficul y = x^2 -->
+  <path d="M -1.5 -2.25 L -1.2 -1.44 L -0.9 -0.81 L -0.6 -0.36 L -0.3 -0.09 L 0 0 L 0.3 -0.09 L 0.6 -0.36 L 0.9 -0.81 L 1.2 -1.44 L 1.5 -2.25"
+        fill="none" stroke="#333" stroke-width="0.045"/>
+
+  <!-- Punctul de minim -->
+  <circle cx="0" cy="0" r="0.09" fill="#e67e22"/>
+  <line x1="0" y1="0" x2="0.6" y2="0" stroke="#e67e22" stroke-width="0.025" stroke-dasharray="0.06 0.06"/>
+  <text x="0.62" y="0.3" font-size="0.16" fill="#d35400" font-family="sans-serif" font-weight="bold">V(0, 0) minim</text>
+
+  <!-- Căsuța explicativă -->
+  <rect x="-2.5" y="1.7" width="5" height="0.5" rx="0.08" fill="#fef5e7" stroke="#e67e22" stroke-width="0.02"/>
+  <text x="-2.3" y="2.0" font-size="0.16" fill="#d35400" font-family="sans-serif">Punct de minim: f(x) ≥ f(0) = 0 pentru orice x</text>
+</svg>

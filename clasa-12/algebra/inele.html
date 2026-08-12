@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inele – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Inele</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-inele"></div>
+
+    <article class="lesson">
+      <h1>Inele</h1>
+
+      <h2>1. Definiția inelului</h2>
+      <p>Fie \(A\) o mulțime nevidă pe care sunt definite două legi de compoziție, notate aditiv \((+)\) și multiplicativ \((\cdot)\). Cuplul \((A, +, \cdot)\) se numește <strong>inel</strong> dacă:</p>
+      <div class="formula">\[
+      \begin{array}{l}
+      \text{I1. } (A, +) \text{ este grup abelian, cu elementul neutru } 0;\\[2mm]
+      \text{I2. înmulțirea } \cdot \text{ este asociativă;}\\[2mm]
+      \text{I3. înmulțirea este distributivă față de adunare:}\\
+      \quad a \cdot (b + c) = a \cdot b + a \cdot c, \qquad (a + b) \cdot c = a \cdot c + b \cdot c, \qquad \forall a, b, c \in A.
+      \end{array}
+      \]</div>
+      <p>Elementul neutru față de adunare, \(0\), se numește <strong>elementul zero</strong> al inelului.</p>
+      <p><strong>Observație:</strong> Dacă înmulțirea este comutativă, inelul se numește <strong>comutativ</strong>. Dacă există element neutru față de înmulțire, notat \(1 \neq 0\), inelul se numește <strong>inel cu element unitate</strong> (inel unitar).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 1. Este \((\mathbb{Z}, +, \cdot)\) un inel? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 2. Este \((\mathbb{N}, +, \cdot)\) un inel? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((\mathbb{N}, +)\) nu este grup abelian (elementele nenule nu au opuse). Deci \((\mathbb{N}, +, \cdot)\) nu este inel.</p>
+
+      <h2>2. Exemple de inele</h2>
+      <p>Următoarele structuri sunt inele comutative cu element unitate:</p>
+      <p>\((\mathbb{Z}, +, \cdot)\), \((\mathbb{Q}, +, \cdot)\), \((\mathbb{R}, +, \cdot)\), \((\mathbb{C}, +, \cdot)\), cu elementul zero \(0\) și unitatea \(1\).</p>
+      <p>Mulțimea \(\mathbb{Z}[X]\) a polinoamelor cu coeficienți întregi, cu adunarea și înmulțirea obișnuită, este inel comutativ cu element unitate.</p>
+      <p>Un exemplu important de inel necomutativ: \(M_n(\mathbb{R})\), mulțimea matricelor pătratice de ordin \(n\), cu adunarea și înmulțirea matricelor; elementul unitate este matricea unitate \(I_n\) (pentru \(n \geq 2\) înmulțirea matricială nu este comutativă).</p>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 3. Pentru \(n \geq 2\), este \((M_n(\mathbb{R}), +, \cdot)\) un inel comutativ? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Înmulțirea matricelor nu este comutativă pentru \(n \geq 2\). Este inel necomutativ, cu element unitate.</p>
+
+      <h2>3. Proprietăți ale inelelor</h2>
+      <p>Fie \((A, +, \cdot)\) un inel. Pentru orice \(x, y, z \in A\) au loc:</p>
+      <div class="formula">\[
+      \begin{array}{l}
+      x \cdot 0 = 0 \cdot x = 0;\\[2mm]
+      x \cdot (-y) = (-x) \cdot y = -(x \cdot y);\\[2mm]
+      (-x) \cdot (-y) = x \cdot y;\\[2mm]
+      x \cdot (y - z) = x \cdot y - x \cdot z.
+      \end{array}
+      \]</div>
+      <p><strong>Atenție:</strong> Într-un inel nu are loc în general simplificarea, iar produsul a două elemente nenule poate fi zero.</p>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 4. În orice inel \((A, +, \cdot)\), cât este \(x \cdot 0\)?</p>
+        <input type="number" placeholder="x · 0 = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="2">
+        <p class="problem">Ex. 5. În inelul \((\mathbb{R}, +, \cdot)\), calculați \((-1) \cdot (-2)\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((-x) \cdot (-y) = x \cdot y\), deci \((-1) \cdot (-2) = 1 \cdot 2 = 2\).</p>
+
+      <h2>4. Divizori ai lui zero și domeniu de integritate</h2>
+      <p>Un element nenul \(a \in A\) se numește <strong>divizor al lui zero</strong> dacă există un element nenul \(b \in A\) astfel încât:</p>
+      <div class="formula">\[
+      a \cdot b = 0 \quad \text{sau} \quad b \cdot a = 0
+      \]</div>
+      <p>Un inel comutativ, unitar și fără divizori ai lui zero se numește <strong>domeniu de integritate</strong>.</p>
+      <p><strong>Exemple:</strong> \((\mathbb{Z}, +, \cdot)\) este domeniu de integritate (nu are divizori ai lui zero). În schimb, în inelul \((\mathbb{Z}_6, +, \cdot)\) al claselor de resturi modulo 6 avem \(2 \cdot 3 = 0\), deci \(\mathbb{Z}_6\) are divizori ai lui zero și nu este domeniu de integritate.</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 6. Este \((\mathbb{Z}, +, \cdot)\) un domeniu de integritate? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 7. Are inelul \(\mathbb{Z}_6\) divizori ai lui zero? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Da, deoarece \(2 \cdot 3 = 0\) cu \(2, 3 \neq 0\). Deci inelul \(\mathbb{Z}_6\) are divizori ai lui zero.</p>
+
+      <h2>5. Subinele</h2>
+      <p>O submulțime nevidă \(S \subseteq A\) se numește <strong>subinel</strong> al lui \((A, +, \cdot)\) dacă \((S, +, \cdot)\) este, la rândul ei, inel. Criteriul subinelului:</p>
+      <div class="formula">\[
+      x, y \in S \;\Rightarrow\; x - y \in S \;\text{și}\; x \cdot y \in S
+      \]</div>
+      <p>De exemplu, mulțimea \(2\mathbb{Z}\) a numerelor pare este subinel al inelului \((\mathbb{Z}, +, \cdot)\), dar nu este inel unitar.</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 8. Este \(2\mathbb{Z}\) un subinel al lui \((\mathbb{Z}, +, \cdot)\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Dacă \(x, y\) sunt pare, atunci \(x - y\) și \(x \cdot y\) sunt pare. Da.</p>
+
+      <h2>6. Corpuri</h2>
+      <p>Un inel comutativ, unitar, cu elementul unitate \(1 \neq 0\), în care orice element nenul este inversabil față de înmulțire, se numește <strong>corp comutativ</strong>. Exemple: \((\mathbb{Q}, +, \cdot)\), \((\mathbb{R}, +, \cdot)\), \((\mathbb{C}, +, \cdot)\).</p>
+      <p><strong>Atenție:</strong> \((\mathbb{Z}, +, \cdot)\) <strong>nu</strong> este corp, deoarece singurele elemente inversabile sunt \(1\) și \(-1\).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 9. Este \((\mathbb{R}, +, \cdot)\) un corp? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="0.5">
+        <p class="problem">Ex. 10. În corpul \((\mathbb{R}, +, \cdot)\), inversul față de înmulțire al lui 2 este?</p>
+        <input type="number" placeholder="2⁻¹ = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(2 \cdot \dfrac{1}{2} = 1\), deci \(2^{-1} = \dfrac{1}{2} = 0{,}5\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-inele.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

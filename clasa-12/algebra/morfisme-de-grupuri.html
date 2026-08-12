@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morfisme de grupuri – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Morfisme de grupuri</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-morfisme-de-grupuri"></div>
+
+    <article class="lesson">
+      <h1>Morfisme de grupuri</h1>
+
+      <h2>1. Definiția morfismului de grupuri</h2>
+      <p>Fie \((G, \cdot)\) și \((G', \circ)\) două grupuri cu elementele neutre \(e\), respectiv \(e'\). O funcție \(f: G \to G'\) se numește <strong>morfism de grupuri</strong> dacă păstrează legile de compoziție:</p>
+      <div class="formula">\[
+      f(x \cdot y) = f(x) \circ f(y), \qquad \forall x, y \in G
+      \]</div>
+      <p><strong>Exemple:</strong></p>
+      <ul>
+        <li>\(f: (\mathbb{Z}, +) \to (\mathbb{Z}, +)\), \(f(x) = 3x\) este morfism, deoarece \(f(x + y) = 3(x + y) = 3x + 3y = f(x) + f(y)\).</li>
+        <li>\(f: (\mathbb{R}, +) \to (\mathbb{R}^*_+, \cdot)\), \(f(x) = e^x\) este morfism, deoarece \(e^{x+y} = e^x \cdot e^y\).</li>
+        <li>\(f: (\mathbb{R}^*_+, \cdot) \to (\mathbb{R}, +)\), \(f(x) = \ln x\) este morfism, deoarece \(\ln(xy) = \ln x + \ln y\).</li>
+      </ul>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 1. Funcția \(f: (\mathbb{Z}, +) \to (\mathbb{Z}, +)\), \(f(x) = 3x\) este morfism de grupuri? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 2. Funcția \(f: (\mathbb{Z}, +) \to (\mathbb{Z}, +)\), \(f(x) = x + 2\) este morfism de grupuri? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(x + y) = x + y + 2\), dar \(f(x) + f(y) = x + 2 + y + 2 = x + y + 4\). Deci \(f(x+y) \neq f(x) + f(y)\).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 3. Funcția \(f: (\mathbb{R}^*, \cdot) \to (\mathbb{R}^*, \cdot)\), \(f(x) = x^2\) este morfism? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(xy) = (xy)^2 = x^2 y^2 = f(x) f(y)\). Da.</p>
+
+      <h2>2. Clasificarea morfismelor</h2>
+      <p>Fie \(f: (G, \cdot) \to (G', \circ)\) un morfism de grupuri. Atunci:</p>
+      <ul>
+        <li><strong>monomorfism</strong> – dacă \(f\) este injectivă;</li>
+        <li><strong>epimorfism</strong> – dacă \(f\) este surjectivă;</li>
+        <li><strong>izomorfism</strong> – dacă \(f\) este bijectivă;</li>
+        <li><strong>endomorfism</strong> – dacă \(G = G'\);</li>
+        <li><strong>automorfism</strong> – dacă \(G = G'\) și \(f\) este bijectivă.</li>
+      </ul>
+      <p>Dacă există un izomorfism \(f: G \to G'\), spunem că grupurile \(G\) și \(G'\) sunt <strong>izomorfe</strong> și scriem \(G \cong G'\). Grupurile izomorfe au aceleași proprietăți structurale.</p>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 4. Este \(f: (\mathbb{Z}, +) \to (\mathbb{Z}, +)\), \(f(x) = 3x\) un epimorfism? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Deoarece imaginea este \(3\mathbb{Z} \neq \mathbb{Z}\), funcția nu este surjectivă. Nu este epimorfism (este monomorfism).</p>
+
+      <h2>3. Proprietăți ale morfismelor</h2>
+      <p>Fie \(f: (G, \cdot) \to (G', \circ)\) un morfism de grupuri. Atunci:</p>
+      <p><strong>P1.</strong> Elementul neutru se trimite în elementul neutru:</p>
+      <div class="formula">\[
+      f(e) = e'
+      \]</div>
+      <p><strong>P2.</strong> Simetricul se trimite în simetricul imaginii:</p>
+      <div class="formula">\[
+      f(x^{-1}) = \big(f(x)\big)^{-1}
+      \]</div>
+      <p><strong>P3.</strong> Pentru orice \(n \in \mathbb{Z}\):</p>
+      <div class="formula">\[
+      f(x^n) = \big(f(x)\big)^n
+      \]</div>
+      <p><strong>P4.</strong> Compoziția a două morfisme de grupuri este tot un morfism de grupuri.</p>
+      <p><strong>P5.</strong> Dacă \(f\) este izomorfism, atunci și funcția inversă \(f^{-1}: G' \to G\) este izomorfism.</p>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 5. Fie \(f: (\mathbb{Z}, +) \to (\mathbb{Z}, +)\) un morfism cu \(f(3) = 15\). Cât este \(f(0)\)?</p>
+        <input type="number" placeholder="f(0) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(0\) este elementul neutru din \((\mathbb{Z}, +)\), deci \(f(0) = 0\).</p>
+
+      <div class="exercise" data-answer="21">
+        <p class="problem">Ex. 6. Fie \(f: (\mathbb{Z}, +) \to (\mathbb{Z}, +)\) un morfism cu \(f(1) = 7\). Cât este \(f(3)\)?</p>
+        <input type="number" placeholder="f(3) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(3) = f(1 + 1 + 1) = 7 + 7 + 7 = 21\).</p>
+
+      <div class="exercise" data-answer="81">
+        <p class="problem">Ex. 7. Fie morfismul \(f: (\mathbb{Z}, +) \to (\mathbb{R}^*_+, \cdot)\), \(f(x) = 3^x\). Cât este \(f(4)\)?</p>
+        <input type="number" placeholder="f(4) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(4) = 3^4 = 81\).</p>
+
+      <h2>4. Nucleul și imaginea unui morfism</h2>
+      <p>Fie \(f: (G, \cdot) \to (G', \circ)\) un morfism de grupuri.</p>
+      <p><strong>Nucleul morfismului:</strong></p>
+      <div class="formula">\[
+      \operatorname{Ker} f = \{ x \in G \mid f(x) = e' \}
+      \]</div>
+      <p><strong>Imaginea morfismului:</strong></p>
+      <div class="formula">\[
+      \operatorname{Im} f = \{ f(x) \mid x \in G \}
+      \]</div>
+      <p>Proprietăți importante:</p>
+      <ul>
+        <li>\(\operatorname{Ker} f\) este subgrup al lui \(G\), iar \(\operatorname{Im} f\) este subgrup al lui \(G'\).</li>
+        <li>\(f\) este <strong>injectivă</strong> dacă și numai dacă \(\operatorname{Ker} f = \{ e \}\).</li>
+        <li>\(f\) este <strong>surjectivă</strong> dacă și numai dacă \(\operatorname{Im} f = G'\).</li>
+      </ul>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 8. Fie \(f: (\mathbb{Z}, +) \to (\mathbb{Z}, +)\), \(f(x) = 5x\). Câte elemente are \(\operatorname{Ker} f\)?</p>
+        <input type="number" placeholder="|Ker f| = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(x) = 0 \Rightarrow 5x = 0 \Rightarrow x = 0\). Deci \(\operatorname{Ker} f = \{0\}\), adică un singur element.</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 9. Dacă \(\operatorname{Ker} f = \{ e \}\), este \(f\) injectivă? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 10. Este \(f: (\mathbb{R}, +) \to (\mathbb{R}^*_+, \cdot)\), \(f(x) = e^x\) un izomorfism? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(e^x\) este bijectivă de la \(\mathbb{R}\) pe \(\mathbb{R}^*_+\), iar \(e^{x+y} = e^x e^y\). Este izomorfism, deci \((\mathbb{R}, +) \cong (\mathbb{R}^*_+, \cdot)\).</p>
+
+      <h2>5. Exemple rezolvate</h2>
+
+      <div class="exercise" data-answer="6">
+        <p class="problem">Ex. 11. Fie morfismul \(f: (\mathbb{Z}, +) \to (\mathbb{Z}, +)\) dat de \(f(x) = 2x\). Cât este \(f(3)\)?</p>
+        <input type="number" placeholder="f(3) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(3) = 2 \cdot 3 = 6\). Acest morfism realizează izomorfismul \((\mathbb{Z}, +) \cong (2\mathbb{Z}, +)\).</p>
+
+      <div class="exercise" data-answer="0.5">
+        <p class="problem">Ex. 12. Fie izomorfismul \(f: (\mathbb{R}^*_+, \cdot) \to (\mathbb{R}, +)\), \(f(x) = \ln x\). Cât este \(f(\sqrt{e})\)?</p>
+        <input type="number" placeholder="f(√e) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\ln \sqrt{e} = \ln e^{1/2} = \dfrac{1}{2} = 0{,}5\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-morfisme-de-grupuri.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

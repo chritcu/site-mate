@@ -1,0 +1,538 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Progres personal – MathEdu</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix=".."></div>
+  <script src="../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../index.html">Acasă</a> / <span>Progres personal</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F4CA; Progres personal</h1>
+      <p>Urmărește lecțiile pe care le-ai parcurs. Datele se salvează local pe dispozitivul tău.</p>
+    </div>
+
+    <div class="stat-grid" id="stats-grid">
+      <div class="stat-card">
+        <div class="value" id="total-lessons">0</div>
+        <div class="label">Lecții completate</div>
+      </div>
+      <div class="stat-card">
+        <div class="value" id="streak">0</div>
+        <div class="label">Lecții în progres</div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Lecții disponibile</h2>
+    <div class="grid" id="lesson-list">
+
+      <h3 class="full-width" style="grid-column:1/-1;margin:1rem 0 0.25rem;color:var(--primary)">Clasa a IX-a – Algebră</h3>
+      <div class="card" data-lesson-id="algebra-ecuatii">
+        <h3>&#x1D465; Ecuații de gradul I și II</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-sisteme">
+        <h3>&#x1D465; Sisteme de ecuații</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-functii">
+        <h3>&#x1D453; Funcții</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-functia-gradul-1">
+        <h3>&#x1D453; Funcția de gradul I</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-functia-gradul-2">
+        <h3>&#x1D453; Funcția de gradul II</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-proprietati-functii">
+        <h3>&#x1D453; Proprietăți generale ale funcțiilor</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-progresii-aritmetice">
+        <h3>&#x2206; Progresii aritmetice</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-progresii-geometrice">
+        <h3>&#x221D; Progresii geometrice</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-inegalitati">
+        <h3>&#x2265; Inegalități</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-modul">
+        <h3>|x| Modulul numerelor reale</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-parte-intreaga">
+        <h3>&#x230A; Partea întreagă</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-inductie">
+        <h3>&#x2211; Inducție matematică</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+
+      <h3 class="full-width" style="grid-column:1/-1;margin:1rem 0 0.25rem;color:var(--primary)">Clasa a IX-a – Geometrie</h3>
+      <div class="card" data-lesson-id="geometrie-triunghi">
+        <h3>&#x25B3; Triunghiul</h3>
+        <p>Geometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="geometrie-cerc">
+        <h3>&#x25CB; Cercul</h3>
+        <p>Geometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="geometrie-vectori">
+        <h3>&#x2192; Vectori</h3>
+        <p>Geometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="geometrie-reducerea-primul-cadran">
+        <h3>&#x1D4BB; Reducerea la primul cadran</h3>
+        <p>Geometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="geometrie-formule-sume-diferente-unghiuri">
+        <h3>&#x1D445; Formule sume şi diferenţe</h3>
+        <p>Geometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="geometrie-aplicatii-trigonometrie">
+        <h3>&#x25B3; Aplicaţii ale trigonometriei</h3>
+        <p>Geometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+
+      <h3 class="full-width" style="grid-column:1/-1;margin:1rem 0 0.25rem;color:var(--primary)">Clasa a X-a – Algebră</h3>
+      <div class="card" data-lesson-id="algebra-radicali">
+        <h3>&#x221A; Radicali</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-puteri">
+        <h3>&#x1D445; Puteri cu exponent real</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-logaritmi">
+        <h3>&#x1D45C; Logaritmi</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-functia-exponentiala">
+        <h3>&#x1D451; Funcția exponențială</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-functia-logaritmica">
+        <h3>&#x1D45C; Funcția logaritmică</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-functia-radical">
+        <h3>&#x221A; Funcția radical</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-functia-putere">
+        <h3>&#x1D451; Funcția putere</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-ecuatii-logaritmice">
+        <h3>&#x1D45C; Ecuații logaritmice</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-ecuatii-exponentiale">
+        <h3>&#x1D451; Ecuații exponențiale</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-ecuatii-irationale">
+        <h3>&#x221A; Ecuații iraționale</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-matematici-financiare">
+        <h3>&#x20AC; Matematici financiare</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+
+      <h3 class="full-width" style="grid-column:1/-1;margin:1rem 0 0.25rem;color:var(--primary)">Clasa a X-a – Trigonometrie</h3>
+      <div class="card" data-lesson-id="trigonometrie-functii">
+        <h3>&#x1D703; Funcții trigonometrice</h3>
+        <p>Trigonometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="trigonometrie-formule">
+        <h3>&#x2211; Formule trigonometrice</h3>
+        <p>Trigonometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="trigonometrie-ecuatii">
+        <h3>&#x1D714; Ecuații trigonometrice</h3>
+        <p>Trigonometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="trigonometrie-functii-inverse">
+        <h3>&#x1D706; Funcții trigonometrice inverse</h3>
+        <p>Trigonometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+
+      <h3 class="full-width" style="grid-column:1/-1;margin:1rem 0 0.25rem;color:var(--primary)">Clasa a X-a – Geometrie</h3>
+      <div class="card" data-lesson-id="numere-complexe">
+        <h3>&#x2102; Numere complexe</h3>
+        <p>Geometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="numere-complexe-trigonometrica">
+        <h3>&#x1D453; Numere complexe – formă trigonometrică</h3>
+        <p>Geometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="aplicatii-nr-complexe-geometrie">
+        <h3>&#x25C6; Aplicații nr. complexe în geometrie</h3>
+        <p>Geometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="geometrie-analitica">
+        <h3>&#x1D4C2; Geometrie analitică</h3>
+        <p>Geometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="geometrie-spatiu">
+        <h3>&#x25B2; Geometrie în spațiu</h3>
+        <p>Geometrie</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+
+      <h3 class="full-width" style="grid-column:1/-1;margin:1rem 0 0.25rem;color:var(--primary)">Clasa a X-a – Probabilități</h3>
+      <div class="card" data-lesson-id="probabilitati-clasice">
+        <h3>&#x1D54D; Probabilități clasice</h3>
+        <p>Probabilități</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="probabilitati-combinatorica">
+        <h3>&#x1D440; Combinatorică</h3>
+        <p>Probabilități</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="probabilitati-statistica">
+        <h3>&#x1D4CA; Statistică</h3>
+        <p>Probabilități</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+
+      <h3 class="full-width" style="grid-column:1/-1;margin:1rem 0 0.25rem;color:var(--primary)">Clasa a XI-a – Algebră</h3>
+      <div class="card" data-lesson-id="algebra-matrice">
+        <h3>&#x1D43C; Matrice și determinanți</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+
+      <h3 class="full-width" style="grid-column:1/-1;margin:1rem 0 0.25rem;color:var(--primary)">Clasa a XI-a – Analiză</h3>
+      <div class="card" data-lesson-id="analiza-limite">
+        <h3>&#x222B; Limite de funcții</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-derivate">
+        <h3>&#x1D451; Derivate</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+
+      <h3 class="full-width" style="grid-column:1/-1;margin:1rem 0 0.25rem;color:var(--primary)">Clasa a XII-a – Algebră</h3>
+      <div class="card" data-lesson-id="algebra-legi-de-compozitie">
+        <h3>&#x2297; Legi de compoziție</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-parte-stabila">
+        <h3>&#x1D4C2; Parte stabilă</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-grupuri">
+        <h3>&#x1D401; Grupuri</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-morfisme-de-grupuri">
+        <h3>&#x21E8; Morfisme de grupuri</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-inele">
+        <h3>&#x1D400; Inele</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-morfisme-de-inele">
+        <h3>&#x21E8; Morfisme de inele</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-operatii-cu-polinoame">
+        <h3>&#x1D466; Operații cu polinoame</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-divizibilitatea-polinoamelor">
+        <h3>&#x2212;&#x22EE; Divizibilitatea polinoamelor</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-cmmdc-cmmmc-polinoame">
+        <h3>&#x1D454; Cmmdc și cmmmc a două polinoame</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-radacinile-polinoamelor">
+        <h3>&#x221A; Rădăcinile polinoamelor</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-descompunerea-polinoamelor">
+        <h3>&#x22C0; Descompunerea polinoamelor</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-relatiile-lui-viete">
+        <h3>&#x2211; Relațiile lui Viète</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="algebra-polinoame-coeficienti-nr">
+        <h3>&#x2124;&#x22EE; Polinoame cu coeficienți</h3>
+        <p>Algebră</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+
+      <h3 class="full-width" style="grid-column:1/-1;margin:1rem 0 0.25rem;color:var(--primary)">Clasa a XII-a – Analiză</h3>
+      <div class="card" data-lesson-id="analiza-integrale">
+        <h3>&#x222B; Integrale</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-primitive">
+        <h3>&#x1D401; Primitive</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-monotonia-convexitatea-primitive">
+        <h3>&#x1D403; Monotonia și convexitatea primitivelor</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-integrala-nedefinita">
+        <h3>&#x222B; Integrala nedefinită</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-integrarea-functiilor-rationale">
+        <h3>&#x1D43F; Integrarea funcțiilor raționale</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-integrala-definita-leibniz-newton">
+        <h3>&#x222B; Integrala definită. Formula Leibniz–Newton</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-proprietati-integrala-definita">
+        <h3>&#x1D424; Proprietăți ale integralei definite</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-integrare-prin-parti">
+        <h3>&#x222B; Metoda de integrare prin părți</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-schimbarea-de-variabila">
+        <h3>&#x222B; Metoda schimbării de variabilă</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-aria-subgraficului">
+        <h3>&#x2A09; Aria subgraficului unei funcții</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-volumul-corpului-de-rotatie">
+        <h3>&#x1D450; Volumul unui corp de rotație</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-alte-aplicatii-integrala-definita">
+        <h3>&#x1D437; Alte aplicații ale integralei definite</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+      <div class="card" data-lesson-id="analiza-aplicatii-practice-integrala-definita">
+        <h3>&#x2699; Aplicații practice ale integralei definite</h3>
+        <p>Analiză</p>
+        <div class="progress-bar"><div class="fill" style="width: 0%"></div></div>
+        <span class="tag">Neînceput</span>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 2rem;">
+      <button class="btn btn-outline" id="reset-progress">Resetează progresul</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script>
+    (function () {
+      // Initialize all lessons to "În progres" on first visit
+      var data = window.mathEdu.getProgress();
+      var hasAnyProgress = Object.keys(data).length > 0;
+      if (!hasAnyProgress) {
+        window.mathEdu.setAllInProgress();
+      }
+
+      function renderProgress() {
+        var totalSpan = document.getElementById('total-lessons');
+        var lessonCards = document.querySelectorAll('#lesson-list .card');
+        var completed = window.mathEdu.getCompletedCount();
+        var inProgress = window.mathEdu.getInProgressCount();
+        totalSpan.textContent = completed;
+
+        document.getElementById('streak').textContent = inProgress;
+
+        lessonCards.forEach(function (card) {
+          var lessonId = card.getAttribute('data-lesson-id');
+          var tag = card.querySelector('.tag');
+          var fill = card.querySelector('.fill');
+          var status = window.mathEdu.getLessonStatus(lessonId);
+
+          if (status === 'completat') {
+            tag.textContent = 'Completat';
+            tag.style.background = '#16a34a';
+            if (fill) fill.style.width = '100%';
+          } else if (status === 'in_progres') {
+            tag.textContent = 'În progres';
+            tag.style.background = '#f59e0b';
+            if (fill) fill.style.width = '50%';
+          }
+        });
+      }
+
+      renderProgress();
+
+      document.getElementById('reset-progress').addEventListener('click', function () {
+        if (confirm('Ești sigur că vrei să resetezi tot progresul?')) {
+          localStorage.removeItem('mathEduProgress');
+          location.reload();
+        }
+      });
+    })();
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

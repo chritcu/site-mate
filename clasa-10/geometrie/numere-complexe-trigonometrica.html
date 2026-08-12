@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Numere complexe sub formă trigonometrică – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../../clasa-10/index.html">Clasa a X-a</a> / <a href="index.html">Geometrie</a> / <span>Numere complexe – formă trigonometrică</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="numere-complexe-trigonometrica"></div>
+
+    <article class="lesson">
+      <h1>Numere complexe sub formă trigonometrică</h1>
+
+      <h2>Argumentul unui număr complex</h2>
+      <p>Pentru un număr complex \(z = a + bi\) cu \(|z| \neq 0\), numărul \(\alpha \in [0, 2\pi)\) cu proprietățile:</p>
+      <div class="formula">\[\cos \alpha = \frac{a}{r},\qquad \sin \alpha = \frac{b}{r},\qquad r = |z| = \sqrt{a^2 + b^2}\]</div>
+      <p>se numește <strong>argumentul redus</strong> al numărului complex \(z\) și se notează \(\alpha = \arg z\).</p>
+
+      <p><strong>Argumente pentru numere de pe axe:</strong></p>
+      <ul>
+        <li>\(z = r > 0 \;\Rightarrow\; \arg z = 0\)</li>
+        <li>\(z = ri,\; r > 0 \;\Rightarrow\; \arg z = \frac{\pi}{2}\)</li>
+        <li>\(z = -r < 0 \;\Rightarrow\; \arg z = \pi\)</li>
+        <li>\(z = -ri,\; r > 0 \;\Rightarrow\; \arg z = \frac{3\pi}{2}\)</li>
+      </ul>
+
+      <h2>Forma trigonometrică</h2>
+      <div class="formula">\[z = r(\cos \alpha + i \sin \alpha)\]</div>
+      <p>unde \(r = |z|\) este modulul și \(\alpha = \arg z\) argumentul redus al numărului complex \(z\).</p>
+
+      <h3>Determinarea argumentului redus (dacă nu suntem pe axe)</h3>
+      <p>Folosim \(\operatorname{tg} \alpha = \frac{b}{a}\) și cadranul în care se află numărul:</p>
+      <div class="formula">\[
+      \alpha = \begin{cases}
+        \operatorname{arctg} \frac{b}{a} & \text{cadranul I} \\[4pt]
+        \pi + \operatorname{arctg} \frac{b}{a} & \text{cadranul II sau III} \\[4pt]
+        2\pi + \operatorname{arctg} \frac{b}{a} & \text{cadranul IV}
+      \end{cases}
+      \]</div>
+      <p>și folosim \(\operatorname{arctg}(-x) = -\operatorname{arctg} x\).</p>
+
+      <h2>Conjugatul în formă trigonometrică</h2>
+      <div class="formula">\[\overline{r(\cos \alpha + i \sin \alpha)} = r(\cos \alpha - i \sin \alpha) = r(\cos(-\alpha) + i \sin(-\alpha))\]</div>
+
+      <h2>Operații în formă trigonometrică</h2>
+      <p>Pentru \(z_1 = r_1(\cos \alpha_1 + i \sin \alpha_1)\) și \(z_2 = r_2(\cos \alpha_2 + i \sin \alpha_2)\):</p>
+      <div class="formula">\[z_1 \cdot z_2 = r_1 r_2\bigl(\cos(\alpha_1 + \alpha_2) + i \sin(\alpha_1 + \alpha_2)\bigr)\]</div>
+      <div class="formula">\[\frac{z_1}{z_2} = \frac{r_1}{r_2}\bigl(\cos(\alpha_1 - \alpha_2) + i \sin(\alpha_1 - \alpha_2)\bigr),\quad z_2 \neq 0\]</div>
+
+      <h2>Formula lui Moivre</h2>
+      <div class="formula">\[(r(\cos \alpha + i \sin \alpha))^n = r^n(\cos n\alpha + i \sin n\alpha),\quad n \in \mathbb{N}\]</div>
+      <p>În particular, pentru \(r = 1\): \((\cos \alpha + i \sin \alpha)^n = \cos n\alpha + i \sin n\alpha\).</p>
+
+      <h2>Rădăcinile de ordin \(n\) ale unui număr complex</h2>
+      <p>Soluțiile ecuației \(z^n = w\), unde \(w = r(\cos \alpha + i \sin \alpha)\), sunt:</p>
+      <div class="formula">\[z_k = \sqrt[n]{r}\left(\cos\frac{\alpha + 2k\pi}{n} + i \sin\frac{\alpha + 2k\pi}{n}\right),\qquad k = 0, 1, \ldots, n-1\]</div>
+      <p>În particular, rădăcinile de ordin \(n\) ale unității (\(z^n = 1\)):</p>
+      <div class="formula">\[\varepsilon_k = \cos\frac{2k\pi}{n} + i \sin\frac{2k\pi}{n},\qquad k = 0, 1, \ldots, n-1\]</div>
+
+      <h2>Exemple rezolvate</h2>
+
+      <p><strong>Exemplul 1.</strong> Scrieți în formă trigonometrică: \(z = 1 + i\).</p>
+      <p><strong>Soluție:</strong> \(r = \sqrt{1^2 + 1^2} = \sqrt{2}\). Numărul se află în cadranul I, iar \(\operatorname{tg} \alpha = \frac{1}{1} = 1\), deci \(\alpha = \frac{\pi}{4}\).</p>
+      <div class="formula">\[z = \sqrt{2}\left(\cos\frac{\pi}{4} + i \sin\frac{\pi}{4}\right)\]</div>
+
+      <p><strong>Exemplul 2.</strong> Scrieți în formă trigonometrică: \(z = -1 + i\).</p>
+      <p><strong>Soluție:</strong> \(r = \sqrt{2}\). Numărul se află în cadranul II: \(\alpha = \pi + \operatorname{arctg}(-1) = \pi - \frac{\pi}{4} = \frac{3\pi}{4}\).</p>
+      <div class="formula">\[z = \sqrt{2}\left(\cos\frac{3\pi}{4} + i \sin\frac{3\pi}{4}\right)\]</div>
+
+      <p><strong>Exemplul 3.</strong> Scrieți în formă trigonometrică: \(z = -\sqrt{3} - i\).</p>
+      <p><strong>Soluție:</strong> \(r = \sqrt{3 + 1} = 2\). Numărul se află în cadranul III: \(\operatorname{tg} \alpha = \frac{-1}{-\sqrt{3}} = \frac{1}{\sqrt{3}}\), deci \(\alpha = \pi + \frac{\pi}{6} = \frac{7\pi}{6}\).</p>
+      <div class="formula">\[z = 2\left(\cos\frac{7\pi}{6} + i \sin\frac{7\pi}{6}\right)\]</div>
+
+      <p><strong>Exemplul 4.</strong> Scrieți în formă algebrică: \(z = 2\left(\cos\frac{\pi}{3} + i \sin\frac{\pi}{3}\right)\).</p>
+      <p><strong>Soluție:</strong> \(\cos\frac{\pi}{3} = \frac{1}{2}\) și \(\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}\):</p>
+      <div class="formula">\[z = 2\left(\frac{1}{2} + i\frac{\sqrt{3}}{2}\right) = 1 + i\sqrt{3}\]</div>
+
+      <p><strong>Exemplul 5.</strong> Calculați \((1+i)^8\) folosind formula lui Moivre.</p>
+      <p><strong>Soluție:</strong> \(1 + i = \sqrt{2}\left(\cos\frac{\pi}{4} + i \sin\frac{\pi}{4}\right)\). Aplicăm Moivre:</p>
+      <div class="formula">\[(1+i)^8 = (\sqrt{2})^8\left(\cos\frac{8\pi}{4} + i \sin\frac{8\pi}{4}\right) = 16(\cos 2\pi + i \sin 2\pi) = 16\]</div>
+
+      <p><strong>Exemplul 6.</strong> Rezolvați în \(\mathbb{C}\): \(z^3 = 1\).</p>
+      <p><strong>Soluție:</strong> rădăcinile de ordin 3 ale unității:</p>
+      <div class="formula">\[z_k = \cos\frac{2k\pi}{3} + i \sin\frac{2k\pi}{3},\qquad k = 0, 1, 2\]</div>
+      <ul>
+        <li>\(z_0 = \cos 0 + i \sin 0 = 1\)</li>
+        <li>\(z_1 = \cos\frac{2\pi}{3} + i \sin\frac{2\pi}{3} = -\frac{1}{2} + i\frac{\sqrt{3}}{2}\)</li>
+        <li>\(z_2 = \cos\frac{4\pi}{3} + i \sin\frac{4\pi}{3} = -\frac{1}{2} - i\frac{\sqrt{3}}{2}\)</li>
+      </ul>
+      <p>Mulțimea soluțiilor este \(\left\{1,\; -\frac{1}{2} + i\frac{\sqrt{3}}{2},\; -\frac{1}{2} - i\frac{\sqrt{3}}{2}\right\}\).</p>
+
+      <p><strong>Exemplul 7.</strong> Rezolvați în \(\mathbb{C}\): \(z^3 = -8\).</p>
+      <p><strong>Soluție:</strong> \(-8 = 8(\cos \pi + i \sin \pi)\). Atunci:</p>
+      <div class="formula">\[z_k = 2\left(\cos\frac{\pi + 2k\pi}{3} + i \sin\frac{\pi + 2k\pi}{3}\right),\qquad k = 0, 1, 2\]</div>
+      <ul>
+        <li>\(z_0 = 2\left(\cos\frac{\pi}{3} + i \sin\frac{\pi}{3}\right) = 1 + i\sqrt{3}\)</li>
+        <li>\(z_1 = 2(\cos \pi + i \sin \pi) = -2\)</li>
+        <li>\(z_2 = 2\left(\cos\frac{5\pi}{3} + i \sin\frac{5\pi}{3}\right) = 1 - i\sqrt{3}\)</li>
+      </ul>
+      <p>Mulțimea soluțiilor este \(\{1 + i\sqrt{3},\; -2,\; 1 - i\sqrt{3}\}\).</p>
+
+      <hr />
+
+      <h2>Exerciții</h2>
+
+      <p><strong>1.</strong> Scrieți în formă trigonometrică următoarele numere complexe:</p>
+      <p><strong>a)</strong> i) \(z = 2\) &emsp; ii) \(z = 2i\) &emsp; iii) \(z = -3\) &emsp; iv) \(z = -4i\)</p>
+      <p><strong>b)</strong> i) \(z = 1 + i\) &emsp; ii) \(z = 1 - i\) &emsp; iii) \(z = -1 + i\) &emsp; iv) \(z = -1 - i\)</p>
+      <p><strong>c)</strong> i) \(z = 1 + i\sqrt{3}\) &emsp; ii) \(z = \sqrt{3} + i\) &emsp; iii) \(z = -\sqrt{3} - i\) &emsp; iv) \(z = 1 - i\sqrt{3}\)</p>
+
+      <p><strong>2.</strong> Scrieți în formă algebrică următoarele numere complexe:</p>
+      <p><strong>a)</strong> i) \(2\left(\cos\frac{\pi}{2} + i \sin\frac{\pi}{2}\right)\) &emsp; ii) \(\sqrt{2}\left(\cos\frac{\pi}{4} + i \sin\frac{\pi}{4}\right)\) &emsp; iii) \(3(\cos \pi + i \sin \pi)\)</p>
+      <p><strong>b)</strong> i) \(4\left(\cos\frac{\pi}{3} + i \sin\frac{\pi}{3}\right)\) &emsp; ii) \(2\left(\cos\frac{3\pi}{4} + i \sin\frac{3\pi}{4}\right)\) &emsp; iii) \(\sqrt{2}\left(\cos\frac{7\pi}{4} + i \sin\frac{7\pi}{4}\right)\)</p>
+
+      <p><strong>3.</strong> Folosind formula lui Moivre, calculați:</p>
+      <p><strong>a)</strong> i) \((1+i)^8\) &emsp; ii) \((1-i)^4\) &emsp; iii) \((1-i)^8\)</p>
+      <p><strong>b)</strong> i) \((\sqrt{3} + i)^6\) &emsp; ii) \((1+i\sqrt{3})^3\) &emsp; iii) \(\left(\frac{1}{2} + i\frac{\sqrt{3}}{2}\right)^{12}\)</p>
+
+      <p><strong>4.</strong> Calculați produsul \(z_1 \cdot z_2\), unde:</p>
+      <p><strong>a)</strong> i) \(z_1 = \sqrt{2}\left(\cos\frac{\pi}{4} + i \sin\frac{\pi}{4}\right)\), \(z_2 = 2\left(\cos\frac{\pi}{3} + i \sin\frac{\pi}{3}\right)\)</p>
+      <p>ii) \(z_1 = 2\left(\cos\frac{\pi}{6} + i \sin\frac{\pi}{6}\right)\), \(z_2 = 3\left(\cos\frac{\pi}{4} + i \sin\frac{\pi}{4}\right)\)</p>
+
+      <p><strong>5.</strong> Rezolvați în \(\mathbb{C}\) ecuațiile:</p>
+      <p><strong>a)</strong> i) \(z^3 = 1\) &emsp; ii) \(z^4 = 1\) &emsp; iii) \(z^3 = -8\)</p>
+      <p><strong>b)</strong> i) \(z^3 = 8\) &emsp; ii) \(z^4 = -1\) &emsp; iii) \(z^2 = -4\)</p>
+
+      <div class="exercise" data-answer="16">
+        <p class="problem"><strong>Verifică ex.3.a.i:</strong> Valoarea lui \((1+i)^8\) este:</p>
+        <input type="text" placeholder="z = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

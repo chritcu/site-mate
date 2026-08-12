@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modulul numerelor reale – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Modulul numerelor reale</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-modul"></div>
+
+    <article class="lesson">
+      <h1>Modulul numerelor reale</h1>
+
+      <h2>1.4 Modulul numerelor reale</h2>
+
+      <p><strong>Definiție:</strong> Modulul (sau valoarea absolută) a unui număr real \(a\) este:</p>
+      <div class="formula">
+        \[
+        |a| = \begin{cases}
+          a, & a > 0 \\
+          0, & a = 0 \\
+          -a, & a < 0
+        \end{cases}
+        \]
+      </div>
+
+      <p><strong>Exemple:</strong></p>
+      <ol>
+        <li>\(|-\sqrt{3}| = \sqrt{3}\); \(\;|-2\sqrt{5}| = 2\sqrt{5}\); \(\;|3\sqrt{6}| = 3\sqrt{6}\).</li>
+        <li>\(|3-\sqrt{3}|\); \(\;|\sqrt{5}-3|\); \(\;|4-3\sqrt{2}|\).</li>
+        <li>\(\sqrt{(7-3\sqrt{5})^2}\); \(\;\sqrt{(3-2\sqrt{3})^2}\).</li>
+      </ol>
+
+      <h2>Proprietăţile modulului</h2>
+      <ol>
+        <li>\(|a| \geq 0, \quad \forall a \in \mathbb{R}\).</li>
+        <li>\(|a| = 0 \iff a = 0\).
+          <br /><em>Exemplu:</em> \(|x-4| = 0 \Rightarrow x-4 = 0 \Rightarrow x = 4\).</li>
+        <li>\(|a| = |-a|, \quad \forall a \in \mathbb{R}\).
+          <br /><em>Exemplu:</em> \(|-5| = |5| = 5\).</li>
+        <li>\(|a| = |b| \iff a = \pm b\).</li>
+        <li>\(|x| = a \Rightarrow x = \pm a, \; a > 0\).
+          <br /><em>Exemplu:</em> \(|x| = 5 \Rightarrow x = \pm 5\).</li>
+        <li>\(|x| \leq a \iff x \in [-a, a], \; a > 0\).
+          <br /><em>Exemplu:</em> \(|x| \leq 5 \Rightarrow x \in [-5, 5]\).</li>
+        <li>\(|x| \geq a \iff x \in (-\infty, -a] \cup [a, \infty), \; a > 0\).
+          <br /><em>Exemplu:</em> \(|x| \geq 5 \Rightarrow x \in (-\infty, -5] \cup [5, \infty)\).</li>
+      </ol>
+
+      <h2>Calculul radicalilor dubli</h2>
+      <div class="formula">
+        \[
+        \sqrt{a \pm \sqrt{b}} = \sqrt{\frac{a + \sqrt{a^2 - b}}{2}} \pm \sqrt{\frac{a - \sqrt{a^2 - b}}{2}}, \quad \text{unde } a^2 - b = k^2
+        \]
+      </div>
+      <p><strong>Exemplu:</strong> \(\sqrt{7 + 4\sqrt{3}} = \sqrt{7 + \sqrt{48}}\)</p>
+      <p>
+        \[
+        = \sqrt{\frac{7 + \sqrt{7^2 - 48}}{2}} + \sqrt{\frac{7 - \sqrt{7^2 - 48}}{2}}
+        = \sqrt{\frac{8}{2}} + \sqrt{\frac{6}{2}} = 2 + \sqrt{3}.
+        \]
+      </p>
+      <p><strong>Altă metodă:</strong> Se formează un pătrat perfect sub radical:</p>
+      <p>\(7 + 4\sqrt{3} = (a + b)^2 = a^2 + 2ab + b^2\).</p>
+      <p>Identificăm: \(4\sqrt{3} = 2ab \Rightarrow 2\sqrt{3} = ab\) și \(7 = a^2 + b^2\). Din cele două rezultă \(a = 2,\; b = \sqrt{3}\).</p>
+      <p>Așadar, \(\sqrt{7 + 4\sqrt{3}} = \sqrt{(2 + \sqrt{3})^2} = |2 + \sqrt{3}| = 2 + \sqrt{3}\).</p>
+
+      <h2>Exerciții rezolvate</h2>
+
+      <p><strong>1.</strong> Să se calculeze:</p>
+      <p>a) \(|5 - 2\sqrt{7}|\); b) \(|6 - 2\sqrt{5}|\); c) \(\sqrt{(3-\sqrt{10})^2}\); d) \(\sqrt{6 + 4\sqrt{2}}\).</p>
+      <p><em>Răspuns:</em> a) \(-5 + 2\sqrt{7}\); b) \(-6 + 2\sqrt{5}\).</p>
+
+      <p><strong>2.</strong> Să se calculeze:</p>
+      <p>a) \(|2 - 6 - 8|\); b) \(|3 - 2\cdot(4 - 5)|\); c) \(|2\sqrt{3} - 6\sqrt{3}|\); d) \(|3\sqrt{3} - 4\sqrt{2}|\); e) \(|5\sqrt{2} - 2\sqrt{5}|\); f) \(\left|\frac{1}{5\sqrt{2}} - \frac{1}{3\sqrt{2}}\right|\); g) \(\sqrt{(\sqrt{2} - \sqrt{3})^2}\); h) \(\sqrt{4 - 2\sqrt{3}}\).</p>
+
+      <p><strong>Rezolvare:</strong></p>
+      <p>a) \(|2 - 6 - 8| = |-12| = 12\).</p>
+      <p>b) \(|3 - 2\cdot(4 - 5)| = |3 + 2| = 5\).</p>
+      <p>c) \(|2\sqrt{3} - 6\sqrt{3}| = |-4\sqrt{3}| = 4\sqrt{3}\).</p>
+      <p>d) \(|3\sqrt{3} - 4\sqrt{2}| = -3\sqrt{3} + 4\sqrt{2}\), deoarece \(3\sqrt{3} < 4\sqrt{2}\).</p>
+      <p>e) \(|5\sqrt{2} - 2\sqrt{5}| = 5\sqrt{2} - 2\sqrt{5}\), deoarece \(5\sqrt{2} > 2\sqrt{5}\).</p>
+      <p>f) \(\left|\frac{1}{5\sqrt{2}} - \frac{1}{3\sqrt{2}}\right| = \left|\frac{3-5}{15\sqrt{2}}\right| = \left|\frac{-2}{15\sqrt{2}}\right| = \frac{2}{15\sqrt{2}}\).</p>
+      <p>g) \(\sqrt{(\sqrt{2} - \sqrt{3})^2} = |\sqrt{2} - \sqrt{3}| = -\sqrt{2} + \sqrt{3}\).</p>
+      <p>h) \(\sqrt{4 - 2\sqrt{3}} = \sqrt{(1 - \sqrt{3})^2} = |1 - \sqrt{3}| = -1 + \sqrt{3}\).</p>
+
+      <p><strong>3.</strong> Să se calculeze, aducând la o formă mai simplă, fără radicali:</p>
+      <p>a) \(\sqrt{(x-6)^2}\); b) \(\sqrt{x^2 - 4x + 4}\); c) \(\sqrt{x^2 - 10x + 25}\); d) \(\sqrt{x^2 + 16x + 64}\).</p>
+      <p><strong>Rezolvare:</strong></p>
+      <p>a) \(\sqrt{(x-6)^2} = |x-6|\).</p>
+      <p>b) \(\sqrt{x^2 - 4x + 4} = \sqrt{(x-2)^2} = |x-2|\).</p>
+      <p>c) \(\sqrt{x^2 - 10x + 25} = \sqrt{(x-5)^2} = |x-5|\).</p>
+      <p>d) \(\sqrt{x^2 + 16x + 64} = \sqrt{(x+8)^2} = |x+8|\).</p>
+
+      <p><strong>4.</strong> Să se expliciteze modulele:</p>
+      <p>a) \(|x-5|\); b) \(|2x+6|\).</p>
+      <p><strong>Rezolvare:</strong></p>
+      <p>a) \(|x-5| = \begin{cases} x-5, & x \geq 5 \\ -x+5, & x < 5 \end{cases}\).</p>
+      <p>b) \(|2x+6| = \begin{cases} 2x+6, & x \geq -3 \\ -2x-6, & x < -3 \end{cases}\).</p>
+
+      <p><strong>5.</strong> Dacă \(a = \sqrt{6 - 2\sqrt{5}} - \sqrt{6 + 2\sqrt{5}}\). Să se calculeze \((a+2)^{2016}\).</p>
+      <p><strong>Rezolvare:</strong> \(6 - 2\sqrt{5} = (\sqrt{5} - 1)^2\), \(6 + 2\sqrt{5} = (\sqrt{5} + 1)^2\).</p>
+      <p>\(a = |\sqrt{5} - 1| - |\sqrt{5} + 1| = \sqrt{5} - 1 - \sqrt{5} - 1 = -2\).</p>
+      <p>\((a+2)^{2016} = (-2+2)^{2016} = 0\).</p>
+
+      <p><strong>6.</strong> Dacă \(a = \sqrt{8 - 2\sqrt{15}} - \sqrt{8 + 2\sqrt{15}}\). Să se calculeze \((a + 2\sqrt{3})^{2016}\).</p>
+      <p><strong>Rezolvare:</strong></p>
+      <p>\(a = \sqrt{(\sqrt{5} - \sqrt{3})^2} - \sqrt{(\sqrt{5} + \sqrt{3})^2} = |\sqrt{5} - \sqrt{3}| - |\sqrt{5} + \sqrt{3}| = -2\sqrt{3}\).</p>
+      <p>\((a + 2\sqrt{3})^{2016} = (-2\sqrt{3} + 2\sqrt{3})^{2016} = 0\).</p>
+
+      <p><strong>7.</strong> Dacă \(a = \sqrt{5 - 2\sqrt{6}} + \sqrt{5 + 2\sqrt{6}} - \sqrt{8}\). Să se calculeze \(a^{2016}\).</p>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="12">
+        <p class="problem"><strong>1.</strong> Calculați: \(|2 - 6 - 8|\)</p>
+        <input type="number" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="5">
+        <p class="problem"><strong>2.</strong> Calculați: \(|3 - 2\cdot(4 - 5)|\)</p>
+        <input type="number" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="4√3">
+        <p class="problem"><strong>3.</strong> Calculați: \(|2\sqrt{3} - 6\sqrt{3}|\)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

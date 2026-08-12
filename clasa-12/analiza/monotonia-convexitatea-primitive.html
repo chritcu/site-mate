@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monotonia și convexitatea funcțiilor care admit primitive – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Analiză</a> / <span>Monotonia și convexitatea primitivelor</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="analiza-monotonia-convexitatea-primitive"></div>
+
+    <article class="lesson">
+      <h1>Monotonia și convexitatea funcțiilor care admit primitive</h1>
+
+      <h2>1. Monotonia primitivei</h2>
+      <p>Fie \(F\) o primitivă a lui \(f\) pe intervalul \(I\), deci \(F' = f\). Semnul lui \(f\) determină monotonia lui \(F\):</p>
+      <div class="formula">\[
+      f(x) \geq 0 \text{ pe } I \;\Rightarrow\; F \text{ este crescătoare pe } I
+      \]</div>
+      <div class="formula">\[
+      f(x) \leq 0 \text{ pe } I \;\Rightarrow\; F \text{ este descrescătoare pe } I
+      \]</div>
+      <p>Dacă \(f(x) > 0\) pe \(I\), atunci \(F\) este strict crescătoare pe \(I\); analog pentru \(f(x) < 0\).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 1. \(F(x) = e^x\) este o primitivă a lui \(f(x) = e^x\). Fiind \(f > 0\) pe \(\mathbb{R}\), este \(F\) crescătoare pe \(\mathbb{R}\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 2. \(F(x) = \dfrac{x^2}{2}\) este o primitivă a lui \(f(x) = x\), pozitivă pe \((0, \infty)\). Este \(F\) crescătoare pe \((0, \infty)\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 3. \(F(x) = -e^x\) este o primitivă a lui \(-e^x\), funcție negativă pe \(\mathbb{R}\). Este \(F\) descrescătoare pe \(\mathbb{R}\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(F'(x) = -e^x < 0\), deci \(F\) este strict descrescătoare. Da.</p>
+
+      <h2>2. Convexitatea primitivei</h2>
+      <p>Deoarece \(F'' = f'\), convexitatea lui \(F\) se decide prin monotonia lui \(f\):</p>
+      <div class="formula">\[
+      F \text{ convexă pe } I \;\Longleftrightarrow\; F''\geq 0 \text{ pe } I \;\Longleftrightarrow\; f' \geq 0 \text{ pe } I \;\Longleftrightarrow\; f \text{ crescătoare pe } I
+      \]</div>
+      <div class="formula">\[
+      F \text{ concavă pe } I \;\Longleftrightarrow\; f' \leq 0 \text{ pe } I \;\Longleftrightarrow\; f \text{ descrescătoare pe } I
+      \]</div>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 4. Dacă \(f\) este crescătoare pe \(I\), este primitiva \(F\) convexă pe \(I\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Da, deoarece \(F'' = f' \geq 0\).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 5. \(F(x) = e^x\) este primitivă a lui \(f(x) = e^x\), funcție crescătoare pe \(\mathbb{R}\). Este \(F\) convexă pe \(\mathbb{R}\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(F''(x) = e^x > 0\), deci \(F\) este convexă pe \(\mathbb{R}\). Da.</p>
+
+      <h2>3. Puncte de inflexiune ale primitivei</h2>
+      <p>Punctele de inflexiune ale lui \(F\) corespund punctelor în care \(F'' = f'\) își schimbă semnul, adică punctelor în care \(f\) are extrem local.</p>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 6. \(F(x) = \dfrac{x^3}{3}\) este o primitivă a lui \(f(x) = x^2\). Fiind \(F''(x) = 2x\), la ce punct are \(F\) inflexiune?</p>
+        <input type="number" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(F''(x) = 2x\) își schimbă semnul în \(x = 0\). Deci în 0.</p>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 7. \(F(x) = \sin x\). Deoarece \(F''(x) = -\sin x\), \(F\) își schimbă convexitatea și în \(x = 0\). Care este această abscisă?</p>
+        <input type="number" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(F\) este convexă pe \((-\pi, 0)\) și concavă pe \((0, \pi)\), deci \(x = 0\) este punct de inflexiune.</p>
+
+      <h2>4. Exemple rezolvate</h2>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 8. \(F(x) = x^3\) este o primitivă a lui \(3x^2 \geq 0\) pe \(\mathbb{R}\). Este \(F\) crescătoare pe \(\mathbb{R}\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(F'(x) = 3x^2 \geq 0\), deci \(F\) este crescătoare pe \(\mathbb{R}\). Da.</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 9. \(f(x) = x^2\) este crescătoare pe \((0, \infty)\). Este primitiva \(F(x) = \dfrac{x^3}{3}\) convexă pe \((0, \infty)\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(F''(x) = 2x > 0\) pe \((0, \infty)\). Da.</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 10. \(F(x) = 2\sqrt{x}\) este o primitivă a lui \(\dfrac{1}{\sqrt{x}}\), pozitivă pe \((0, \infty)\). Este \(F\) crescătoare pe \((0, \infty)\)? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(F'(x) = \dfrac{1}{\sqrt{x}} > 0\). Da.</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-monotonia-convexitatea-primitive.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

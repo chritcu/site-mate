@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Inversa unei matrice – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Teste</a> / <span>Test Inversa unei matrice</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Inversa unei matrice</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>1. Matricea \(A\) este inversabilă dacă:</h4>
+      <div class="options">
+        <label><input type="radio" name="qim1" value="A" /> A) \(\det A = 0\)</label>
+        <label><input type="radio" name="qim1" value="B" /> B) \(\det A \neq 0\)</label>
+        <label><input type="radio" name="qim1" value="C" /> C) este nulă</label>
+        <label><input type="radio" name="qim1" value="D" /> D) nu este pătratică</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>2. \(A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\). \(\det A =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qim2" value="A" /> A) 10</label>
+        <label><input type="radio" name="qim2" value="B" /> B) 2</label>
+        <label><input type="radio" name="qim2" value="C" /> C) -2</label>
+        <label><input type="radio" name="qim2" value="D" /> D) -10</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>3. Formula inversei: \(A^{-1} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qim3" value="A" /> A) \(\det A \cdot A^*\)</label>
+        <label><input type="radio" name="qim3" value="B" /> B) \(A^*\)</label>
+        <label><input type="radio" name="qim3" value="C" /> C) \(\frac{1}{\det A}\)</label>
+        <label><input type="radio" name="qim3" value="D" /> D) \(\frac{1}{\det A} \cdot A^*\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>4. \(A^{-1} = \frac{1}{-2}\begin{pmatrix} 4 & -2 \\ -3 & 1 \end{pmatrix}\). \((A^{-1})_{11} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qim4" value="A" /> A) -2</label>
+        <label><input type="radio" name="qim4" value="B" /> B) 2</label>
+        <label><input type="radio" name="qim4" value="C" /> C) 4</label>
+        <label><input type="radio" name="qim4" value="D" /> D) \(\frac12\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>5. Pentru \(B = \begin{pmatrix} 2 & 0 \\ 0 & 5 \end{pmatrix}\), \((B^{-1})_{11} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qim5" value="A" /> A) 2</label>
+        <label><input type="radio" name="qim5" value="B" /> B) \(\frac12\)</label>
+        <label><input type="radio" name="qim5" value="C" /> C) 5</label>
+        <label><input type="radio" name="qim5" value="D" /> D) 10</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>6. \(C = \begin{pmatrix} 3 & 1 \\ 2 & 1 \end{pmatrix}\), \(C^{-1} = \begin{pmatrix} 1 & -1 \\ -2 & 3 \end{pmatrix}\). \((C^{-1})_{21} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qim6" value="A" /> A) 1</label>
+        <label><input type="radio" name="qim6" value="B" /> B) 3</label>
+        <label><input type="radio" name="qim6" value="C" /> C) -2</label>
+        <label><input type="radio" name="qim6" value="D" /> D) -1</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>7. \(C\cdot C^{-1} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qim7" value="A" /> A) \(I_2\)</label>
+        <label><input type="radio" name="qim7" value="B" /> B) \(O_2\)</label>
+        <label><input type="radio" name="qim7" value="C" /> C) \(C\)</label>
+        <label><input type="radio" name="qim7" value="D" /> D) \(C^2\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>8. \(D = \begin{pmatrix} 2 & 3 \\ 1 & 2 \end{pmatrix}\), \(\det D = 1\). \((D^{-1})_{21} =\) ?</h4>
+      <div class="options">
+        <label><input type="radio" name="qim8" value="A" /> A) 2</label>
+        <label><input type="radio" name="qim8" value="B" /> B) 1</label>
+        <label><input type="radio" name="qim8" value="C" /> C) -3</label>
+        <label><input type="radio" name="qim8" value="D" /> D) -1</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>9. \(A^{-1} = I_2\). Atunci \(A\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qim9" value="A" /> A) nulă</label>
+        <label><input type="radio" name="qim9" value="B" /> B) unitate</label>
+        <label><input type="radio" name="qim9" value="C" /> C) singulară</label>
+        <label><input type="radio" name="qim9" value="D" /> D) nesingulară oricare</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>10. O matrice cu \(\det A = 0\) se numește:</h4>
+      <div class="options">
+        <label><input type="radio" name="qim10" value="A" /> A) inversabilă</label>
+        <label><input type="radio" name="qim10" value="B" /> B) unitate</label>
+        <label><input type="radio" name="qim10" value="C" /> C) singulară</label>
+        <label><input type="radio" name="qim10" value="D" /> D) rotată</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

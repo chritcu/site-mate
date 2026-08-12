@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matematici financiare – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../../clasa-10/index.html">Clasa a X-a</a> / <span>Matematici financiare</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-matematici-financiare"></div>
+
+    <article class="lesson">
+      <h1>Matematici financiare</h1>
+
+      <h2>Procente</h2>
+      <p>Dacă \(N\) este un număr real pozitiv, atunci <strong>\(p\%\) din \(N\)</strong> este:</p>
+      <div class="formula">\[\frac{p}{100} \cdot N\]</div>
+
+      <h3>Majorări și reduceri de preț</h3>
+      <p>După o majorare cu \(p\%\), noul preț este:</p>
+      <div class="formula">\[N\left(1 + \frac{p}{100}\right)\]</div>
+      <p>După o reducere cu \(p\%\), noul preț este:</p>
+      <div class="formula">\[N\left(1 - \frac{p}{100}\right)\]</div>
+
+      <h3>Majorări (reduceri) succesive</h3>
+      <p>După majorări succesive cu \(p_1\%, p_2\%, \ldots, p_n\%\), prețul final este:</p>
+      <div class="formula">\[N\left(1 + \frac{p_1}{100}\right)\left(1 + \frac{p_2}{100}\right) \cdots \left(1 + \frac{p_n}{100}\right)\]</div>
+      <p>Similar, pentru reduceri succesive se folosesc factorii \(\left(1 - \frac{p_k}{100}\right)\).</p>
+
+      <h2>TVA</h2>
+      <p>Prețul cu TVA se obține din prețul fără TVA prin majorarea cu cota de TVA (în prezent \(19\%\)):</p>
+      <div class="formula">\[\text{Preț cu TVA} = \text{Preț fără TVA} \cdot \left(1 + \frac{19}{100}\right) = \text{Preț fără TVA} \cdot 1{,}19\]</div>
+
+      <h2>Dobânda simplă</h2>
+      <p>Dacă depunem capitalul \(C\) pe o perioadă de \(n\) ani cu rata anuală \(p\%\), <strong>dobânda simplă</strong> este:</p>
+      <div class="formula">\[D = \frac{C \cdot p \cdot n}{100}\]</div>
+      <p><strong>Suma finală</strong> (valoarea la scadență):</p>
+      <div class="formula">\[C_n = C + D = C\left(1 + \frac{p \cdot n}{100}\right)\]</div>
+      <p><strong>Observație:</strong> dacă perioada este în luni, folosim \(\frac{n}{12}\), iar dacă este în zile, folosim \(\frac{n}{360}\) (anul comercial).</p>
+
+      <h2>Dobânda compusă</h2>
+      <p>Dacă dobânda se capitalizează (se adaugă la capital) la fiecare an, suma finală după \(n\) ani este:</p>
+      <div class="formula">\[C_n = C_0\left(1 + \frac{p}{100}\right)^n\]</div>
+
+      <h2>Valoarea actuală (actualizarea)</h2>
+      <p>Suma care trebuie depusă astăzi pentru a obține suma \(C_n\) peste \(n\) ani la rata \(p\%\) compusă este:</p>
+      <div class="formula">\[C_0 = \frac{C_n}{\left(1 + \frac{p}{100}\right)^n}\]</div>
+
+      <h2>Inflația</h2>
+      <p>Dacă rata anuală a inflației este \(i\%\), puterea de cumpărare a sumei \(S\) după \(n\) ani devine:</p>
+      <div class="formula">\[S_n = \frac{S}{\left(1 + \frac{i}{100}\right)^n}\]</div>
+
+      <h2>Exemple rezolvate</h2>
+
+      <p><strong>Exemplul 1.</strong> Calculați \(20\%\) din 250.</p>
+      <p><strong>Soluție:</strong></p>
+      <div class="formula">\[\frac{20}{100} \cdot 250 = \frac{5000}{100} = 50\]</div>
+
+      <p><strong>Exemplul 2.</strong> Un produs costă 100 lei și se scumpește cu 20%, apoi se reduce cu 20%. Care este prețul final?</p>
+      <p><strong>Soluție:</strong></p>
+      <div class="formula">\[100 \cdot 1{,}2 \cdot 0{,}8 = 96\]</div>
+      <p>Prețul final este 96 lei, adică \(96\%\) din prețul inițial (în ciuda scumpirii și reducerii cu același procent, prețul scade cu \(4\%\)).</p>
+
+      <p><strong>Exemplul 3.</strong> Un produs costă 200 lei fără TVA. Care este prețul cu TVA (\(19\%\))?</p>
+      <p><strong>Soluție:</strong></p>
+      <div class="formula">\[200 \cdot 1{,}19 = 238\ \text{lei}\]</div>
+
+      <p><strong>Exemplul 4.</strong> Un capital de 1000 lei este depus cu dobândă simplă de 10% pe an, timp de 3 ani. Aflați dobânda și suma finală.</p>
+      <p><strong>Soluție:</strong></p>
+      <div class="formula">\[D = \frac{1000 \cdot 10 \cdot 3}{100} = 300,\qquad C_3 = 1000 + 300 = 1300\]</div>
+
+      <p><strong>Exemplul 5.</strong> Un capital de 1000 lei este depus cu dobândă compusă de 10% pe an, timp de 2 ani. Aflați suma finală.</p>
+      <p><strong>Soluție:</strong></p>
+      <div class="formula">\[C_2 = 1000\left(1 + \frac{10}{100}\right)^2 = 1000 \cdot 1{,}1^2 = 1000 \cdot 1{,}21 = 1210\]</div>
+
+      <p><strong>Exemplul 6.</strong> Ce sumă trebuie depusă astăzi pentru a obține 1210 lei peste 2 ani, la dobândă compusă de 10% pe an?</p>
+      <p><strong>Soluție:</strong></p>
+      <div class="formula">\[C_0 = \frac{1210}{1{,}1^2} = \frac{1210}{1{,}21} = 1000\]</div>
+
+      <p><strong>Exemplul 7.</strong> Un capital de 2000 lei este depus cu dobândă simplă de 5% pe an, timp de 4 ani. Care este suma finală?</p>
+      <p><strong>Soluție:</strong></p>
+      <div class="formula">\[C_4 = 2000\left(1 + \frac{5 \cdot 4}{100}\right) = 2000 \cdot 1{,}2 = 2400\]</div>
+
+      <hr />
+
+      <h2>Exerciții</h2>
+
+      <p><strong>1.</strong> Calculați:</p>
+      <p><strong>a)</strong> i) \(20\%\) din 250 &emsp; ii) \(10\%\) din 400 &emsp; iii) \(25\%\) din 80</p>
+      <p><strong>b)</strong> i) \(5\%\) din 1000 &emsp; ii) \(30\%\) din 150 &emsp; iii) \(50\%\) din 46</p>
+
+      <p><strong>2.</strong> Determinați prețul final după:</p>
+      <p><strong>a)</strong> i) majorare cu 20% a unui produs de 100 lei &emsp; ii) reducere cu 10% a unui produs de 100 lei</p>
+      <p><strong>b)</strong> i) majorare cu 15% a unui produs de 80 lei &emsp; ii) reducere cu 25% a unui produs de 240 lei</p>
+
+      <p><strong>3.</strong> Un produs costă 200 lei fără TVA. Calculați prețul cu TVA (\(19\%\)):</p>
+      <p><strong>a)</strong> i) preț fără TVA 200 lei &emsp; ii) preț fără TVA 100 lei &emsp; iii) preț fără TVA 500 lei</p>
+
+      <p><strong>4.</strong> Un produs se scumpește cu 20%, apoi se reduce cu 20%. Care este prețul final, dacă prețul inițial este:</p>
+      <p><strong>a)</strong> i) 100 lei &emsp; ii) 50 lei &emsp; iii) 200 lei</p>
+
+      <p><strong>5.</strong> Un capital de 1000 lei este depus cu dobândă simplă de 10% pe an:</p>
+      <p><strong>a)</strong> i) dobânda după 3 ani &emsp; ii) suma finală după 3 ani &emsp; iii) dobânda după 5 ani</p>
+      <p><strong>b)</strong> i) suma finală după 5 ani &emsp; ii) dobânda pentru 2000 lei, 5% pe an, 4 ani &emsp; iii) suma finală pentru 2000 lei, 5% pe an, 4 ani</p>
+
+      <p><strong>6.</strong> Un capital de 1000 lei este depus cu dobândă compusă de 10% pe an:</p>
+      <p><strong>a)</strong> i) suma finală după 2 ani &emsp; ii) suma finală după 3 ani &emsp; iii) valoarea actuală pentru a obține 1210 lei peste 2 ani</p>
+      <p><strong>b)</strong> i) suma finală pentru 500 lei, 10% pe an, 2 ani &emsp; ii) suma finală pentru 1000 lei, 5% pe an, 2 ani</p>
+
+      <div class="exercise" data-answer="300">
+        <p class="problem"><strong>Verifică ex.5.a.i:</strong> Dobânda simplă pentru 1000 lei, 10% pe an, 3 ani este:</p>
+        <input type="text" placeholder="D = ? lei" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

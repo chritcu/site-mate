@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Integrala nedefinită – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../analiza/index.html">Analiză</a> / <span>Test Integrala nedefinită</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Integrala nedefinită</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>1. \(\int f(x)\,dx = F(x) + C\) se numește integrala:</h4>
+      <div class="options">
+        <label><input type="radio" name="qin1" value="A" /> A) nedefinită</label>
+        <label><input type="radio" name="qin1" value="B" /> B) definită</label>
+        <label><input type="radio" name="qin1" value="C" /> C) generală</label>
+        <label><input type="radio" name="qin1" value="D" /> D) curbilinie</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>2. Constanta \(C\) din \(\int f(x)\,dx = F(x) + C\) se numește constanta de:</h4>
+      <div class="options">
+        <label><input type="radio" name="qin2" value="A" /> A) proporționalitate</label>
+        <label><input type="radio" name="qin2" value="B" /> B) integrare</label>
+        <label><input type="radio" name="qin2" value="C" /> C) derivare</label>
+        <label><input type="radio" name="qin2" value="D" /> D) echivalență</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>3. \(\int x^2\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qin3" value="A" /> A) \(x + C\)</label>
+        <label><input type="radio" name="qin3" value="B" /> B) \(x^3 + C\)</label>
+        <label><input type="radio" name="qin3" value="C" /> C) \(\dfrac{x^3}{3} + C\)</label>
+        <label><input type="radio" name="qin3" value="D" /> D) \(2x + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>4. \(\int \dfrac{1}{x}\,dx\), pe orice interval care nu conține 0, este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qin4" value="A" /> A) \(-\dfrac{1}{x^2} + C\)</label>
+        <label><input type="radio" name="qin4" value="B" /> B) \(\arctan x + C\)</label>
+        <label><input type="radio" name="qin4" value="C" /> C) \(\ln x + C\)</label>
+        <label><input type="radio" name="qin4" value="D" /> D) \(\ln|x| + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>5. \(\int \cos x\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qin5" value="A" /> A) \(\sin x + C\)</label>
+        <label><input type="radio" name="qin5" value="B" /> B) \(-\sin x + C\)</label>
+        <label><input type="radio" name="qin5" value="C" /> C) \(-\cos x + C\)</label>
+        <label><input type="radio" name="qin5" value="D" /> D) \(\cos x + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>6. \(\int \dfrac{1}{x^2 + 1}\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qin6" value="A" /> A) \(-\arctan x + C\)</label>
+        <label><input type="radio" name="qin6" value="B" /> B) \(\arctan x + C\)</label>
+        <label><input type="radio" name="qin6" value="C" /> C) \(\ln(x^2 + 1) + C\)</label>
+        <label><input type="radio" name="qin6" value="D" /> D) \(\dfrac{x}{2} + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>7. Formula integrării prin părți este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qin7" value="A" /> A) \(\int f g'\,dx = f g - \int f' g\,dx\)</label>
+        <label><input type="radio" name="qin7" value="B" /> B) \(\int f g'\,dx = f g + \int f' g\,dx\)</label>
+        <label><input type="radio" name="qin7" value="C" /> C) \(\int f g\,dx = f g - \int f' g'\,dx\)</label>
+        <label><input type="radio" name="qin7" value="D" /> D) \(\int f g'\,dx = f' g - \int f'' g\,dx\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>8. Integrala \(\int 2x e^{x^2}\,dx\), prin schimbarea \(t = x^2\), este egală cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qin8" value="A" /> A) \(e^x + C\)</label>
+        <label><input type="radio" name="qin8" value="B" /> B) \(2e^{x^2} + C\)</label>
+        <label><input type="radio" name="qin8" value="C" /> C) \(e^{x^2} + C\)</label>
+        <label><input type="radio" name="qin8" value="D" /> D) \(\dfrac{e^{x^2}}{2} + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>9. \(\int (2x + 1)\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qin9" value="A" /> A) \(2x + C\)</label>
+        <label><input type="radio" name="qin9" value="B" /> B) \(x^2 + x + 1\)</label>
+        <label><input type="radio" name="qin9" value="C" /> C) \(2x^2 + x + C\)</label>
+        <label><input type="radio" name="qin9" value="D" /> D) \(x^2 + x + C\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>10. Primitiva \(F\) a lui \(f\) cu \(F(x_0) = y_0\) (\(x_0 \in I\)) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qin10" value="A" /> A) niciuna</label>
+        <label><input type="radio" name="qin10" value="B" /> B) unică</label>
+        <label><input type="radio" name="qin10" value="C" /> C) două</label>
+        <label><input type="radio" name="qin10" value="D" /> D) o infinitate</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

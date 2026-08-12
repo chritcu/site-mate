@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morfisme de inele – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Algebră</a> / <span>Morfisme de inele</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-morfisme-de-inele"></div>
+
+    <article class="lesson">
+      <h1>Morfisme de inele</h1>
+
+      <h2>1. Definiția morfismului de inele</h2>
+      <p>Fie \((A, +, \cdot)\) și \((B, \oplus, \odot)\) două inele. O funcție \(f: A \to B\) se numește <strong>morfism de inele</strong> dacă păstrează ambele legi de compoziție:</p>
+      <div class="formula">\[
+      f(x + y) = f(x) \oplus f(y), \qquad f(x \cdot y) = f(x) \odot f(y), \qquad \forall x, y \in A
+      \]</div>
+      <p>Cu alte cuvinte, \(f\) este morfism față de grupul aditiv \((A, +) \to (B, \oplus)\) și păstrează și înmulțirea. Dacă inelele sunt unitare, se cere în plus ca <strong>unitatea să se trimită în unitate</strong>:</p>
+      <div class="formula">\[
+      f(1_A) = 1_B
+      \]</div>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 1. Este funcția identică \(f: (\mathbb{Z}, +, \cdot) \to (\mathbb{Z}, +, \cdot)\), \(f(x) = x\), un morfism de inele? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 2. Este \(f: (\mathbb{Z}, +, \cdot) \to (\mathbb{Z}, +, \cdot)\), \(f(x) = 2x\), un morfism de inele? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(x + y) = 2(x + y) = 2x + 2y = f(x) + f(y)\), dar \(f(x \cdot y) = 2xy\), în timp ce \(f(x) \cdot f(y) = (2x)(2y) = 4xy\). Deci \(f(xy) \neq f(x)f(y)\).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 3. Este \(f: (\mathbb{R}, +, \cdot) \to (\mathbb{R}, +, \cdot)\), \(f(x) = 0\), un morfism de inele? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(x+y) = 0 = 0 + 0 = f(x) + f(y)\), iar \(f(xy) = 0 = 0 \cdot 0 = f(x) \cdot f(y)\). Da, este așa-numitul <strong>morfism nul</strong>.</p>
+
+      <div class="exercise" data-answer="nu">
+        <p class="problem">Ex. 4. Este \(f: (\mathbb{R}, +, \cdot) \to (\mathbb{R}, +, \cdot)\), \(f(x) = x^2\), un morfism de inele? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(x + y) = (x + y)^2 = x^2 + 2xy + y^2 \neq x^2 + y^2 = f(x) + f(y)\). Nu respectă adunarea, deci nu este morfism de inele.</p>
+
+      <h2>2. Clasificarea morfismelor de inele</h2>
+      <p>Fie \(f: (A, +, \cdot) \to (B, \oplus, \odot)\) un morfism de inele. Atunci:</p>
+      <ul>
+        <li><strong>monomorfism</strong> – dacă \(f\) este injectivă;</li>
+        <li><strong>epimorfism</strong> – dacă \(f\) este surjectivă;</li>
+        <li><strong>izomorfism</strong> – dacă \(f\) este bijectivă;</li>
+        <li><strong>endomorfism</strong> – dacă \(A = B\);</li>
+        <li><strong>automorfism</strong> – dacă \(A = B\) și \(f\) este bijectivă.</li>
+      </ul>
+      <p>Dacă există un izomorfism \(f: A \to B\), inelele \(A\) și \(B\) se numesc <strong>izomorfe</strong> și scriem \(A \cong B\).</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 5. Este \(f: (\mathbb{C}, +, \cdot) \to (\mathbb{C}, +, \cdot)\), \(f(z) = \overline{z}\) (conjugarea numerelor complexe), un automorfism? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\overline{z_1 + z_2} = \overline{z_1} + \overline{z_2}\) și \(\overline{z_1 z_2} = \overline{z_1} \cdot \overline{z_2}\). Fiind bijectivă, este automorfism.</p>
+
+      <h2>3. Proprietăți ale morfismelor de inele</h2>
+      <p>Fie \(f: (A, +, \cdot) \to (B, \oplus, \odot)\) un morfism de inele. Atunci:</p>
+      <p><strong>P1.</strong> Zero se trimite în zero:</p>
+      <div class="formula">\[
+      f(0_A) = 0_B
+      \]</div>
+      <p><strong>P2.</strong> Opozitul se trimite în opozit:</p>
+      <div class="formula">\[
+      f(-x) = -f(x)
+      \]</div>
+      <p><strong>P3.</strong> Dacă \(f\) este morfism de inele unitare, atunci \(f(1_A) = 1_B\).</p>
+      <p><strong>P4.</strong> Compoziția a două morfisme de inele este tot un morfism de inele.</p>
+      <p><strong>P5.</strong> Dacă \(f\) este izomorfism, atunci și \(f^{-1}\) este izomorfism.</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 6. Fie \(f: (\mathbb{Q}, +, \cdot) \to (\mathbb{Q}, +, \cdot)\) un morfism de inele unitare. Cât este \(f(1)\)?</p>
+        <input type="number" placeholder="f(1) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">Ex. 7. Fie \(f: (\mathbb{Z}, +, \cdot) \to (\mathbb{Z}, +, \cdot)\) un morfism de inele. Cât este \(f(0)\)?</p>
+        <input type="number" placeholder="f(0) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <h2>4. Nucleul și imaginea unui morfism de inele</h2>
+      <p>Fie \(f: (A, +, \cdot) \to (B, \oplus, \odot)\) un morfism de inele.</p>
+      <p><strong>Nucleul morfismului:</strong></p>
+      <div class="formula">\[
+      \operatorname{Ker} f = \{ x \in A \mid f(x) = 0_B \}
+      \]</div>
+      <p><strong>Imaginea morfismului:</strong></p>
+      <div class="formula">\[
+      \operatorname{Im} f = \{ f(x) \mid x \in A \}
+      \]</div>
+      <p>Proprietăți importante:</p>
+      <ul>
+        <li>\(\operatorname{Ker} f\) este subinel al lui \(A\) (și chiar ideal), iar \(\operatorname{Im} f\) este subinel al lui \(B\).</li>
+        <li>\(f\) este <strong>injectivă</strong> dacă și numai dacă \(\operatorname{Ker} f = \{ 0_A \}\).</li>
+        <li>\(f\) este <strong>surjectivă</strong> dacă și numai dacă \(\operatorname{Im} f = B\).</li>
+      </ul>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 8. Pentru morfismul injectiv \(f: (\mathbb{Z}, +, \cdot) \to (\mathbb{Z}, +, \cdot)\), \(f(x) = x\), câte elemente are \(\operatorname{Ker} f\)?</p>
+        <input type="number" placeholder="|Ker f| = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(f(x) = 0 \Rightarrow x = 0\). Deci \(\operatorname{Ker} f = \{0\}\), adică un singur element.</p>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 9. Dacă \(\operatorname{Ker} f = \{ 0_A \}\), este \(f\) injectivă? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <h2>5. Exemple rezolvate</h2>
+
+      <div class="exercise" data-answer="da">
+        <p class="problem">Ex. 10. Compoziția a două morfisme de inele este tot un morfism de inele? (da/nu)</p>
+        <input type="text" placeholder="Răspuns" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div class="exercise" data-answer="7">
+        <p class="problem">Ex. 11. Fie morfismul de inele unitare \(f: (\mathbb{Z}, +, \cdot) \to (\mathbb{Z}, +, \cdot)\) cu \(f(1) = 1\). Cât este \(f(7)\)?</p>
+        <input type="number" placeholder="f(7) = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> Din propietatea de morfism, \(f(7) = f(1 + 1 + \ldots + 1) = 7 \cdot f(1) = 7\). Singurele morfisme de inele \((\mathbb{Z}, +, \cdot) \to (\mathbb{Z}, +, \cdot)\) sunt identitatea și morfismul nul.</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-morfisme-de-inele.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

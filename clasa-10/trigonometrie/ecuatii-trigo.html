@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecuații trigonometrice – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a X-a</a> / <a href="index.html">Trigonometrie</a> / <span>Ecuații trigonometrice</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="trigonometrie-ecuatii"></div>
+
+    <article class="lesson">
+      <h1>Ecuații trigonometrice</h1>
+
+      <h2>1. Ecuația \(\sin x = a\)</h2>
+      <p>Pentru \(a \in [-1, 1]\):</p>
+      <div class="formula">\[
+x = \arcsin a + 2k\pi \quad\text{sau}\quad x = \pi - \arcsin a + 2k\pi,\; k \in \mathbb{Z}
+\]</div>
+      <p>Se poate scrie și: \(x = (-1)^k \arcsin a + k\pi\).</p>
+      <p><strong>Exemplu:</strong> \(\sin x = \frac{1}{2} \Rightarrow x = \frac{\pi}{6} + 2k\pi\) sau \(x = \frac{5\pi}{6} + 2k\pi\).</p>
+
+      <h2>2. Ecuația \(\cos x = a\)</h2>
+      <p>Pentru \(a \in [-1, 1]\):</p>
+      <div class="formula">\[
+x = \pm \arccos a + 2k\pi,\; k \in \mathbb{Z}
+\]</div>
+      <p><strong>Exemplu:</strong> \(\cos x = \frac{\sqrt{2}}{2} \Rightarrow x = \pm \frac{\pi}{4} + 2k\pi\).</p>
+
+      <h2>3. Ecuația \(\operatorname{tg} x = a\)</h2>
+      <p>Pentru \(a \in \mathbb{R}\):</p>
+      <div class="formula">\[
+x = \operatorname{arctg} a + k\pi,\; k \in \mathbb{Z}
+\]</div>
+      <p><strong>Exemplu:</strong> \(\operatorname{tg} x = 1 \Rightarrow x = \frac{\pi}{4} + k\pi\).</p>
+
+      <h2>4. Ecuații reductibile</h2>
+      <p>Se rezolvă prin substituție. De exemplu, \(2\sin^2 x - \sin x - 1 = 0\). Se notează \(t = \sin x\) și se rezolvă ecuația de gradul II în \(t\).</p>
+
+      <p><strong>Exemplu:</strong> \(2\sin^2 x - \sin x - 1 = 0\). Notăm \(t = \sin x\). Ecuația: \(2t^2 - t - 1 = 0\) cu soluțiile \(t = 1\) și \(t = -\frac{1}{2}\). Apoi \(\sin x = 1\) sau \(\sin x = -\frac{1}{2}\).</p>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="0">
+        <p class="problem">1. Rezolvați \(\sin x = 0\). Care este soluția generală de bază (cea mai mică nenegativă)?</p>
+        <input type="number" placeholder="x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

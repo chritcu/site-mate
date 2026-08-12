@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inversa unei matrice – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Algebră</a> / <span>Inversa unei matrice</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-inversa-unei-matrice"></div>
+
+    <article class="lesson">
+      <h1>Inversa unei matrice</h1>
+
+      <h2>1. Definiție</h2>
+      <p>Matricea pătratică \(A\) este <strong>inversabilă</strong> dacă \(\det A \neq 0\). Inversa ei \(A^{-1}\) satisface:</p>
+      <div class="formula">\[
+      A^{-1} = \frac{1}{\det A} \cdot A^*
+      \]</div>
+      <p>unde \(A^*\) este matricea adjunctă (transpusa matricei cofactorilor).</p>
+
+      <h2>2. Inversa unei matrice \(2\times 2\)</h2>
+      <p>Pentru \(A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}\), cu \(\det A \neq 0\):</p>
+      <div class="formula">\[
+      A^{-1} = \frac{1}{ad - bc} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}
+      \]</div>
+
+      <div class="exercise" data-answer="-2">
+        <p class="problem">Ex. 1. \(A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\). Calculează \(\det A\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\det A = 1\cdot 4 - 2\cdot 3 = -2\).</p>
+
+      <h2>3. Verificarea: \(A \cdot A^{-1} = I\)</h2>
+
+      <div class="exercise" data-answer="-2">
+        <p class="problem">Ex. 2. Pentru aceeași \(A\), \(A^{-1} = \frac{1}{-2}\begin{pmatrix} 4 & -2 \\ -3 & 1 \end{pmatrix}\). Calculează \((A^{-1})_{11}\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((A^{-1})_{11} = \frac{4}{-2} = -2\).</p>
+
+      <h2>4. Inversa unei matrice diagonale</h2>
+      <p>Pentru o matrice diagonală, inversa se obține inversând elementele de pe diagonala principală.</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 3. \(B = \begin{pmatrix} 2 & 0 \\ 0 & 5 \end{pmatrix}\). Știind că \((B^{-1})_{11} = \frac{1}{2}\), calculează \(2\cdot (B^{-1})_{11}\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(B^{-1} = \begin{pmatrix} \frac{1}{2} & 0 \\ 0 & \frac{1}{5} \end{pmatrix}\), deci \(2\cdot \frac12 = 1\).</p>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 4. \(C = \begin{pmatrix} 3 & 1 \\ 2 & 1 \end{pmatrix}\). Știind că \(\det C = 1\) și \(C^{-1} = \begin{pmatrix} 1 & -1 \\ -2 & 3 \end{pmatrix}\). Calculează \((C^{-1})_{11}\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \((C^{-1})_{11} = 1\).</p>
+
+      <h2>5. Proprietatea \(C \cdot C^{-1} = I\)</h2>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">Ex. 5. Verifică că \(C \cdot C^{-1} = I_2\). Calculează \((C\cdot C^{-1})_{22}\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(C\cdot C^{-1} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\), deci \((C\cdot C^{-1})_{22} = 1\).</p>
+
+      <div class="exercise" data-answer="-1">
+        <p class="problem">Ex. 6. \(D = \begin{pmatrix} 2 & 3 \\ 1 & 2 \end{pmatrix}\). Știind \(\det D = 1\), calculează \((D^{-1})_{21}\).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(D^{-1} = \begin{pmatrix} 2 & -3 \\ -1 & 2 \end{pmatrix}\), deci \((D^{-1})_{21} = -1\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-inversa-unei-matrice.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aplicații ale numerelor complexe în geometrie – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../../clasa-10/index.html">Clasa a X-a</a> / <a href="index.html">Geometrie</a> / <span>Aplicații ale numerelor complexe în geometrie</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="aplicatii-nr-complexe-geometrie"></div>
+
+    <article class="lesson">
+      <h1>Aplicații ale numerelor complexe în geometrie</h1>
+
+      <h2>Afixul unui punct</h2>
+      <p>Fiecare număr complex \(z = x + yi\) poate fi asociat punctului \(M(x, y)\) din planul complex. Spunem că \(z\) este <strong>afixul</strong> punctului \(M\), iar \(M\) este <strong>imaginea geometrică</strong> a numărului \(z\).</p>
+      <div class="formula">\[z = x + yi \;\longleftrightarrow\; M(x, y)\]</div>
+
+      <h2>Distanța dintre două puncte</h2>
+      <p>Dacă \(M_1\) are afixul \(z_1 = x_1 + y_1 i\) și \(M_2\) are afixul \(z_2 = x_2 + y_2 i\), atunci:</p>
+      <div class="formula">\[M_1M_2 = |z_1 - z_2| = \sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}\]</div>
+
+      <h2>Cercul</h2>
+      <p>Mulțimea punctelor \(M(z)\) a căror distanță față de un punct fix \(O(z_0)\) este constantă \(r\) formează cercul cu centrul în \(O\) și raza \(r\):</p>
+      <div class="formula">\[|z - z_0| = r\]</div>
+      <p>Domeniul interior cercului: \(|z - z_0| < r\), iar exteriorul: \(|z - z_0| > r\).</p>
+
+      <h2>Mediatoarea unui segment</h2>
+      <p>Mulțimea punctelor egal depărtate de două puncte date \(A(z_1)\) și \(B(z_2)\) este mediatoarea segmentului \(AB\):</p>
+      <div class="formula">\[|z - z_1| = |z - z_2|\]</div>
+
+      <h2>Mijlocul unui segment și centrul de greutate</h2>
+      <p>Mijlocul segmentului \(M_1M_2\) are afixul:</p>
+      <div class="formula">\[z = \frac{z_1 + z_2}{2}\]</div>
+      <p>Centrul de greutate al triunghiului cu vârfurile \(M_1(z_1), M_2(z_2), M_3(z_3)\) are afixul:</p>
+      <div class="formula">\[z = \frac{z_1 + z_2 + z_3}{3}\]</div>
+
+      <h2>Transformări geometrice exprimate cu numere complexe</h2>
+
+      <h3>Translația</h3>
+      <div class="formula">\[z' = z + b,\qquad b \in \mathbb{C}\]</div>
+
+      <h3>Omotetia de centru \(O\) și raport \(k\)</h3>
+      <div class="formula">\[z' = k \cdot z,\qquad k \in \mathbb{R}^*\]</div>
+
+      <h3>Rotația de centru \(O\) și unghi \(\alpha\)</h3>
+      <div class="formula">\[z' = (\cos \alpha + i \sin \alpha) \cdot z\]</div>
+      <p>În particular, rotația cu \(90^\circ\) (\(i\)) și cu \(180^\circ\) (\(-1\)):</p>
+      <div class="formula">\[z' = iz,\qquad z' = -z\]</div>
+
+      <h3>Rotație cu unghiul \(\alpha\) în jurul unui punct \(M(z_0)\)</h3>
+      <div class="formula">\[z' - z_0 = (\cos \alpha + i \sin \alpha)(z - z_0)\]</div>
+
+      <h2>Coliniaritatea a trei puncte</h2>
+      <p>Punctele \(M_1(z_1), M_2(z_2), M_3(z_3)\) sunt <strong>coliniare</strong> dacă și numai dacă:</p>
+      <div class="formula">\[\frac{z_3 - z_1}{z_2 - z_1} \in \mathbb{R}\]</div>
+
+      <h2>Unghiul dintre două drepte (segmente)</h2>
+      <p>Unghiul dintre \(M_1M_2\) și \(M_3M_4\) este argumentul raportului:</p>
+      <div class="formula">\[\theta = \arg\frac{z_2 - z_1}{z_4 - z_3}\]</div>
+
+      <h2>Triunghiuri particulare</h2>
+      <p>Triunghiul cu vârfurile \(M_1(z_1), M_2(z_2), M_3(z_3)\) este <strong>echilateral</strong> dacă și numai dacă:</p>
+      <div class="formula">\[z_1^2 + z_2^2 + z_3^2 = z_1z_2 + z_1z_3 + z_2z_3\]</div>
+      <p>Triunghiul este <strong>dreptunghic</strong> în \(M_3\) dacă \(|z_1 - z_3|^2 + |z_2 - z_3|^2 = |z_1 - z_2|^2\) (Pitagora).</p>
+
+      <h2>Exemple rezolvate</h2>
+
+      <p><strong>Exemplul 1.</strong> Calculați distanța dintre punctele \(M(1 + i)\) și \(N(4 + 5i)\).</p>
+      <p><strong>Soluție:</strong></p>
+      <div class="formula">\[MN = |(4 + 5i) - (1 + i)| = |3 + 4i| = \sqrt{3^2 + 4^2} = 5\]</div>
+
+      <p><strong>Exemplul 2.</strong> Determinați mulțimea punctelor \(M(z)\) pentru care \(|z - 1| = 2\).</p>
+      <p><strong>Soluție:</strong> este cercul cu centrul în punctul de afix \(1\) (punctul \(A(1, 0)\)) și raza \(2\).</p>
+
+      <p><strong>Exemplul 3.</strong> Determinați mulțimea punctelor egal depărtate de \(A(1)\) și \(B(3)\).</p>
+      <p><strong>Soluție:</strong> \(|z - 1| = |z - 3|\). Ridicăm la pătrat (cu \(z = x + yi\)):</p>
+      <div class="formula">\[(x-1)^2 + y^2 = (x-3)^2 + y^2 \;\Rightarrow\; x = 2\]</div>
+      <p>Este mediatoarea segmentului \(AB\), dreapta verticală \(x = 2\).</p>
+
+      <p><strong>Exemplul 4.</strong> Rotația cu \(90^\circ\) a punctului de afix \(1 + i\).</p>
+      <p><strong>Soluție:</strong> rotația cu \(90^\circ\) se obține prin înmulțirea cu \(i\):</p>
+      <div class="formula">\[z' = i(1 + i) = i + i^2 = -1 + i\]</div>
+
+      <p><strong>Exemplul 5.</strong> Aflați centrul de greutate al triunghiului cu vârfurile de afixe \(1\), \(i\), \(-1\).</p>
+      <p><strong>Soluție:</strong></p>
+      <div class="formula">\[z = \frac{1 + i - 1}{3} = \frac{i}{3}\]</div>
+
+      <p><strong>Exemplul 6.</strong> Arătați că punctele \(M_1(0), M_2(1), M_3(i)\) formează un triunghi dreptunghic isoscel.</p>
+      <p><strong>Soluție:</strong> lungimile laturilor:</p>
+      <ul>
+        <li>\(M_1M_2 = |1 - 0| = 1\)</li>
+        <li>\(M_1M_3 = |i - 0| = 1\)</li>
+        <li>\(M_2M_3 = |i - 1| = \sqrt{2}\)</li>
+      </ul>
+      <p>Deoarece \(1^2 + 1^2 = (\sqrt{2})^2\), triunghiul este dreptunghic isoscel (în \(M_1\)).</p>
+
+      <p><strong>Exemplul 7.</strong> Arătați că punctele \(M_1(0), M_2(1), M_3(2)\) sunt coliniare.</p>
+      <p><strong>Soluție:</strong></p>
+      <div class="formula">\[\frac{z_3 - z_1}{z_2 - z_1} = \frac{2 - 0}{1 - 0} = 2 \in \mathbb{R}\]</div>
+      <p>Deci punctele sunt coliniare (de fapt, toate sunt pe axa reală).</p>
+
+      <hr />
+
+      <h2>Exerciții</h2>
+
+      <p><strong>1.</strong> Calculați distanța dintre punctele:</p>
+      <p><strong>a)</strong> i) \(M(1+i)\) și \(N(4+5i)\) &emsp; ii) \(A(2i)\) și \(B(3i)\) &emsp; iii) \(A(1)\) și \(B(i)\)</p>
+      <p><strong>b)</strong> i) \(M(-1+2i)\) și \(N(2-2i)\) &emsp; ii) \(M(0)\) și \(N(1+i)\) &emsp; iii) \(A(2+i)\) și \(B(6+i)\)</p>
+
+      <p><strong>2.</strong> Determinați mulțimea punctelor \(M(z)\) care satisfac:</p>
+      <p><strong>a)</strong> i) \(|z - 1| = 2\) &emsp; ii) \(|z - i| = 3\) &emsp; iii) \(|z| = 1\)</p>
+      <p><strong>b)</strong> i) \(|z - 2| = |z + 2|\) &emsp; ii) \(|z - 1| = |z - i|\) &emsp; iii) \(|z + 1| = 1\)</p>
+
+      <p><strong>3.</strong> Aplicați rotația cerută punctelor date (în jurul originii):</p>
+      <p><strong>a)</strong> i) \(90^\circ\): \(z = 1 + i\) &emsp; ii) \(90^\circ\): \(z = 2i\) &emsp; iii) \(180^\circ\): \(z = 3 - i\)</p>
+      <p><strong>b)</strong> i) \(180^\circ\): \(z = 2 + 2i\) &emsp; ii) \(90^\circ\): \(z = -3\) &emsp; iii) \(180^\circ\): \(z = -i\)</p>
+
+      <p><strong>4.</strong> Aplicați translațiile și omotetiile:</p>
+      <p><strong>a)</strong> i) translația \(z' = z + 1\): \(z = 2 + i\) &emsp; ii) omotetia \(z' = 2z\): \(z = 1 + i\)</p>
+      <p><strong>b)</strong> i) translația \(z' = z + i\): \(z = 3 - i\) &emsp; ii) omotetia \(z' = 3z\): \(z = i\)</p>
+
+      <p><strong>5.</strong> Aflați:</p>
+      <p><strong>a)</strong> i) mijlocul segmentului cu extremitățile \(2\) și \(2i\) &emsp; ii) centrul de greutate al triunghiului cu vârfurile \(1\), \(i\), \(-1\)</p>
+      <p><strong>b)</strong> i) mijlocul segmentului cu extremitățile \(-1+i\) și \(3+i\) &emsp; ii) centrul de greutate al triunghiului cu vârfurile \(0\), \(2\), \(4i\)</p>
+
+      <p><strong>6.</strong> Stabiliți natura triunghiului (în \(\triangle ABC\)):</p>
+      <p><strong>a)</strong> i) \(A(0), B(1), C(i)\) &emsp; ii) \(A(0), B(2), C(2i)\) &emsp; iii) \(A(1), B(2), C(3)\)</p>
+      <p><strong>b)</strong> i) \(A(0), B(1), C(1+i)\) &emsp; ii) \(A(0), B(2), C(-2)\) &emsp; iii) \(A(1), B(1+i), C(i)\)</p>
+
+      <div class="exercise" data-answer="5">
+        <p class="problem"><strong>Verifică ex.1.a.i:</strong> Distanța dintre punctele \(M(1+i)\) și \(N(4+5i)\) este:</p>
+        <input type="text" placeholder="MN = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

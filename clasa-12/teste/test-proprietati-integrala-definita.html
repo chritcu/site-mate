@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Proprietăți ale integralei definite – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../analiza/index.html">Analiză</a> / <span>Test Proprietăți ale integralei definite</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Proprietăți ale integralei definite</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>1. Aditivitatea pe interval: dacă \(a \le c \le b\), atunci \(\int_a^b f\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpid1" value="A" /> A) \(\int_a^c f - \int_c^b f\)</label>
+        <label><input type="radio" name="qpid1" value="B" /> B) \(\int_a^c f + \int_c^b f\)</label>
+        <label><input type="radio" name="qpid1" value="C" /> C) \(\int_a^c f \cdot \int_c^b f\)</label>
+        <label><input type="radio" name="qpid1" value="D" /> D) \(\int_c^b f - \int_a^c f\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>2. Dacă \(\int_0^1 f = 3\) și \(\int_1^3 f = 4\), atunci \(\int_0^3 f\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpid2" value="A" /> A) 1</label>
+        <label><input type="radio" name="qpid2" value="B" /> B) 12</label>
+        <label><input type="radio" name="qpid2" value="C" /> C) 7</label>
+        <label><input type="radio" name="qpid2" value="D" /> D) 3</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>3. Dacă \(\int_0^1 f = 2\) și \(\int_0^1 g = 5\), atunci \(\int_0^1 (f + g)\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpid3" value="A" /> A) 7</label>
+        <label><input type="radio" name="qpid3" value="B" /> B) 10</label>
+        <label><input type="radio" name="qpid3" value="C" /> C) 3</label>
+        <label><input type="radio" name="qpid3" value="D" /> D) 2</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>4. Dacă \(\int_0^2 f = 2\), atunci \(\int_0^2 2f\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpid4" value="A" /> A) 2</label>
+        <label><input type="radio" name="qpid4" value="B" /> B) 1</label>
+        <label><input type="radio" name="qpid4" value="C" /> C) 0</label>
+        <label><input type="radio" name="qpid4" value="D" /> D) 4</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>5. Dacă \(\int_1^3 f = 3\), atunci \(\int_1^3 (-f)\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpid5" value="A" /> A) 3</label>
+        <label><input type="radio" name="qpid5" value="B" /> B) 0</label>
+        <label><input type="radio" name="qpid5" value="C" /> C) -3</label>
+        <label><input type="radio" name="qpid5" value="D" /> D) 1</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>6. Monotonia integralei: dacă \(f(x) \le g(x)\) pe \([a, b]\), atunci:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpid6" value="A" /> A) \(\int_a^b f \ge \int_a^b g\)</label>
+        <label><input type="radio" name="qpid6" value="B" /> B) \(\int_a^b f \le \int_a^b g\)</label>
+        <label><input type="radio" name="qpid6" value="C" /> C) \(\int_a^b f = \int_a^b g\)</label>
+        <label><input type="radio" name="qpid6" value="D" /> D) \(\int_a^b f = 0\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>7. Dacă \(f(x) \le g(x)\) pe \([0, 1]\), \(\int_0^1 f = 2\) și \(\int_0^1 g = 2\), atunci \(\int_0^1 (g - f)\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpid7" value="A" /> A) 0</label>
+        <label><input type="radio" name="qpid7" value="B" /> B) 4</label>
+        <label><input type="radio" name="qpid7" value="C" /> C) 2</label>
+        <label><input type="radio" name="qpid7" value="D" /> D) 1</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>8. \(\int_0^3 2x\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpid8" value="A" /> A) 3</label>
+        <label><input type="radio" name="qpid8" value="B" /> B) 6</label>
+        <label><input type="radio" name="qpid8" value="C" /> C) 12</label>
+        <label><input type="radio" name="qpid8" value="D" /> D) 9</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>9. \(\int_1^3 3x^2\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpid9" value="A" /> A) 24</label>
+        <label><input type="radio" name="qpid9" value="B" /> B) 26</label>
+        <label><input type="radio" name="qpid9" value="C" /> C) 8</label>
+        <label><input type="radio" name="qpid9" value="D" /> D) 27</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>10. \(\int_0^2 (2x + 1)\,dx\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qpid10" value="A" /> A) 4</label>
+        <label><input type="radio" name="qpid10" value="B" /> B) 5</label>
+        <label><input type="radio" name="qpid10" value="C" /> C) 6</label>
+        <label><input type="radio" name="qpid10" value="D" /> D) 8</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

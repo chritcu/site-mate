@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formule trigonometrice – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="index.html">Trigonometrie</a> / <span>Formule trigonometrice</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="trigonometrie-formule"></div>
+
+    <article class="lesson">
+      <h1>Formule trigonometrice</h1>
+
+      <h2>1. Formula fundamentală</h2>
+      <div class="formula">\[\sin^2 x + \cos^2 x = 1\]</div>
+
+      <h2>2. Formule pentru suma și diferența unghiurilor</h2>
+      <div class="formula">\[
+\sin(a \pm b) = \sin a \cos b \pm \cos a \sin b
+\]</div>
+      <div class="formula">\[
+\cos(a \pm b) = \cos a \cos b \mp \sin a \sin b
+\]</div>
+      <div class="formula">\[
+\operatorname{tg}(a \pm b) = \frac{\operatorname{tg} a \pm \operatorname{tg} b}{1 \mp \operatorname{tg} a \operatorname{tg} b}
+\]</div>
+
+      <h2>3. Formule pentru unghi dublu</h2>
+      <div class="formula">\[
+\sin 2x = 2 \sin x \cos x
+\]</div>
+      <div class="formula">\[
+\cos 2x = \cos^2 x - \sin^2 x = 2\cos^2 x - 1 = 1 - 2\sin^2 x
+\]</div>
+
+      <h2>4. Transformarea sumei în produs</h2>
+      <div class="formula">\[
+\sin a + \sin b = 2 \sin\frac{a+b}{2} \cos\frac{a-b}{2}
+\]</div>
+      <div class="formula">\[
+\cos a + \cos b = 2 \cos\frac{a+b}{2} \cos\frac{a-b}{2}
+\]</div>
+
+      <h2>5. Transformarea produsului în sumă</h2>
+      <div class="formula">\[
+\sin a \sin b = \frac{1}{2}[\cos(a-b) - \cos(a+b)]
+\]</div>
+      <div class="formula">\[
+\cos a \cos b = \frac{1}{2}[\cos(a-b) + \cos(a+b)]
+\]</div>
+
+      <h2>Exerciții</h2>
+
+      <div class="exercise" data-answer="1">
+        <p class="problem">1. Știind că \(\sin x = \frac{1}{2}\) și \(x\) în primul cadran, calculează \(\cos x\).</p>
+        <input type="text" placeholder="cos x = ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

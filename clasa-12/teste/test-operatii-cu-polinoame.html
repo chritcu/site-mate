@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Operații cu polinoame – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../algebra/index.html">Algebră</a> / <span>Test Operații cu polinoame</span>
+    </div>
+
+    <div class="page-header">
+      <h1>&#x1F9EA; Test Operații cu polinoame</h1>
+      <p>10 întrebări. Selectează răspunsul corect la fiecare.</p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>1. Gradul polinomului \(f(X) = 5X^4 - 2X^2 + X\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qop1" value="A" /> A) 4</label>
+        <label><input type="radio" name="qop1" value="B" /> B) 2</label>
+        <label><input type="radio" name="qop1" value="C" /> C) 5</label>
+        <label><input type="radio" name="qop1" value="D" /> D) 1</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>2. Termenul liber al polinomului \(f(X) = 3X^3 - 4X + 7\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qop2" value="A" /> A) 3</label>
+        <label><input type="radio" name="qop2" value="B" /> B) \(-4\)</label>
+        <label><input type="radio" name="qop2" value="C" /> C) 7</label>
+        <label><input type="radio" name="qop2" value="D" /> D) 0</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>3. Gradul produsului a două polinoame nenule este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qop3" value="A" /> A) produsul gradelor</label>
+        <label><input type="radio" name="qop3" value="B" /> B) suma gradelor</label>
+        <label><input type="radio" name="qop3" value="C" /> C) diferența gradelor</label>
+        <label><input type="radio" name="qop3" value="D" /> D) maximul gradelor</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="C">
+      <h4>4. Restul împărțirii lui \(f(X) = X^2 + 1\) la \(X - 1\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qop4" value="A" /> A) 0</label>
+        <label><input type="radio" name="qop4" value="B" /> B) 1</label>
+        <label><input type="radio" name="qop4" value="C" /> C) 2</label>
+        <label><input type="radio" name="qop4" value="D" /> D) 3</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>5. Conform teoremei lui Bézout, restul împărțirii lui \(f\) la \(X - a\) este egal cu:</h4>
+      <div class="options">
+        <label><input type="radio" name="qop5" value="A" /> A) \(f(a)\)</label>
+        <label><input type="radio" name="qop5" value="B" /> B) \(a\)</label>
+        <label><input type="radio" name="qop5" value="C" /> C) grad \(f\)</label>
+        <label><input type="radio" name="qop5" value="D" /> D) \(f(0)\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>6. Numărul \(2\) este rădăcină a polinomului \(f(X) = X^3 - 8\)?</h4>
+      <div class="options">
+        <label><input type="radio" name="qop6" value="A" /> A) da, deoarece \(f(2) = 0\)</label>
+        <label><input type="radio" name="qop6" value="B" /> B) nu, deoarece \(f(2) \neq 0\)</label>
+        <label><input type="radio" name="qop6" value="C" /> C) doar dacă grad \(f = 2\)</label>
+        <label><input type="radio" name="qop6" value="D" /> D) nu poate fi rădăcină</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>7. Polinomul \(f(X) = X^2 + 4\) are rădăcini reale?</h4>
+      <div class="options">
+        <label><input type="radio" name="qop7" value="A" /> A) da, \(2\) și \(-2\)</label>
+        <label><input type="radio" name="qop7" value="B" /> B) nu, ecuația \(X^2 + 4 = 0\) nu are soluții reale</label>
+        <label><input type="radio" name="qop7" value="C" /> C) da, doar \(2\)</label>
+        <label><input type="radio" name="qop7" value="D" /> D) da, orice număr real</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="A">
+      <h4>8. Restul împărțirii lui \(f(X) = X^2 - 1\) la \(X + 1\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qop8" value="A" /> A) 0, deoarece \(f(-1) = 0\)</label>
+        <label><input type="radio" name="qop8" value="B" /> B) 2</label>
+        <label><input type="radio" name="qop8" value="C" /> C) \(-2\)</label>
+        <label><input type="radio" name="qop8" value="D" /> D) nu există rest</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="B">
+      <h4>9. Fie \(f(X) = 2X + 1\) și \(g(X) = 3X - 2\). Atunci \((f + g)(X)\) este:</h4>
+      <div class="options">
+        <label><input type="radio" name="qop9" value="A" /> A) \(6X - 2\)</label>
+        <label><input type="radio" name="qop9" value="B" /> B) \(5X - 1\)</label>
+        <label><input type="radio" name="qop9" value="C" /> C) \(5X + 1\)</label>
+        <label><input type="radio" name="qop9" value="D" /> D) \(6X + 1\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="quiz-question" data-answer="D">
+      <h4>10. Pentru împărțirea cu rest a lui \(f\) la \(g\), unde \(q\) este câtul și \(r\) restul, avem:</h4>
+      <div class="options">
+        <label><input type="radio" name="qop10" value="A" /> A) \(f = q + r \cdot g\)</label>
+        <label><input type="radio" name="qop10" value="B" /> B) \(f = r \cdot q + g\)</label>
+        <label><input type="radio" name="qop10" value="C" /> C) \(f = g \cdot q - r\)</label>
+        <label><input type="radio" name="qop10" value="D" /> D) \(f = g \cdot q + r\), cu \(\deg r < \deg g\)</label>
+      </div>
+      <button class="btn btn-outline check-quiz">Verifică</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div style="text-align:center;margin:2rem 0">
+      <button class="btn btn-primary quiz-score-btn">Calculează scorul</button>
+      <div class="score-display" style="display:none;margin-top:1rem;font-size:1.2rem;font-weight:700;color:var(--primary)"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>

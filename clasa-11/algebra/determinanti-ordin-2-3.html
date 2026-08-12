@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Determinanții de ordinul 2 și 3 – MathEdu</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+</head>
+<body>
+  <div id="navbar" data-prefix="../.."></div>
+  <script src="../../js/navbar.js"></script>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="../../index.html">Acasă</a> / <a href="../index.html">Clasa a XI-a</a> / <a href="index.html">Algebră</a> / <span>Determinanții de ordinul 2 și 3</span>
+    </div>
+
+    <div id="lesson-marker" data-lesson-id="algebra-determinanti-ordin-2-3"></div>
+
+    <article class="lesson">
+      <h1>Determinanții de ordinul 2 și 3</h1>
+
+      <h2>1. Determinantul de ordin 2</h2>
+      <div class="formula">\[
+      \det \begin{pmatrix} a & b \\ c & d \end{pmatrix} = \begin{vmatrix} a & b \\ c & d \end{vmatrix} = ad - bc
+      \]</div>
+
+      <div class="exercise" data-answer="-2">
+        <p class="problem">Ex. 1. \(\begin{vmatrix} 1 & 2 \\ 3 & 4 \end{vmatrix} = 1\cdot 4 - 2\cdot 3\). Calculează determinantul.</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(4 - 6 = -2\).</p>
+
+      <div class="exercise" data-answer="-8">
+        <p class="problem">Ex. 2. \(\begin{vmatrix} 2 & 3 \\ 4 & 2 \end{vmatrix}\). Calculează determinantul.</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(2\cdot 2 - 3\cdot 4 = 4 - 12 = -8\).</p>
+
+      <div class="exercise" data-answer="9">
+        <p class="problem">Ex. 3. \(\begin{vmatrix} 3 & 1 \\ 0 & 3 \end{vmatrix}\). Calculează determinantul.</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(3\cdot 3 - 1\cdot 0 = 9\).</p>
+
+      <h2>2. Determinantul de ordin 3. Regula lui Sarrus</h2>
+      <p>Se copiază primele două coloane la dreapta; suma produselor pe diagonalele principale minus suma produselor pe cele secundare:</p>
+      <div class="formula">\[
+      \det A = a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} + a_{13}a_{21}a_{32} - a_{13}a_{22}a_{31} - a_{11}a_{23}a_{32} - a_{12}a_{21}a_{33}
+      \]</div>
+
+      <div class="exercise" data-answer="9">
+        <p class="problem">Ex. 4. \(\begin{vmatrix} 2 & 0 & 1 \\ 1 & 2 & 0 \\ 0 & 1 & 2 \end{vmatrix}\). Calculează determinantul (Sarrus).</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(\det = 2\cdot 2\cdot 2 + 0\cdot 0\cdot 0 + 1\cdot 1\cdot 1 - 1\cdot 2\cdot 0 - 2\cdot 0\cdot 0 - 0\cdot 1\cdot 2 = 8 + 1 = 9\).</p>
+
+      <div class="exercise" data-answer="5">
+        <p class="problem">Ex. 5. \(\begin{vmatrix} 1 & 0 & 0 \\ 0 & 5 & 0 \\ 0 & 0 & 1 \end{vmatrix}\). Fiind matrice diagonală, determinantul este produsul elementelor de pe diagonală principală.</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(1\cdot 5\cdot 1 = 5\).</p>
+
+      <div class="exercise" data-answer="3">
+        <p class="problem">Ex. 6. \(\begin{vmatrix} 1 & 2 & 3 \\ 0 & 1 & 2 \\ 0 & 0 & 3 \end{vmatrix}\). Fiind triunghiulară, determinantul este produsul de pe diagonala principală.</p>
+        <input type="number" placeholder="= ?" />
+        <button class="btn btn-primary check-exercise">Verifică</button>
+        <p class="feedback"></p>
+      </div>
+      <p><em>Rezolvare:</em> \(1\cdot 1\cdot 3 = 3\).</p>
+
+      <div style="margin-top: 2rem; text-align: center;">
+        <a href="../teste/test-determinanti-ordin-2-3.html" class="btn btn-outline">&#x1F9EA; Mergi la test</a>
+        <button class="btn btn-primary" id="mark-complete">Marchează ca parcurs</button>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>MathEdu &copy; 2026</p>
+  </footer>
+
+  <script src="../../js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+</body>
+</html>
